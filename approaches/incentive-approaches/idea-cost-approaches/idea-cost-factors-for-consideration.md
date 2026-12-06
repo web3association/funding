@@ -1,30 +1,39 @@
-# Idea cost factors for consideration
+---
+description: >-
+  The three factors each idea cost approach is scored against, and what earns a
+  high or low score.
+---
 
-The [methodology](https://docs.treasuries.io/analysis/approach-comparison-methodology) used for this approach comparison is documented separately.
+# How idea cost approaches are scored
 
-
-
-**Idea cost budgeting complexity**
-
-* **Description** - Contributors will need to plan and justify the costs that are involved with the execution of an idea that are outside of the contribution effort costs.
-* **Importance score** - 5, Very important. When and how idea costs get selected and distributed can have a big influence on the budgeting complexity that contributors need to handle. The approach could also result in increasing administrative burden when submission efforts and governance decisions might need to be duplicated.
-* **Scoring questions** - How much idea cost planning needs to be done upfront? How complex could it be for a contributor to determine accurate costings?
-* **Scoring** - Low complexity is good (Score - 5). High complexity is bad (Score - 1).
+Each idea cost approach is scored out of 5 against the three factors below. All three are treated as very important, so each has a maximum score of 5 and the highest possible total is 15. The Income and Governance spaces score their approaches the same way, and Treasuries describes [the comparison method](https://app.gitbook.com/s/qIN4B3DGHPqKOl7e6VuV/running-and-improving-a-treasury/how-approaches-are-compared) in full.
 
 
 
-**Idea cost change complexity**
+## Budgeting complexity
 
-* **Description** - Where and when idea related costs can be requested can influence how complex it is for adding new idea costs or making changes to existing costs.
-* **Importance score** - 5, Very important. During the execution of ideas a number of new costs could emerge or changes to existing ones due to new information and changing factors and environments.
-* **Scoring questions** - How can new costs be requested from the funding process? How can existing costs be amended or returned? What effort does a contributor need to make future requests?
-* **Scoring** - Low complexity is good (Score - 5). High complexity is bad (Score - 1).
+Contributors need to plan and justify the costs of carrying out an idea, beyond paying for their own work.
+
+* **Why it matters:** when and how idea costs are chosen and paid can greatly affect how complex budgeting is for contributors. It can also add administrative work if submissions and governance decisions have to be repeated.
+* **Questions asked:** How much cost planning needs to be done up front? How hard is it for a contributor to work out accurate costs?
+* **Scoring:** low complexity scores 5, and high complexity scores 1.
 
 
 
-**Voter expressiveness**
+## Change complexity
 
-* **Description** - Where idea costs get handled will determine how expressive the governance process is for enabling voters to share their exact preferences in their decisions.
-* **Importance score** - 5, Fairly important. A voter may fully endorse an idea and support its execution but may disapprove of the idea related costs that have been budgeted for. Enabling voters to express this helps to ensure ideas costs can be reconsidered and improved when other options or approaches for handling a certain cost might be more suitable.
-* **Scoring questions** - How easy is it for voters to express their exact preferences when it comes to supporting or rejecting the idea costs being requested? Can voters support an idea and not support the costs involved in that idea?
-* **Scoring** - High expressiveness is good (Score - 5). Low expressiveness is bad (Score - 1).
+Where and when idea costs can be requested affects how complex it is to add new costs or change existing ones.
+
+* **Why it matters:** while an idea is carried out, new costs can appear and existing ones can change because of new information or changing circumstances.
+* **Questions asked:** How can new costs be requested? How can existing costs be changed or returned? How much effort does a contributor need to make future requests?
+* **Scoring:** low complexity scores 5, and high complexity scores 1.
+
+
+
+## Voter expressiveness
+
+Where idea costs are handled determines how well voters can express their exact preferences.
+
+* **Why it matters:** a voter may fully support an idea but disagree with some of its budgeted costs. Letting voters say so means costs can be reconsidered and improved when other options might suit better.
+* **Questions asked:** How easily can voters express exactly which idea costs they support or reject? Can voters support an idea without supporting all of its costs?
+* **Scoring:** high expressiveness scores 5, and low expressiveness scores 1.

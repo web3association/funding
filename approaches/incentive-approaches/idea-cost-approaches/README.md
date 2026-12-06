@@ -1,111 +1,104 @@
 ---
 description: >-
-  Comparing the different idea cost approaches that could be used for approving
-  and funding idea related costs
+  How costs other than contributors' pay, such as hardware or software, could be
+  approved and paid, and why a separate process works best.
 ---
 
-# Idea cost approaches
+# Idea cost approaches compared
 
 <figure><img src="../../../.gitbook/assets/idea-cost-approaches-title.png" alt=""><figcaption></figcaption></figure>
 
-There are a number of idea related costs that can require funding from the funding process. These costs could be handled in a number of different ways.
-
-Some example idea related costs include:
+Besides paying contributors, carrying out an idea can involve other costs that the funding process needs to pay for, such as:
 
 * Hardware
 * Production costs
-* Real estate
+* Property
 * Rent or lease payments
 * Software subscriptions
-* Backup & data storage
+* Backup and data storage
 * Office supplies
 * Insurance
 * Security services
-* Education & training
+* Education and training
 
 
 
-## Approaches for handling idea costs
+## The three approaches
 
-The idea cost approaches for comparison include:
-
-* [Costs attached to contributors](costs-attached-to-contributors.md) - The idea related costs are attached to the contributor proposals which request compensation.
-* [Costs attached to ideas](costs-attached-to-ideas.md) - The idea related costs are attached to idea proposals where all costs are budgeted costs are covered in a single submission.
-* [Independent idea costs process](independent-idea-costs-process.md) - The idea related costs are handled in an independent approval process. This process could occur in parallel to idea and contributor decisions.
+* [**Costs attached to contributors**](costs-attached-to-contributors.md)**.** Idea costs are included in contributors' requests for pay.
+* [**Costs attached to ideas**](costs-attached-to-ideas.md)**.** Idea costs are included in the idea proposal, with every budgeted cost covered in a single submission.
+* [**Independent idea costs process**](independent-idea-costs-process.md)**.** Idea costs go through their own approval process, which can run alongside idea and contributor decisions.
 
 
 
-To compare these idea cost approaches a number of [factors have been considered](idea-cost-factors-for-consideration.md) and then applied to each approach to try and determine the strengths and weaknesses of each one.
+## Scores
+
+Each approach is scored out of 5 on three factors, all treated as very important, giving a maximum total of 15. [How idea cost approaches are scored](idea-cost-factors-for-consideration.md) explains each factor. For voter expressiveness, a high score means more expressive. For the other two, a high score means less complexity.
 
 <figure><img src="../../../.gitbook/assets/idea-cost-approaches.png" alt=""><figcaption></figcaption></figure>
 
-
-
-**Key takeaways**
-
-* **Attaching costs to contributors is often unsuitable** - Many of the idea related costs could be integrated into the costs included in a contributor proposals budget such as for some hardware, rent or lease payments, software subscriptions, backup & data storage, office supplies, insurance, utilities, security services and education & training. However this approach could be more problematic when there are larger ideas with group related costs such as around production, real estate, certain software subscriptions and security services. These situations would likely need the costs to be handled and approved separately. To adopt an approach of attaching certain costs to contributor proposals a funding process could introduce a policy to prevent the other larger type of costs from being an option if these type of costs were not a need for the ecosystem.
-* **Every incentive approach can benefit from an independent idea costs process** - An ecosystem can benefit from an independent idea costs process even when the incentives are attached at the point of idea selection. Using a separate process helps to reduce complexities around cost changes and budget planning whilst also giving the voters more expressiveness in how they can indicate their exact preferences. This is ideal for situations where a group of voters agree with the importance of an idea but disagree with one of the idea related costs that has been suggested. Using an independent process enables voters to quickly indicate their preferences and can help with speeding up the process of encouraging further information when it is needed to better justify certain idea costs that have been suggested.
-
-
-
-**Idea cost approach analysis**
-
-{% content-ref url="idea-cost-factors-for-consideration.md" %}
-[idea-cost-factors-for-consideration.md](idea-cost-factors-for-consideration.md)
-{% endcontent-ref %}
-
-{% content-ref url="costs-attached-to-contributors.md" %}
-[costs-attached-to-contributors.md](costs-attached-to-contributors.md)
-{% endcontent-ref %}
-
-{% content-ref url="costs-attached-to-ideas.md" %}
-[costs-attached-to-ideas.md](costs-attached-to-ideas.md)
-{% endcontent-ref %}
-
-{% content-ref url="independent-idea-costs-process.md" %}
-[independent-idea-costs-process.md](independent-idea-costs-process.md)
-{% endcontent-ref %}
+| Approach                       | Budgeting complexity | Change complexity | Voter expressiveness | Total |
+| ------------------------------ | -------------------- | ----------------- | -------------------- | ----- |
+| Costs attached to contributors | 2                    | 1                 | 1                    | 4     |
+| Costs attached to ideas        | 3                    | 3                 | 2                    | 8     |
+| Independent idea costs process | 5                    | 4                 | 5                    | 14    |
 
 
 
-## Considerations for **adopting an independent idea costs process**
+## Main findings
 
 
 
-**Increasing speed of idea submissions and feedback**
+**Attaching costs to contributors often doesn't work**
 
-A separate process for approving idea related costs can help with making it easier to submit and receive feedback for ideas in an ecosystem. An idea could still have its different costs planned out at the beginning but the difference is the actual request for that cost could be delayed. This is useful for situations where it is difficult to achieve an accurate cost at that time or when the idea cost does not need to be paid for in the short term. Removing this complexity can increase the rate in which feedback is given to new ideas as they can more easily be suggested and approved by a community without being fully formed.
-
-
-
-**Handles changing costs**
-
-Costs can increase or decrease during different points of an ideas execution. New costs can emerge that were not previously needed due to a change of execution outcome, other costs could potentially be removed due to a change in how the idea is actually being executed. An independent idea cost approval process would enable requests for funding these changes in idea costs at the point that the change occurs. Any evidence required to justify that change would be added to that request. Without a separate process the existing ideas would need to make another idea based proposal using the same process they used to get community support for their original idea to receive any future funding.
+Many idea costs could be included in a contributor's budget, such as some hardware, rent or lease payments, software subscriptions, backup and data storage, office supplies, insurance, utilities, security services, and education and training. But larger ideas with shared costs, such as production, property, some software subscriptions and security services, are harder to handle this way, and would usually need approving separately. A network that attaches costs to contributors could adopt a policy ruling out those larger costs, if it doesn't need them.
 
 
 
-**Flexible request timing**
+**Every incentive approach benefits from a separate idea costs process**
 
-Idea related costs could still be requested immediately at the point of an ideas initial submission with a separate approval process. This can be preferred when contributors are accurately able to calculate and present the costs ahead of time. Alternatively if the idea requires some initial execution efforts before the contributors will know the accurate costs the contributors involved in the execution would benefit from being able to request those costs at that point in which they become more well informed. The contributors could still provide estimates about the costs upfront however the actual commitment to the request only happens at the point of the costs are more accurately known. This flexibility allows for ideas to be planned as much as they can be when they get suggested but then still enables them to evolve and be further planned over time as further experience and the right information becomes available during the execution of an idea.
-
-
-
-## Other factors to consider
+A separate process helps even when incentives are attached at the point ideas are chosen. It makes cost changes and budget planning simpler, and lets voters say exactly what they prefer. That suits situations where voters agree an idea is important but disagree with one of its costs. A separate process lets voters say so quickly, and speeds up asking for more information to justify a cost.
 
 
 
-**Incentive approach considerations**
-
-Attaching idea costs to a single idea suggestion doesn’t change the fact that the costs involved for an idea could change over time or have new costs that emerge. Due to this, any incentive approach can benefit from having an independent cost process so that proposers are able to update these requests and make new ones as their idea evolves over time. If there was no separate process for approving idea related costs the proposer would need to submit a new proposal with the similar information as before to then be considered before receiving funding. If the proposer was allowed to change an idea proposal and idea costs in any way that change the compensation being disbursed it would still require voter approval, if it didn’t then this ability to change what funding a proposer receives could easily be exploited. An ecosystem could prefer to take a rigid approach to cost planning and decide to not support any changing circumstances. However this could easily lead to more conflicts and friction due to under or over estimations of costs. Preventing any changes could mean that projects fail or stagnate during their execution due to a lack of ability to respond to changing factors and environments that were outside of their control.
+## Why a separate idea costs process helps
 
 
 
-**Budgeting approach considerations**
+**Faster submissions and feedback**
 
-Treasuries have a finite amount of assets to disburse. When disbursing these assets an ecosystem may want to limit the amount of assets that get used for idea related costs against what gets used for contribution efforts. For instance, it could be detrimental to have many ideas get approved that have large idea related costs attached to them if that meant that there was little funding left to pay for contribution efforts that help with executing those ideas. If a funding process had a fixed release of funds per round or for a period of time they could decide to add a cap to the amount of available budget that is used for idea related costs. This would be easier to track with an independent idea costs process as all costs going through that process would be tagged as idea related costs and the other incentives would be tagged as contribution effort incentives. A percentage split approach between idea costs and contributor costs could be adopted. Budget caps could also work for preventing idea costs from exceeding specific values as a way to safeguard the funding process. Budget caps could be useful in earlier stages of development for treasuries whilst they are still testing and experimenting with numerous funding approaches. Percentage split or budget cap based approaches could be restrictive for some ideas so these approaches may not be suitable for some ecosystems.
+A separate process for approving idea costs makes it easier to submit ideas and get feedback on them. An idea can still plan its costs from the start, but the actual request can wait. That helps when a cost is hard to work out accurately at the time, or doesn't need paying soon. Ideas can then be suggested and supported by the community without being fully formed, so they get feedback sooner.
 
 
 
-**Contributor fraud and corruption considerations**
+**Handling changing costs**
 
-Risks around contributor fraud and corruption are important and require consideration regardless of how idea costs are handled. Contributors involved in the execution of ideas could become corrupted or malicious during execution. If those contributors start requesting for idea costs to execute their idea this could be done so in bad faith where their real intention is to take the funds for themselves. One approach that could be adopted to help prevent this, especially for larger payments, is to adopt an escrow contract that has a number of verification and moderation steps to help to slow down and check the funding of larger cost requests. These checks could help with identifying the received address and owner, verifying their ownership or control of the address, the value of any assets involved and exactly how any assets involved are being moved or changed in terms of ownership.
+Costs can rise or fall while an idea is carried out. New costs can appear because the plan changes, and others can disappear because the idea is carried out differently. A separate process lets contributors ask for funding for these changes when they happen, with any evidence needed to justify them. Without one, they would need to submit another idea proposal through the same process as the original to get further funding.
+
+
+
+**Flexible timing**
+
+With a separate process, costs can still be requested as soon as an idea is submitted, which suits contributors who can work them out accurately in advance. If an idea needs some initial work before its costs are known, contributors can request them once they are better informed. They can still give estimates up front, but only commit to the request once the costs are known more accurately. Ideas can be planned as far as possible when suggested, and then keep evolving as experience and information build up during the work.
+
+
+
+## Other things to consider
+
+
+
+**Incentive approaches**
+
+Attaching idea costs to a single idea doesn't stop those costs changing, or new ones appearing. Any incentive approach can therefore benefit from a separate cost process, so that proposers can update their requests and make new ones as their idea evolves. Without one, a proposer would need to submit a new proposal with much the same information before being funded again. Letting proposers change a proposal or its costs in ways that change what they are paid would still need voter approval, or it could easily be exploited. A network could take a rigid approach and not allow for changing circumstances, but that could easily cause conflict and friction when costs are over or underestimated, and projects could fail or stagnate because they can't respond to changes outside their control.
+
+
+
+**Budgeting**
+
+Treasuries have finite funds, and a network may want to limit how much goes on idea costs compared with paying contributors. It could be harmful to approve many ideas with large costs if that left too little to pay the contributors who carry them out. A funding process that releases a set amount per round or period could cap the share available for idea costs. That is easier to track with a separate process, as all its costs are labelled as idea costs and everything else as pay. A network could adopt a percentage split between idea costs and contributor pay, or caps on individual costs to safeguard the funding process. Caps could be useful early on, while a treasury is still experimenting with funding approaches. Percentage splits or caps could be too restrictive for some ideas, so they may not suit every network.
+
+
+
+**Fraud and corruption**
+
+The risk of contributor fraud and corruption needs considering however idea costs are handled. Contributors could become corrupt or malicious while carrying out an idea, and request idea costs in bad faith, intending to take the funds for themselves. For larger payments especially, an escrow contract with several verification and moderation steps could slow down and check large requests. The checks could confirm who the receiving address belongs to, verify their ownership or control of it, check the value of any assets involved, and show exactly how ownership of any assets is changing.

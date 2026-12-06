@@ -1,129 +1,125 @@
 ---
-description: Exploring the opportunity of adopting individual monthly contribution logs
+description: >-
+  Why each contributor logging their own work every month works best, the steps
+  involved and what it makes possible.
 ---
 
 # Individual monthly contribution logs
 
-{% embed url="https://youtu.be/MMtOkD9o9Q0" %}
-
-This page contains the same information that is covered in the above video
-
-***
-
-Exploring how to make [contribution efforts more measurable](recording-and-measuring-contribution-efforts.md) and comparing different [contribution verification approaches](../../disbursement-approaches/contribution-verification-approaches/) led to the conclusion that individual monthly contribution logs could be a highly effective approach for recording, measuring and verifying contribution efforts. This approach can help with making it far easier to compare peoples contribution efforts across an ecosystem and also compare how the performance of each individual changes over time as more contribution logs get submitted.
+Looking at how to make [contributions more measurable](recording-and-measuring-contribution-efforts.md), and [comparing ways of verifying them](../../disbursement-approaches/contribution-verification-approaches/), points to individual monthly contribution logs as a highly effective way to record, measure and verify work. They make it far easier to compare people's work across a network, and to see how each person's performance changes as more logs are submitted.
 
 <figure><img src="../../.gitbook/assets/individual-monthly-contribution-logs.png" alt=""><figcaption></figcaption></figure>
 
 
 
-## **Individual contribution measurement is often unavoidable**
+## Measuring individuals is often unavoidable
 
-Applications, protocols, community initiatives and many other ideas can often require a number of different contributors to help with execution. The key problem with group based contribution logs is that groups of contributors that are executing ideas would still need to fairly determine how compensation is distributed between the contributors working on that idea. This is one reason why individual contribution measurement and verification is often unavoidable. If contribution efforts are not recorded through contribution logs this group of contributors will be doing it through observational measurement. Making it easier to record, measure, verify and present individual contribution logs can help with more accurately rewarding contributors within a group based on the merits of their contribution efforts rather than it becoming a popularity contest or being influenced by biased decisions that might benefit certain individuals over others.
+Applications, protocols, community initiatives and many other ideas often need several contributors. The key problem with team logs is that the team still has to decide fairly how to share pay between its members, which is one reason measuring individuals is often unavoidable. If work isn't recorded in logs, teams measure it by observation instead. Making individual logs easier to record, measure, verify and present helps reward each member on the merits of their work, rather than turning pay into a popularity contest or letting biased decisions favour some people over others.
 
-If individual contribution efforts are not measured in any capacity it will be difficult to know who has done what work and who has done the most work overall. It would also be difficult to know who has performed the most effectively when executing the idea and who has made the most impactful contributions. This outcome is problematic as this could mean hard working and high performing contributors aren’t correctly rewarded for their effort. These top performers could simply decide to not work with this group of contributors in the future. Alternatively they might just decide to not work as hard as their efforts are not being recognised and rewarded. A lack of recorded and measured contribution efforts could also make it more difficult to spot which contributors are not performing well.
+Without any measurement of individual work, it is hard to know who did what, who did the most, who performed best and whose work had the most impact. Hard-working, high-performing contributors may then go unrewarded, and could stop working with the team, or stop working as hard. A lack of records also makes it harder to spot who isn't performing well.
 
-When contribution efforts are not recorded the process of verifying and measuring peoples contribution efforts can become more time consuming and end up being handled by project owners in the group. Observational measurement from project owners gives them more power and influence over what each individual will be compensated. Alternatively, if the decision process for what people get paid was democratic then the main issue with a lack of recorded contribution efforts is that people would need to observe other contributors and be much more aware of what everyone has been working on to make an informed decision on what is fair and reasonable in terms of compensation.
+When work isn't recorded, measuring it takes more time, and tends to fall to the project's owners, which gives them more power over what each person is paid. If pay were instead decided democratically, everyone would need to watch what others were working on closely to decide what is fair.
 
-Recording individual contribution logs improves both of these scenarios. If a small group of individuals have more influence over how much contributors get paid the recorded contribution logs would provide more evidence that can help with fairly determining the value of each persons contribution efforts. Using individual contribution logs can mean that contributors have a more reliable way to prove their own value. In a democratic decision process for distributing compensation the contributors would all benefit from having more access to accurate contribution logs as now they can showcase what each of them have been working on. Understanding how people have contributed towards an idea can be a foundational source of information for making more informed decisions about who has been the most performant and effective in the team.
+Individual logs improve both situations. Where a few people decide pay, logs provide evidence for valuing each person's work fairly, and give contributors a more reliable way to prove their value. Where pay is decided democratically, everyone benefits from accurate logs showing what each person has been working on. Understanding how people contributed to an idea is the basis for informed decisions about who performed best.
 
 
 
-## **Steps for recording individual contributions**
+## Steps for recording individual contributions
 
 
 
 **1. Automatically recorded contributions**
 
-Automatically recorded contributions are a great foundation for creating contribution logs. Digital contributions such as code commits, designs and written submissions can be automatically tracked and tied to an individual account holder who made those contributions. Digital contributions such as these can be recorded and verified the most easily. Automatically recorded contribution logs alone could be very insightful for understanding what each contributor has been working on.
+Automatic records are a great foundation for contribution logs. Digital work, such as code commits, designs and written submissions, can be tracked automatically and tied to the account of the person who did it, and is the easiest to record and verify. Automatic records alone could give a lot of insight into what each contributor has been working on.
 
 
 
 **2. Manually recorded contributions**
 
-Contributions that are more difficult to automatically record and verify could be added as a manual submission. Manually added contributions could include in person event attendance, collaboration efforts or research efforts that don’t produce a digitally recorded outcome that can be easily verified. Self reported contribution efforts will either need to have some evidence to support the claim or those contributions should have been observed by other contributors or community members. If contribution efforts cannot be verified their usefulness and reliability would be much lower.
+Work that is harder to record and verify automatically could be added manually, such as attending in-person events, collaboration, or research that doesn't produce a digital output. Self-reported work needs supporting evidence, or to have been observed by other contributors or community members. Work that can't be verified is much less useful and reliable.
 
 
 
-**3. Observationally recorded contributions**
+**3. Observed contributions**
 
-Contributors will often work with a number of other contributors when they collaborate to execute ideas. These contributors will be able to observe the contribution efforts of others. These observations are important as contributors will be able to more easily identify mistakes or purposefully incorrect claims in someone else’s contribution logs.
+Contributors usually work with others to carry out ideas, and can observe each other's work. These observations matter, because colleagues can more easily spot mistakes, or deliberately false claims, in someone's log.
 
 
 
-**4. Peer to peer attestations**
+**4. Peer attestations**
 
-At this point contribution efforts should now mostly be observed and recorded. The next step is focussed on peer to peer attestations. Contributors should now be able to make attestations about other peoples contribution efforts that they have observed and verified themselves. These attestations could help with creating a clearer image on how contributors have been working together and how each person's contributions have impacted others. Peer to peer attestations could add more clarity and evidence about the relevance and impact of different peoples contribution efforts. Peer to peer attestations do have the risk of people trying to game this system to try and financially benefit themselves by lying about what they have worked on and then trying to get misleading and incorrect attestations from others. Checks and balances along with the right incentives would be needed to try and mitigate these risks as much as possible.
+By now, most work should have been observed and recorded. Contributors can then make attestations about work they have seen and verified themselves, giving a clearer picture of how contributors have worked together and how each person's work affected others. Peer attestations can be gamed by people lying about their work and seeking misleading attestations from others, so checks, balances and the right incentives are needed to limit the risk.
 
 
 
 **5. Community reviews**
 
-As a final step, community reviews could help with verifying peoples contribution logs and any attestations that are attached to those logs. Individuals that don’t actively work with the contributors in an ecosystem could still have relevant expertise and experience that might be useful for reviewing peoples contribution logs. Community reviews of peoples contribution efforts could help to highlight opportunities for improvement, new ideas and also help with identifying bad actors that could be trying to abuse the system. Impact could be generated slowly over time and it might not be obvious how an executed idea will make impact across the ecosystem. Community reviews could also be done over a longer time period to review what impact has been generated by different contributors over time. Community reviews of other people's contribution efforts could help with improving the communities ability to more accurately identify the top performers. These contributors could then be more fairly compensated for their performance and impact.
+Finally, community reviews could verify people's logs and the attestations attached to them. Community members who don't work closely with contributors may still have relevant expertise to review their logs. Reviews could highlight room for improvement and new ideas, and help spot bad actors. Because impact can build slowly, and it may not be obvious at first how an idea will affect the network, reviews could also look back over longer periods at the impact different contributors created. Reviews help the community identify top performers more accurately, so that they can be paid more fairly for their performance and impact.
 
 
 
-## **Advantages of individual monthly contribution logs**
+## Advantages of individual monthly logs
 
 
 
-**Effective contribution verification**
+**Effective verification**
 
-In group based contribution logs it can be easier to hide poor performance as the contribution logs won’t necessarily break down who has been working on what with enough evidence. Logging an individual's contribution efforts can be a more effective solution for verifying that each individual involved in a project is actually making sufficient contribution efforts towards executing that idea. If contribution efforts are recorded every month this can also make it easier to compare those outcomes with other contributors. Monthly contribution logs help to make these logs more measurable, which can help with making it easier to identify the best and weakest performers. Support could be provided to contributors that need to improve their performance. If the performance of a contributor doesn’t improve or the individual is purposefully being a bad actor then it would be unlikely that they receive future funding due to the evidence of poor performance shown in their contribution logs.
-
-
-
-**Improved decision making**
-
-Measurable contribution logs can help with making it easier for voters to spot the best and worst performers amongst a group of contributors. It can also help with identifying trends in the performance of contributors as a whole or where certain skill sets might be missing. This information can help with improving future funding decisions about where to allocate more resources and focus. Individual monthly contribution logs also become increasingly useful over time where a contributor will build up a reputation based on their contribution history. These logs can help with making voting decisions even easier over time as the community will simply be able to repeatedly select and fund the most performant contributors in the ecosystem.
+Team logs make it easier to hide poor performance, as they don't necessarily show who worked on what. Logging each person's work is a more effective way to verify that everyone on a project is contributing enough. Monthly logs are also easier to compare with other contributors', making them more measurable and making it easier to spot the strongest and weakest performers. Contributors who need to improve could be supported, and those who don't improve, or who are deliberately acting in bad faith, are unlikely to be funded again given the evidence in their logs.
 
 
 
-**Retaining top performers**
+**Better decisions**
 
-Every idea won’t be successful and some teams won’t perform well together. Individual contribution logs can help with identifying the most performant contributors in those situations where an idea fails or where there is a breakdown in a team's communication. Contribution logs would help to provide evidence of which contributors were the most effective in those teams. If those contributors can more easily prove they were effective at executing ideas it will be easier for them to be considered as a good candidate to help with other better performing ideas and teams.
-
-
-
-**Higher self awareness & accountability**
-
-If contributors can easily see their own performance against other contributors they are able to become more aware and self accountable for trying to achieve a similar or higher level of contribution output as the other contributors in the ecosystem.
+Measurable logs make it easier for voters to spot the best and worst performers in a group of contributors, to see trends in performance across contributors as a whole, and to spot missing skills. This improves future decisions about where to put more resources and focus. Logs also become more useful over time, as each contributor builds a reputation from their history, making it easier for the community to keep choosing and funding its best contributors.
 
 
 
-**Empowers individual contributors**
+**Keeping top performers**
 
-Being able to demonstrate high performance or impactful contribution outcomes is empowering for building a contributors reputation. Competent and high performing contributors that are able to easily demonstrate their capabilities and performance should be able to more easily receive fair compensation for their efforts. Rewarding contributors who are working harder or more effectively than others is an important way that the available incentives can be more effectively aligned with generating impact for the ecosystem. Another way that evidence of contribution efforts can help to empower the individual is that it provides a public facing record that demonstrates what a contributor has achieved and what skill sets they are most competent at. This can make it easier for different teams and projects to verify that a contributor is well suited to help them with their own execution efforts. The easier it is for an individual to prove their ability and competencies the more control and influence they will have on being able to pick the most suitable initiatives to work on that they are most interested in. Their reputation will also help with ensuring that they will get paid fairly for their skill level.
-
-
-
-**Removed intermediaries**
-
-Web3 ecosystems have the opportunity to make a more democratic and peer reviewed process for assessing performance and impact. Achieving this can help to reduce the need for intermediaries such as management and leadership positions and prevent them from having excessive amounts of control and influence over determining someone’s compensation. Effective contribution measurement can help with creating a more open and free market for individuals to compete in. Self ownership of contribution data can more easily be used by contributors to influence the compensation they receive and their career trajectory. More self ownership of contribution data can help with preventing individuals or small groups of individuals from being able to unfairly determine someone else’s value. Self owned contribution data can help with pushing more power to the edges by enabling contributors to have more control over their data and reputation.
+Not every idea will succeed, and some teams won't work well together. Individual logs help identify the best contributors even when an idea fails or a team breaks down, by showing who was most effective. Contributors who can prove they were effective are easier to consider for other, more successful ideas and teams.
 
 
 
-**Flexible information usage**
+**Self-awareness and accountability**
 
-Information about an idea being executed can be highlighted in someones contribution log. This can also include which milestone would be relevant to the contribution efforts. This added context means that an aggregate of different peoples individual contribution logs can help to create project based information such as the total contribution efforts towards an idea in the last month or the amount of contribution efforts that have been made towards a certain project milestone. This flexibility in information composition means it becomes much easier to view contribution efforts in a format that is most useful to the viewer.
-
-
-
-## **Opportunities for Web3 ecosystems**
+When contributors can easily see how their performance compares with others', they become more aware of it, and more accountable for matching or exceeding what others achieve.
 
 
 
-**Open source contribution data**
+**Empowering contributors**
 
-Open source data could help with creating highly insightful information for better understanding the performance of a contributor or cohort of contributors. Public contribution data could help with identifying skills gaps and areas of improvement that the contributors could work on to become more performant or to generate more impact. Measurable contribution data will become increasingly valuable over time as now historical comparisons can be made and these learnings can then lead to more experiments that identify system and process improvements.
-
-
-
-**Self sovereign identity adoption**
-
-Contribution logs could be attached to the identity of the contributors who submit these logs. These logs could be a great use case that helps with building up useful identity tooling within an ecosystem. Contributors could start submitting contribution logs to start building their own reputation at any time. Permissionless identity tooling with verifiable contribution logs could really help with enabling emerging talent from anywhere in the world with getting recognised and rewarded for their efforts.
+Being able to show high performance or impactful results helps contributors build their reputation. Capable, high-performing contributors who can easily show what they can do should find it easier to be paid fairly, and rewarding those who work harder or more effectively aligns incentives with creating impact. A public record of what a contributor has achieved, and which skills they are strongest in, also makes it easier for teams and projects to check that a contributor suits their work. The easier it is to prove their ability, the more control contributors have over choosing the work that interests them most, and the more likely they are to be paid fairly for their skill.
 
 
 
-**Trust based networks**
+**Fewer intermediaries**
 
-Verifiable contribution data could be used to initiate some form of a trust based network that people use to prove someone's competency and reliability. Communities could start using this information as a form of identification and a way to trust certain individuals due to the reputation they’ve built and the common connections they share. These networks of provable contribution effort could lead to new working arrangements between contributors based on the trust in these verified contributions. These emerging networks could also result in the development of number of new identity related use cases that build on top of these connections and data.
+Web3 networks can create a more democratic, peer-reviewed way to assess performance and impact, reducing the need for intermediaries such as managers and leaders, and stopping them having too much control over what people are paid. Measuring contributions well creates a more open, free market for individuals. Contributors who own their contribution data can use it to influence their pay and career, and it stops individuals or small groups unfairly deciding someone else's value, pushing more power to the edges.
+
+
+
+**Flexible use of information**
+
+A contributor's log can note which idea, and which milestone, their work relates to. Combining people's individual logs can then produce project-level information, such as the total work on an idea last month or towards a particular milestone, so that work can be viewed in whatever form is most useful.
+
+
+
+## Opportunities for Web3 networks
+
+
+
+**Open contribution data**
+
+Open data could give valuable insight into the performance of a contributor or group of contributors, and help identify missing skills and areas where contributors could improve their performance or impact. Measurable data becomes more valuable over time, as comparisons over time become possible and lead to experiments that improve systems and processes.
+
+
+
+**Self-sovereign identity**
+
+Logs could be attached to the identities of the contributors who submit them, making them a great use case for building identity tools on a network. Contributors could start building their reputation at any time by submitting logs, and permissionless identity tools with verifiable logs could help emerging talent anywhere in the world get recognised and rewarded. See [self-sovereign identity opportunities](../self-sovereign-identity-opportunities.md).
+
+
+
+**Networks of trust**
+
+Verifiable contribution data could underpin networks of trust that people use to show someone's ability and reliability. Communities could use it as a form of identification, trusting people because of the reputation they have built and the connections they share. These networks could lead to new working arrangements based on trust in verified contributions, and to new identity uses built on top of them.

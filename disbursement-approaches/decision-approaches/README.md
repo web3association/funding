@@ -1,124 +1,101 @@
 ---
 description: >-
-  Comparing the different decision approaches that could be used for selecting
-  priorities, ideas and contributors
+  How decisions on priorities, ideas and contributors could be made, and why
+  separate decisions that don't ask every voter to judge every idea score
+  highest.
 ---
 
-# Decision approaches
+# Decision approaches compared
 
 <figure><img src="../../.gitbook/assets/funding-decision-approaches-title.png" alt=""><figcaption></figcaption></figure>
 
-A high level overview of the key decisions that are made during funding are that voters are tasked with digesting any self selecting any relevant knowledge about an ecosystem before they then move onto selecting the most important priorities, ideas and contributors that could help with generating impactful outcomes for the ecosystem.
+In funding, voters take in whatever knowledge about the network they choose, and then choose the priorities, ideas and contributors most likely to create impact.
+
+<figure><img src="../../.gitbook/assets/funding-process-decisions.jpg" alt=""><figcaption></figcaption></figure>
+
+1. **Knowledge.** The knowledge available shapes every funding decision. Automated systems and one-off research or analysis can both give voters useful information, and better access to good sources helps voters make better-informed decisions.
+2. **Priorities.** Priorities highlight the network's most important problems and opportunities. Voters apply their own understanding and the knowledge available to decide which matter most at the time, and that choice often shapes which ideas and contributors are seen as most promising.
+3. **Ideas.** Ideas set out a solution that could address one or more priorities. Voters could help choose the most promising.
+4. **Contributors.** Contributors offer their time and skills to carry out ideas. Voters could help choose who is paid to carry out the most promising ideas.
+
+How these decisions are handled and combined greatly affects how flexible, scalable and complex funding decisions are.
 
 
 
-<div align="left">
+## The five approaches
 
-<figure><img src="../../.gitbook/assets/funding-process-decisions.jpg" alt="" width="563"><figcaption></figcaption></figure>
+Choosing knowledge is usually personal: each voter decides what information matters most, shaped by their own expertise and background. A community-wide decision on knowledge is worth exploring in future, but the comparison covers only priorities, ideas and contributors.
 
-</div>
-
-1. **Knowledge Selection** - Available knowledge within an ecosystem will play an important part in all of the selection processes involved in funding. Both automated systems and one off pieces of research or analysis can help with creating useful sources of information for voters. Voters having more access to quality knowledge sources will help ensure that they are more well informed when making any funding decisions.
-2. **Priority Selection** - Priorities help to highlight the most important problems and opportunities that exist in an ecosystem. Voters will apply their own understanding of the ecosystem and available knowledge to determine which priorities are the most important for the ecosystem at that moment in time. The selection of priorities can often influence which ideas and contributors get selected as the most promising and suitable for addressing those priorities.
-3. **Idea Selection** - Ideas help to articulate a solution which could be executed that would help with addressing one or multiple priorities. Voters could participate in selecting the most promising ideas that can help with addressing the existing priorities in an ecosystem.
-4. **Contributor Selection** - Contributors offer their time and skills to help with the execution of ideas. Voters could help with selecting the contributors that should be compensated and responsible for the execution of the most promising ideas.
-
-
-
-How different decisions are handled and composed together will greatly influence the flexibility, scalability and complexity of funding process decision making.
+* [**Fully combined decision**](fully-combined-decision.md)**.** Priorities, ideas and contributors are all chosen in one decision.
+* [**Idea and contributor combined decision**](idea-and-contributor-combined-decision.md)**.** Priorities are chosen separately, then ideas and contributors are chosen together.
+* [**Independent decisions**](independent-decisions.md)**.** Priorities, ideas and contributors are each chosen separately, and voters are encouraged to take part in all three.
+* [**Passive idea selection**](passive-idea-selection.md)**.** Separate decisions, with voters encouraged to vote on ideas only in the areas that interest them.
+* [**Delegated idea selection**](delegated-idea-selection.md)**.** Separate decisions, with voters sharing their views on ideas in a community vote, while the contributors they chose decide which ideas to carry out.
 
 
 
-## Approaches for handling priority, idea and contributor decisions
+## Scores
 
-The selection of knowledge is often a personal choice where the voter will self determine what pieces of information they believe are most important, this is naturally influenced by their expertise and background. An open and community wide decision process could be used to select knowledge, this is something worth considering in the future. For this initial decision comparison we will just focus on the selection of priorities, ideas and contributors.
-
-
-
-A number of decision approaches could be used to select which priorities, ideas and contributors are the most important or promising. A selection of these approaches include:
-
-* [**Fully combined decision**](fully-combined-decision.md) - The selection of priorities, ideas and contributors all happens in the same selection process.
-* [**Idea & contributor combined decision**](idea-and-contributor-combined-decision.md) - The selection of priorities happens independently and then the selection of ideas and contributors happens in the same process.
-* [**Independent decisions**](independent-decisions.md) - The selection of priorities, ideas and contributors happen all in separate processes. Voters are encouraged to participate in all of the decisions.
-* [**Passive idea selection**](passive-idea-selection.md) - The selection of priorities, ideas and contributors happen as separate decisions. Voters are encouraged to participate in idea selection in the areas they are interested in participating.
-* [**Delegated idea selection**](delegated-idea-selection.md) - The selection of priorities, ideas and contributors happen as separate decisions. Voters are encouraged to participate in sharing their preferences of which ideas are most promising in a community vote, however the responsibility of actually selecting which ideas will be executed is delegated to the contributors that the voters have selected.
-
-
-
-To compare these decision approaches a number of [factors have been considered](factors-for-consideration.md) and then applied to each approach to try and determine any strengths and weaknesses of each one.
+Each approach is scored out of 5 on five factors. Four are treated as very important, with a maximum score of 5. Funding outcome influence is treated as fairly important, so its points are scaled to a maximum of 4, giving a maximum total of 24. [How decision approaches are scored](factors-for-consideration.md) explains each factor. For voter expressiveness and funding outcome influence, a high score means more. For the other three, a high score means less time or less complexity.
 
 <figure><img src="../../.gitbook/assets/funding-decision-approaches.png" alt=""><figcaption></figcaption></figure>
 
-The most expressive, flexible and least complex of the decision approaches outlined above were those that adopted independent processes for decision making to select the most important priorities, ideas and contributors.
+| Approach                               | Participation time | Decision complexity | Voter expressiveness | Funding outcome influence | Decision change complexity | Total |
+| -------------------------------------- | ------------------ | ------------------- | -------------------- | ------------------------- | -------------------------- | ----- |
+| Fully combined decision                | 1                  | 2                   | 1                    | 4                         | 1                          | 9     |
+| Idea and contributor combined decision | 2                  | 2                   | 3                    | 4                         | 3                          | 14    |
+| Independent decisions                  | 3                  | 3                   | 5                    | 4                         | 5                          | 20    |
+| Passive idea selection                 | 4                  | 4                   | 5                    | 4                         | 5                          | 22    |
+| Delegated idea selection               | 5                  | 5                   | 5                    | 3.2                       | 5                          | 23.2  |
 
 
 
-The differences between passive idea selection and delegated idea selection have been explored in more detail here:
-
-{% content-ref url="../../outcome-influence/contributor-vs-voter-idea-selection.md" %}
-[contributor-vs-voter-idea-selection.md](../../outcome-influence/contributor-vs-voter-idea-selection.md)
-{% endcontent-ref %}
+## Main findings
 
 
 
-**Decision approaches analysis**
+**Separate decisions work best**
 
-{% content-ref url="factors-for-consideration.md" %}
-[factors-for-consideration.md](factors-for-consideration.md)
-{% endcontent-ref %}
-
-{% content-ref url="fully-combined-decision.md" %}
-[fully-combined-decision.md](fully-combined-decision.md)
-{% endcontent-ref %}
-
-{% content-ref url="idea-and-contributor-combined-decision.md" %}
-[idea-and-contributor-combined-decision.md](idea-and-contributor-combined-decision.md)
-{% endcontent-ref %}
-
-{% content-ref url="independent-decisions.md" %}
-[independent-decisions.md](independent-decisions.md)
-{% endcontent-ref %}
-
-{% content-ref url="passive-idea-selection.md" %}
-[passive-idea-selection.md](passive-idea-selection.md)
-{% endcontent-ref %}
-
-{% content-ref url="delegated-idea-selection.md" %}
-[delegated-idea-selection.md](delegated-idea-selection.md)
-{% endcontent-ref %}
+The approaches that choose priorities, ideas and contributors in separate decisions are the most expressive and flexible, and the least complex.
 
 
 
-## Considerations for handling knowledge
+**Voters don't need to judge every idea**
 
-At the point of making any funding decision the voters involved will have some pre-existing knowledge based on their own experiences and skill sets as well as having access to any publicly available knowledge about the ecosystem, other ecosystems and relevant topic areas.
-
-Voters will decide how much time they want to spend on identifying new knowledge that could help them with making more informed funding decisions. Voters may decide not to digest new information for a number of reasons. One could be because they don't trust the source of the new information. Another reason could be that they believe they already have enough knowledge to make informed decisions. Another reason could be they simply don't have enough time available to go through the knowledge sources.
-
-A funding process will benefit from making it easy to access knowledge that is relevant and accurate so that voters are able to make more well informed funding decisions. Some example areas that could help voters are if they could easily find out what has been funded historically, what priorities or ideas have been completed and which ideas or contributors have been historically the most effective at generating impact for the ecosystem.
-
-For more complex funding processes there could be value in exploring how a knowledge selection process could be introduced before voters select priorities, ideas and contributors. Voters may benefit from being able to share and vote on the relevance and accuracy of different sources of knowledge to help with the process of making the community more well informed for upcoming decisions. The most important pieces of knowledge could then become more well known across an ecosystem due to this collective effort to identify quality information sources.
+Passive and delegated idea selection both cut the time and complexity of taking part, because they don't expect every voter to judge every idea. [Voter or contributor idea selection](../../outcome-influence/contributor-vs-voter-idea-selection.md) compares the two in detail.
 
 
 
-## Prioritising certain funding outcomes
+## Handling knowledge
 
-A key question to ask when adopting any of these different funding decision approaches is what types of outcomes are most important? What outcomes should the treasury funding process be optimising for? There could be many different outcomes that are important to each ecosystem, each of which those ecosystems may then want to quantify and optimise over time. The following are simply examples, and not even necessarily good ones! Many other potential outcomes can exist that could be optimised for.
+When making any funding decision, voters bring their own knowledge, experience and skills, and can draw on public information about the network, other networks and relevant topics.
 
+Voters decide how much time to spend finding new knowledge. They may not take in new information because they don't trust its source, because they believe they already know enough, or because they don't have time.
 
+A funding process benefits from making relevant, accurate knowledge easy to find. Voters could be helped by being able to see easily what has been funded before, which priorities and ideas have been completed, and which ideas and contributors have created the most impact.
 
-**Maximising decision involvement**
-
-One potentially desirable outcome for an ecosystem could be that a treasury system maximises the involvement of voters in every funding decision. Achieving this outcome would mean the entire community will need to be able to vote on any part of the funding process and the systems and processes should help with actively encouraging voters to get involved in all available decisions. The independent processes approach could be one suitable way to achieve this type of outcome as voters would be encouraged to vote on everything and voters would also be able to vote on exactly what they want in each process without any compromise on their preferences. The reasons this property might not be desirable are that it might not be practical to try and expect or encourage voters to participate in every decision in the funding process. The larger the ecosystem is the harder this would be to achieve. This higher complexity at scale is a reason why approaches such as passive or delegated idea selection can be considered as alternatives.
-
-
-
-**Maximising participation scalability**
-
-Maximising the amount of participation in the funding process would mean making it easier and faster for voters to participate in the funding process. The easier and quicker it is for voters to participate in the funding process the more easy it will be for the funding process to scale the amount of participation to a larger audience. Optimising for this outcome will mean reducing the total time required and overall decision complexity as much as possible to achieve a higher amount of participation across a larger community. If this was the primary concern for a treasury system then considering the delegated idea selection approach could potentially be a suitable option. This reduces some of the required involvement from the voter and leans towards increasing the simplicity and speed of the funding decisions.
+For more complex funding processes, a knowledge selection step before choosing priorities, ideas and contributors could be worth exploring. Voters could share and vote on how relevant and accurate different sources are, so that the most important knowledge becomes widely known across the network before upcoming decisions.
 
 
 
-**Maximising both participation scalability and decision involvement**
+## Choosing what to optimise for
 
-Trying to get all community members to decide on every decision can be a difficult outcome when trying to scale the amount of participation to a larger audience. Time consuming funding decisions can easily lead to voter apathy and disengagement, a problem that can increase as an ecosystem tries to scale. One way an ecosystem could achieve a balance in achieving both these outcomes could be by adopting a passive idea selection process. Under this approach all voters could still participate in the different funding decisions however at a system and process level it is the priorities and contributor selection that are encouraged as the main decisions that should be made by the community. This then leaves the idea selection as optional, helping to reduce the complexity and time taken to participate which helps with increasing participation scalability whilst also allowing for full decision involvement.
+A key question for any of these approaches is which outcomes matter most. Each network may care about different outcomes, and may want to measure and optimise them over time. The examples below are just that, examples, and not necessarily good ones.
+
+
+
+**Maximum decision involvement**
+
+A network might want every voter involved in every funding decision. That means the whole community can vote on any part of the process, and the systems encourage everyone to take part in every decision. Independent decisions could suit this, since voters are encouraged to vote on everything, exactly as they prefer. But it may not be practical to expect voters to take part in every decision, and the larger the network, the harder it gets. That is why passive and delegated idea selection are worth considering.
+
+
+
+**Maximum participation scalability**
+
+Making it easier and quicker to take part helps a funding process scale to more people. Optimising for this means cutting the time and complexity of decisions as far as possible. Delegated idea selection could suit this, as it asks less of voters and makes decisions simpler and faster.
+
+
+
+**Both at once**
+
+Getting every community member to make every decision is hard at scale, and time-consuming decisions easily lead to voter apathy, which grows as a network grows. Passive idea selection could balance the two. Every voter can still take part in every decision, but the process encourages the community to focus on choosing priorities and contributors, leaving idea selection optional. That cuts the time and complexity of taking part, helping participation scale, while still allowing full involvement.

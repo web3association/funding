@@ -1,73 +1,75 @@
 ---
 description: >-
-  Incentive approach for compensating contributors time spent on executing any
-  idea
+  Each contributor is paid for their time, and can work on whichever ideas
+  create the most impact. Score: 28 out of 30.
 ---
 
 # Contributor time incentives
 
-<div align="left">
+<div align="left"><figure><img src="../../.gitbook/assets/contributor-time-incentives.png" alt="" width="225"><figcaption></figcaption></figure></div>
 
-<figure><img src="../../.gitbook/assets/contributor-time-incentives.png" alt="" width="225"><figcaption></figcaption></figure>
-
-</div>
+Contributors submit a proposal with their personal and professional information, contribution history, expected pay and how long they plan to contribute. If chosen, they are paid that amount over the agreed period, for example monthly for six months. To be paid each time, they submit a contribution log showing the work they did over the period. Contributors help address priorities by carrying out ideas that are suggested and maintained in a separate process. Salary ranges could be suggested as guidance, and lower and upper limits could even be set as system parameters. The comparison assumes no limits are set, because of the governance complexity they bring and the ways they could restrict how contributors take part.
 
 
 
-**Overview**
+## Scores
 
-Contributors would provide their personal, professional, contribution history information and expected compensation and suggested duration of contribution when submitting their contributor proposal. If selected the contributor would be paid their compensation amount over the defined period of time such as monthly for six months. Contributors would need to submit a proof of contribution log to provide evidence of the work they’ve done over that period of time to be eligible to receive the next round of compensation. Contributors would be help with addressing priorities by executing ideas that have been suggested and maintained in a separate process. Contributor salary ranges could be suggested as guidance for contributors to consider when making a proposal. Salary lower and upper bound ranges could also potentially be mandated through system parameters. For this example no mandated salary ranges would be applied due to the inherited governance complexity and limitations it could cause in how contributors want to participate.
-
-
-
-**Very low budgeting complexity (Score - 5)**
-
-* **Budget planning complexity** - Contributors only need to state what their expected compensation will be for the period that they would be contributing for. The complexity for budget planning for salaries is reduced by the fact that there is already a lot of market data available about the different roles that exist and the salary ranges they get paid. It is ultimately up to the contributor to determine what they are happy with and the community to decide whether they accept or decline that budget. Contributors will also be able to provide evidence of previous roles and the attached compensation or provide contribution history to help with justifying their compensation request.
-* **Execution scope risks** - The scope is time based and only focussed on one individual, meaning there are no risks of the proposal taking longer or shorter than expected. The contributor will simply be compensated for the contribution time that was requested and approved. If the contributor provides evidence that shows their month of contribution effort they will be eligible to receive the next round of compensation.
-
-
-
-**Voter decision complexity (Score - 5)**
-
-* **Ease of understanding** - Voters only need to understand who the contributors are along with any education, professional background and contribution history to make a judgement on how impactful each contributor could be for the ecosystem. Voters would be able to see existing market data about salaries and experience levels and then can compare this information with all of the different contributors. The voters can reuse the same market information to determine if the contributor matches up with the compensation requested and also can easily compare contributors to better inform their decisions.
-* **Ease of comparison** - The information being requested by each contributor is similar and easy to structure for making it very easy to compare many contributors. This ease of comparison will make it much easier for voters to select the most promising candidates from a large list of options.
+| Factor                    | Score            | Why                                                           |
+| ------------------------- | ---------------- | ------------------------------------------------------------- |
+| Budgeting complexity      | 5                | Contributors only state their expected pay                    |
+| Voter decision complexity | 5                | Contributors are easy to compare against market rates         |
+| Governance complexity     | 5                | Pay goes straight to each individual                          |
+| Game theory risk          | 4                | Limited to inflating credentials or effort, which logs expose |
+| Contribution flexibility  | 5                | Contributors can move to any idea or priority at any time     |
+| Income stability          | 4                | Steady pay, and good contributors are likely chosen again     |
+| **Total**                 | **28 out of 30** |                                                               |
 
 
 
-**Low governance complexity (Score - 4)**
+## Budgeting complexity: Very low
 
-* **Incentive distribution risks** - There aren't any risks around incentive distribution with a contributor time incentive approach as the entire incentive is allocated to a single individual. All of the compensation would be released to the individual after each month's worth of execution efforts are verified. This removes the governance complexity of managing any of the allocated assets as the incentive is not moving through an intermediary step and being distributed between many contributors.
-* **Size of compensation risk** - The compensation would only cover an individual's salary meaning there would be less opportunity or incentive for corruption and misuse of funds as the incentive is targeted to one individual's compensation.
-* **Community moderation complexity** - There is at least moderate complexity for a community to remove bad actors as the community will need to compare the individuals contribution logs and determine which of those is the worst and of those which do not meet the expected standard. One way to reduce the potential impact of bad actors being selected is to adopt some form of probation period to more easily prevent those contributors from receiving future funding without the need for any community intervention. A key benefit of attaching the incentive directly to the contributors is that if a contributor isn’t performing well on one idea they could redirect their efforts to another idea immediately. This increases the impact of community engagement and feedback with contributors as they could more easily identify any ongoing issues and provide constructive feedback that supports those contributors in generating impact in other areas.
-
-
-
-**Low game theory risks (Score - 4)**
-
-* **Proposal submissions** - It would be difficult to post multiple proposals as a contributor without lying about their background in the other proposals as otherwise all the proposals would be duplicates. If a contributor did try to make multiple submissions it would become more obvious once they start trying to receive funding due to any onboarding checks, video calls or contribution logs. Any attempt to receive funding from duplicate proposals would cause long lasting damage to their reputation.
-* **Proposal details** - Contributors are incentivised to exaggerate or lie about their credentials and background to increase their chances of being selected. Some of these claims could be verified by checking with educational entities or previous employers. Over time if verifiable credentials are adopted more widely this will offer one potential solution to this problem around verification. If a contributor lies about their background there is at least a moderate chance that this becomes more obvious during any onboarding or initial contribution outputs.
-* **Execution timeline** - Contributors would only be able to request an amount of funding that is based on the time they would be contributing. To receive compensation they would also need to provide contribution log evidence to prove that they had executed work over the previous month so they become eligible for future months. The only thing the contributor could easily do is lie about how much work they did in the month by potentially using other people's efforts masked as their own or exaggerating how long it took to complete their own work. Once caught the contributor would be unlikely to be selected in the funding process again and could also damage their prospects in other ecosystems across the industry.
-* **Execution verification** - Contributors could lie about their contribution efforts to attempt to get compensated for work they didn’t do. If this work can be proven to be someone else’s efforts the contributor would have a high risk of causing long term reputation damage that they can’t remove.
-* **Malicious voters** - If a handful of voters were trying to benefit themselves or other people they know through their voting behaviour they would struggle to get more funding than they are able to allocate to the individuals that they are trying to support. Those individuals would only be able to request compensation to pay for their salaries.
-* **Voting outcomes** - There is a much lower risk of contribution efforts not being directed to novel research and innovation as contributors would not be prevented from identifying and working on any of these areas themself. Contributors are who would be responsible for selecting the most impactful opportunities to work on. Attaching the incentive to contributors helps to remove the need for the wider community to approve every idea that will get executed and gives more autonomy to the contributors who should be well informed enough to judge what areas are most worth spending their time on to try and generate impact for the ecosystem.
+* **Budget planning.** Contributors only need to state what they expect to be paid for the period they will contribute. Plenty of market data exists on roles and salary ranges, which makes this simpler. It is up to the contributor what they are happy with, and up to the community whether to accept it. Contributors can also show evidence of previous roles and pay, or their contribution history, to justify their request.
+* **Scope risk.** The scope is a period of time for one person, so there is no risk of the work taking longer or shorter than expected. The contributor is paid for the time requested and approved, and becomes eligible for the next payment by showing evidence of each month's work.
 
 
 
-**Very high contribution flexibility (Score - 5)**
+## Voter decision complexity: Very low
 
-* **Changing an existing idea** - A contributor could change an idea as many times as they like as they are being paid for their contribution time. There is no added complexity for contributors to change how an existing idea gets executed.
-* **Contributing to a different idea** - A contributor could redirect their efforts for any amount of time to other ideas in the ecosystem if they believe another idea will generate more impact than the current one they are working on. There is no added complexity for contributors to start contributing towards a different idea.
-* **Contributing to a different priority** - Same as the above. There is no added complexity for contributors to start contributing towards a different priority.
-* **Incentive complexities** - Contributors wouldn't need to come to agreement with any other initiative or spend time considering how much they should be compensated as they will already be allocated the amount the requested for helping with execution efforts.
-* **Moderation complexity** - No approval process is needed for contributors to change an existing idea or when they allocate their contribution efforts towards a different idea or priority.
+* **Understanding.** Voters only need to understand who the contributors are, along with their education, professional background and contribution history, to judge how much impact each could have. They can check market data on salaries and experience levels, reuse it to judge whether each contributor's request is fair, and easily compare contributors.
+* **Comparison.** Each contributor provides similar information, which is easy to structure, so many contributors can be compared easily. That makes it much easier for voters to choose the most promising from a long list.
 
 
 
-**High income stability (Score - 4)**
+## Governance complexity: Very low
 
-* **Likelihood of future income** - If contributors are selected based of their merits, such as their contribution history and professional background, the chances of being selected for future compensation could be quite high for well performing contributors. Providing contributors are able to provide evidence about their contributions made the chance that high performers get selected again should increase over time as the ecosystems ability to measure contributors performance and impact generated is improved.
-* **Compensation accuracy** - Contributors would be paid for their time spent executing ideas that help to execute the funded idea. The compensation would be agreed ahead of time and the contributor could expect high stability over the income they receive whilst they are contributing to the ecosystem.
+* **Payment risk.** There are no risks in paying out funds, because all the funding goes to a single individual, released after each month's work is verified. Nothing passes through an intermediary to be shared between many contributors.
+* **Size of payment.** Payment only covers one person's salary, which leaves less opportunity or incentive for corruption and misuse.
+* **Moderation.** Removing bad actors still takes some effort, as the community has to compare contribution logs and decide which fall short of the expected standard. A probation period could limit the damage, stopping poor contributors from receiving further funding without community intervention. Because pay is tied to the contributor, a contributor who isn't doing well on one idea can move to another straight away, which makes community feedback more useful in helping contributors create impact elsewhere.
 
 
 
-**Total score = 28 / 30**
+## Game theory risk: Low
+
+* **Proposal submissions.** Submitting several proposals would mean lying about their background, as otherwise the proposals would be duplicates. Any attempt would become obvious through onboarding checks, video calls or contribution logs, and would do lasting damage to their reputation.
+* **Proposal details.** Contributors have an incentive to exaggerate or lie about their credentials and background. Some claims can be checked with educational institutions or previous employers, and wider use of verifiable credentials could help further. Lies are reasonably likely to become obvious during onboarding or in early work.
+* **Payment period.** Contributors can only ask for pay based on the time they will contribute, and must provide contribution logs each month to remain eligible. The main way to cheat is to claim others' work as their own, or to exaggerate how long work took. Once caught, they are unlikely to be chosen again, and could harm their prospects across the industry.
+* **Verifying the work.** Contributors could lie about their work to be paid for work they didn't do. If it can be shown to be someone else's, they risk lasting damage to their reputation.
+* **Malicious voters.** Voters trying to benefit themselves or people they know can only direct funding to individuals, who can only ask for enough to pay their salaries.
+* **Voting outcomes.** Novel research and innovation is much less likely to be neglected, because nothing stops contributors from finding and working on it themselves. Contributors choose the most impactful opportunities, so the wider community doesn't need to approve every idea, and contributors, who should be well informed, have the freedom to judge where their time creates the most impact.
+
+
+
+## Contribution flexibility: Very high
+
+* **Changing an idea.** Contributors can change an idea as often as they like, as they are paid for their time. This adds no complexity.
+* **Working on another idea.** Contributors can move their efforts to any other idea, for any length of time, if they believe it will create more impact. This adds no complexity.
+* **Working on another priority.** As above, this adds no complexity.
+* **Payment complications.** Contributors don't need to agree terms with any other initiative or work out how they should be paid, as their pay is already agreed.
+* **Moderation.** No approval is needed to change an idea, or to move to another idea or priority.
+
+
+
+## Income stability: High
+
+* **Future income.** If contributors are chosen on merit, such as their contribution history and professional background, those who perform well are quite likely to be chosen again. As long as contributors can provide evidence of their contributions, high performers should become more likely to be chosen again as the network gets better at measuring performance and impact.
+* **Accuracy of pay.** Contributors are paid for the time they spend carrying out ideas. Pay is agreed in advance, so contributors can expect stable income while they contribute.

@@ -1,37 +1,40 @@
 ---
 description: >-
-  Listing the execution incentive approaches which are not suitable for handling
-  the majority of incentives
+  Why no incentives, task, impact and performance incentives can't handle most
+  of a large network's funding, though some work well alongside another
+  approach.
 ---
 
 # Unsuitable incentive approaches
 
-The incentive approach comparison aims to compare the different incentive approaches that could be used to compensate the majority of contribution efforts in a medium to large ecosystem. The scale and complexity of the contribution efforts involved in these ecosystems require suitable incentive approaches. Highly skilled contributors need to be effectively incentivised to participate in supporting and growing an ecosystem.
+The incentive comparison looks at approaches that could pay for most of the work in a medium or large network. Work at that scale and complexity needs suitable incentives, so that highly skilled contributors are motivated to support and grow the network.
 
-There are a number of the [execution incentive approaches](../../incentives/contribution-incentive-approaches.md) that would not be very suitable for handling the majority of the incentives made available by larger ecosystems.
+Several of the [contribution incentive approaches](../../incentives/contribution-incentive-approaches.md) wouldn't suit most of a large network's funding.
 
 
 
 ## No incentives
 
-Providing no incentives for skilled contributors to help with developing and supporting an ecosystem is not sustainable over the long term. This problem applies regardless of whether this incentive approach was attached to priorities, ideas or contributors.
-
-Even if skilled contributors were willing to give large amounts of time up for free and not be compensated for those efforts there would be the issue that their contribution efforts lead to making these ecosystems more valuable. This means they are working for existing owners of that ecosystem for their benefit and proportionally making them wealthier at their own expense. The incentives are not aligned with this approach.
+Paying skilled contributors nothing is not sustainable over the long term, whether the approach is tied to priorities, ideas or contributors. Even if skilled contributors were willing to give a lot of time for free, their work makes the network more valuable, so they would be working for the network's existing owners, making them wealthier at their own expense. The incentives aren't aligned.
 
 
 
 ## Task incentives
 
-Task incentives are a great way for creating an incentive for contribution that needs to be scaled to a large number of people. A good example could be creating an incentive for people to answer a survey or another could be for rewarding voters for participating in decision making. This approach is not suitable for handling the majority of the funding being disbursed by a larger ecosystem due to the governance overhead in trying to create tasks for every possible different problem and opportunity. Much of what contributors will be working on is unique or more narrow in focus and completed by multiple separate teams working on their own specific areas. Novel research and innovation is also not something that can easily be turned into a repeatable task based incentive that can be planned out ahead of time.
+Task incentives are a great way to reward contributions that need to scale to large numbers of people, such as answering a survey or taking part in a vote. They don't suit most of a large network's funding, because creating tasks for every possible problem and opportunity adds too much governance overhead. Much of contributors' work is unique or narrowly focused, carried out by separate teams in their own areas, and novel research and innovation can't easily be planned in advance as repeatable tasks.
 
 
 
 ## Impact incentives
 
-Impact incentives focus on rewarding contributors based on the impact they generate for the ecosystem due to their contribution efforts. The immediate flaw with this approach is that impact is not known ahead of time meaning that contributors would be required to work for a period of time before impact can be defined and measured meaning there could easily be a large delay before they would be compensated. This lack of stability and uncertainty would make it much more problematic for contributors to participate in an ecosystem as they would have little certainty that they will be paid for their efforts. Measuring impact is also very difficult as there are many different outcomes that could create impact that aren’t necessarily quantifiable. Some areas of work, such as complex protocol design, could take much longer periods of time before any impact is generated. These situations could easily lead to higher amounts of tension and conflict if governance decisions misallocated the incentives available due to not taking enough of these factors into account when measuring impact. Impact incentives are not very suitable as a main incentive approach to handle the majority of funding. Impact incentives can be highly effective as an supplementary approach to enhance another incentive approach that was adopted. If an ecosystem did want to increase their allocation of funding to use impact incentives over time, the key outcome the ecosystem will want to achieve is that they become increasingly effective at accurately understanding and measuring impact so that the incentives made available are not poorly allocated.
+Impact incentives reward contributors for the impact their work creates. The immediate flaw is that impact isn't known in advance: contributors would have to work for some time before impact could be defined and measured, and could wait a long time to be paid. That uncertainty would make it much harder for contributors to take part. Impact is also hard to measure, as many impactful outcomes aren't easily quantified, and some work, such as complex protocol design, can take a long time to create any impact. Governance decisions that misallocate rewards by overlooking these factors could easily cause tension and conflict.
+
+Impact incentives don't suit most funding, but can work very well alongside another approach. A network that wants to pay more through impact incentives over time needs to get steadily better at understanding and measuring impact accurately, so that rewards aren't misallocated.
 
 
 
 ## Performance incentives
 
-Performance incentives focus on rewarding contributors based on their performance when executing and supporting the ecosystem. Performance incentives are a great way to ensure contributors who put larger amounts of effort in get the recognition deserved and rewarded for their contribution efforts. A similar flaw with this approach is that the performance of a contributor is not known ahead of time. This means that contributors would need to make a certain amount of contribution effort first before their performance can be assessed and compensated. Measuring performance also has some similar complexities to measuring impact where some contributors could create impact for an ecosystem in a multitude of different ways. Some contributors could be software developers who are responsible for creating code but are also excellent mentors to other contributors in the space. They might produce less code each month due to this but they also might have increased the productivity of other developers by a large margin. How should any reviewers of that process fairly determine who has performed better? There can be a reasonable answer to this question however it increases the complexity of using this approach for the majority of the incentive being made available. Due to this complexity this incentive works well as an supplementary incentive approach for improving the compensation of people who have made more effort in an ecosystem than others. If the majority of the incentives being made available are handled with performance incentives then the accuracy of the performance reviewing process needs to be very high as it would have a large influence on exactly what contributors get paid. This could easily lead to situations where contributors who were performant and impactful in others ways are not correctly recognised and compensated which could lead to conflicts and disengagement from the ecosystem. If an ecosystem wants to increase the amount of incentive that gets distributed through a performance incentive they will need to make sure their ability to identify, measure and compare the performance of each contributor is highly accurate.
+Performance incentives reward contributors for how well they work, so that those who put in more effort are recognised. The same flaw applies: performance isn't known in advance, so contributors would have to work before being assessed and paid. Performance is also hard to measure, because contributors can help a network in many ways. A software developer who is also an excellent mentor might write less code each month, but greatly increase other developers' productivity. Who performed better? There can be a reasonable answer, but working it out adds complexity if most funding depends on it.
+
+Performance incentives work well alongside another approach, rewarding those who have done more. If most funding were paid this way, the review process would need to be very accurate, since it would decide what contributors are paid. Otherwise, contributors who perform well or create impact in other ways may go unrecognised, leading to conflict and disengagement. A network that wants to pay more through performance incentives needs to identify, measure and compare each contributor's performance very accurately.

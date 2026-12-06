@@ -1,54 +1,59 @@
 ---
 description: >-
-  Listing the different decision factors that will be considered for each
-  funding decision approach
+  The five factors each decision approach is scored against, and what earns a
+  high or low score.
 ---
 
-# Decision factors for consideration
+# How decision approaches are scored
 
-The [methodology](https://docs.treasuries.io/analysis/approach-comparison-methodology) used for this approach comparison is documented separately.
-
-
-
-**Voter participation time required**
-
-* **Description** - Voter participation time required concerns how much time the voter must spend to participate in the voting process.
-* **Maximum score** - 5, Very important. It will be vital for funding processes to minimise the required time it takes for voters to participate so that the maximum number of voters can feasibly participate that are willing and capable of doing so. The higher the amount of time that is required to participate in voting the higher the likelihood of increasing voter apathy and disengagement.
-* **Scoring questions** - How much context and information is required for someone to be well informed in the process? How much time would need to be committed to participate? How long might it take to make a decision? Can the voter participate in only the decisions they’re interested in or capable of helping with or must they be involved in every part of the process covering priorities, ideas and contributors?
-* **Scoring** - Lower required time is good (Score - 5). Higher required time is bad (Score - 1).
+Each decision approach is scored out of 5 against the five factors below. Four are treated as very important, with a maximum score of 5. Funding outcome influence is treated as fairly important, with a maximum score of 4, so its points out of 5 are multiplied by 0.8. The highest possible total is 24. The Income and Governance spaces score their approaches the same way, and Treasuries describes [the comparison method](https://app.gitbook.com/s/qIN4B3DGHPqKOl7e6VuV/running-and-improving-a-treasury/how-approaches-are-compared) in full.
 
 
 
-**Voter decision complexity**
+## Participation time
 
-* **Description** - Determining how complex it is for a voter to make decisions when selecting their preferred priorities, ideas and contributors.
-* **Maximum score** - 5, Very important. The more complex the decision process is the easier it becomes for voters to make suboptimal decisions. It also becomes more likely that voters disengage with the process or simply delegate the decision to someone else.
-* **Scoring questions** - How complex is it for a voter to make an informed decision when they want to properly participate in one of the funding process votes? How fast can voters make an informed decision?
-* **Scoring** - Lower complexity is good (Score - 5). Higher complexity is bad (Score - 1).
+How much time a voter must spend to take part in voting.
 
-
-
-**Voter expressiveness**
-
-* **Description** - An expressive voting system means that voters are able to express their opinions and preferences through their voting decisions.
-* **Importance score** - 5, Very important. To properly understand what the current sentiment and preferences are of a community it is important that voters are able to express what their exact preferences are when voting and sharing their opinions.
-* **Scoring questions** - Can a voter specify exactly what their preferences are given a set of different decisions or are they limited in only being able to respond to what has been presented to them instead of their actual preferences? How much potential information is lost with the approach being taken?
-* **Scoring** - Higher expressiveness is good (Score - 5). Lower expressiveness is bad (Score - 1).]
+* **Why it matters:** funding processes need to keep the time it takes to vote as low as possible, so that as many willing and able voters as possible can take part. The more time voting takes, the more voter apathy and disengagement to expect.
+* **Questions asked:** How much context and information does someone need to be well informed? How much time would they need to commit? How long might a decision take? Can voters take part only in the decisions they are interested in or able to help with, or must they be involved in priorities, ideas and contributors alike?
+* **Scoring:** little time scores 5, and a lot of time scores 1.
 
 
 
-**Funding outcome influence**
+## Decision complexity
 
-* **Description** - Decisions made by voters are at their highest influence when it creates a fixed and exact outcome, one example could be a system parameter change. Alternatively voting outcomes might not produce fixed and exact outcomes and instead create influenced outcomes. For instance voters could prefer and vote on a high level idea but not have influence on how that idea is exactly executed and what is involved during execution.
-* **Maximum score** - 4, Fairly important. In many cases such as where the majority of incentives get allocated the voters will want to have a higher and more exact influence on where assets are disbursed. In other situations such as exactly what idea gets executed or how an idea is approached the importance of that influence might not be as important if there are more effective, scalable and efficient ways to handle those outcomes to generate the right outcomes.
-* **Scoring questions** - What influence does the voter have for each of the decisions in the suggested funding approach? Is any reduction in voter influence justified due to a potential approach?
-* **Scoring** - Higher influence is good (Score - 5). Lower influence is bad (Score - 1).
+How complex it is for a voter to choose their preferred priorities, ideas and contributors.
+
+* **Why it matters:** the more complex the decision, the easier it is for voters to make poor choices, and the more likely they are to disengage or simply delegate the decision to someone else.
+* **Questions asked:** How complex is it to make an informed decision in each vote? How quickly can a voter make an informed decision?
+* **Scoring:** low complexity scores 5, and high complexity scores 1.
 
 
 
-**Voter decision change complexity**
+## Voter expressiveness
 
-* **Description -** Voters sometimes change their mind on what is most important or promising based on new information or a changing environment. What complexities might emerge for an ecosystem that wants to change the priorities, ideas and contributors involved in the future due to the decision approach being taken?
-* **Maximum score** - 5, Very important. The more complex it is for an ecosystem to make changes to the existing priorities, ideas and contributors involved the slower that the funding process can become in adapting to important changes in its environment. This slower ability to manoeuvre and change can then lead to stagnation and slower adaptability.
-* **Scoring questions** - How easily can an ecosystem change their decisions in the future as new knowledge emerges which can influence which priorities, ideas and contributors are the most promising and suitable at that moment in time? How easily can contributors change their execution approach to react to a fast changing environment?
-* **Scoring** - Lower complexity is good (Score - 5). Higher complexity is bad (Score - 1).
+An expressive voting system lets voters express their opinions and preferences through their votes.
+
+* **Why it matters:** to understand the community's sentiment and preferences properly, voters need to be able to express exactly what they prefer.
+* **Questions asked:** Can voters say exactly what they prefer across a set of decisions, or can they only respond to the options put in front of them? How much information is lost?
+* **Scoring:** high expressiveness scores 5, and low expressiveness scores 1.
+
+
+
+## Funding outcome influence
+
+Votes have the most influence when they produce a fixed, exact outcome, such as a parameter change. Some votes influence outcomes less directly: voters might back a high-level idea without deciding exactly how it is carried out.
+
+* **Why it matters:** where most funding is allocated, voters will want a high and exact influence over where it goes. Elsewhere, such as exactly which idea is carried out or how, that influence may matter less if there are more effective, scalable and efficient ways to reach the right outcomes. The factor is therefore treated as fairly important rather than very important.
+* **Questions asked:** How much influence do voters have over each decision? Is any reduction in their influence justified by what the approach gains?
+* **Scoring:** high influence scores 5 points, and low influence scores 1, before scaling to a maximum of 4.
+
+
+
+## Decision change complexity
+
+Voters sometimes change their minds about what matters most, because of new information or a changing environment. This factor looks at how hard it is to change the priorities, ideas and contributors that have been chosen.
+
+* **Why it matters:** the harder it is to change existing priorities, ideas and contributors, the more slowly the funding process can adapt to important changes, which can lead to stagnation.
+* **Questions asked:** How easily can a network change its decisions as new knowledge shows which priorities, ideas and contributors are now most promising? How easily can contributors change how they work in a fast-changing environment?
+* **Scoring:** low complexity scores 5, and high complexity scores 1.

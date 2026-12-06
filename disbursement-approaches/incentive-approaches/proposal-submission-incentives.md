@@ -1,52 +1,48 @@
 ---
 description: >-
-  Considerations for how incentives could be used to encourage the submission of
-  proposals that are beneficial to the funding process
+  Whether submitting priorities, ideas and contributor proposals needs its own
+  incentive, and which incentives could work.
 ---
 
 # Proposal submission incentives
 
-The funding process requires information to be submitted by the community so decisions can be made regarding what priorities are the most important, which ideas look the most promising and which contributors should be selected to execute those ideas. Incentives could be used to encourage the submission of this information. Alternatively contribution incentives could be used to encourage the submission of different proposals and information. The submission approaches being considered can be found here:
-
-{% content-ref url="../../incentives/proposal-submission-incentive-approaches.md" %}
-[proposal-submission-incentive-approaches.md](../../incentives/proposal-submission-incentive-approaches.md)
-{% endcontent-ref %}
+The funding process depends on the community submitting information, so that decisions can be made about which priorities matter most, which ideas look most promising and which contributors should carry them out. Incentives could encourage people to submit this information, or the [contribution incentives](../../incentives/contribution-incentive-approaches.md) that pay contributors could cover it. [Proposal submission incentive approaches](../../incentives/proposal-submission-incentive-approaches.md) compares the options.
 
 
 
-## Priority
+## Priorities
 
-Incentives could be used to help encourage people to submit priorities that help with identifying what opportunities or problems exist in an ecosystem. A submission incentive could also help with encouraging proposers to add other existing information that provides evidence towards why a priority is actually important. An incentive could also be used to reward voters for participating in the selection of important priorities for the ecosystem.
+Incentives could encourage people to submit priorities that identify the network's problems and opportunities, and to add existing evidence showing why a priority matters. They could also reward voters for taking part in choosing priorities.
 
 
 
-**Potential incentive approaches**
+**Possible incentives**
 
-* **Selection incentive** - A selection incentive could be effective for encouraging a diversity of contribution by compensating the proposers who created priorities that were selected by the wider community. This could help increase the incentive for anyone in the community to submit priorities as they could be compensated for doing so if their priorities are selected by the community. This gives proposers more reason to allocate a sufficient amount of time in writing a more thorough submission about a priority with the relevant supporting evidence.
-* **No incentive** - Community set priorities can have a large influence on how treasury assets are allocated and used to generate impact. Due to this there is a natural incentive for community members to express their opinions on what priorities they believe are most important due to the possibility that those suggestions get selected and lead to generating impactful changes that benefit them and the wider community. A no incentive approach might also work because the submission of priorities does not need to be a complex process. There might be a need for ongoing maintenance of the information attached to a priority but this incentive does not need to be handled at the submission stage. Another reason a no incentive approach may be suitable is because the complexity of the average priority could be relatively low for smaller ecosystems or ecosystems that have a more focussed and narrow set of longer term goals. The more complex that priorities become, the more important it will be for that community to consider how incentives could help compensate for the increasing amount of contribution effort required for people to participate.
+* **Selection incentive.** Paying the people whose priorities the community chooses could encourage a wider range of contributions, as anyone could be paid if their priority is chosen. That gives proposers reason to spend enough time writing a thorough priority with supporting evidence.
+* **No incentive.** Priorities set by the community have a big influence on how treasury funds are used. Community members therefore have a natural reason to suggest priorities, since their suggestions could be chosen and lead to changes that benefit them and everyone else. No incentive may also work because submitting a priority needn't be complex. Keeping a priority's information up to date may need ongoing work, but that doesn't need rewarding at the submission stage. Priorities may also be fairly simple in smaller networks, or in networks with a narrow set of long-term goals. The more complex priorities become, the more a community needs to consider rewarding the growing effort involved.
 
 
 
 ## Ideas
 
-Incentives could be used to help encourage people to submit ideas that if executed help to address some of the existing priorities in the ecosystem. An incentive for idea proposals will need to consider how it encourages people to add all of the relevant information for voters to be well informed on whether an idea is a promising potential solution or not. Incentives could be used to reward voters for reading and voting on the selection of the most promising ideas.
+Incentives could encourage people to submit ideas that would address the network's priorities. Any incentive needs to encourage people to include all the information voters need to judge whether an idea is promising. Incentives could also reward voters for reading and voting on ideas.
 
 
 
-**Potential incentive approaches**
+**Possible incentives**
 
-* **No incentive** - Incentives do not need to be attached to the submission process for ideas if there is already an incentive available for compensating the community selected contributors. Contributors who get selected and compensated to help with the execution of ideas would already have the incentive to generate impact by submitting promising ideas that they could work on and executing those ideas. Creating a good idea helps to demonstrate to voters that contributors are well informed about a given topic area and provide evidence that these contributors are suitable for being selected for future compensation. The main potential issue with using no incentives is it could result in a smaller amount of participation from the wider community as they wouldn’t be compensated for suggesting ideas unless they were also becoming a contributor that gets compensated to execute those ideas. Community members would have no incentive to help with the idea submission process beyond the non-financial incentives that exist such as wanting to suggest and see positive change in the ecosystem.
-* **Selection incentive** - The selection of ideas could result in compensation for the authors that submitted that idea. This incentive could result in separating the responsibility of executing an idea with submitting an idea. Under this approach there could be a higher risk that an idea does not have the contributors required to execute an idea as intended if this has not been verified beforehand. However a benefit to providing some form of compensation for idea selection is it could help to encourage a wider diversity of ideas being submitted by the wider community and not just by those who are executing the ideas. If the contributors who are executing the ideas are already submitting high quality ideas this added selection incentive might not be necessary.
+* **No incentive.** Submitting ideas doesn't need its own incentive if chosen contributors are already paid. Contributors paid to carry out ideas already have reason to suggest promising ideas they could work on, and a good idea shows voters they understand an area well, making them more likely to be chosen in future. The main drawback is that the wider community may take part less, as people aren't paid for ideas unless they also become paid contributors. Their only incentives would be non-financial, such as wanting to see positive change in the network.
+* **Selection incentive.** The authors of chosen ideas could be paid. That separates suggesting an idea from carrying it out, which raises the risk that an idea lacks the contributors needed to carry it out as intended, unless this is checked beforehand. But it could encourage a wider range of ideas from the whole community, not just from those carrying them out. If the contributors carrying out ideas already submit high-quality ideas, this extra incentive may not be needed.
 
 
 
 ## Contributors
 
-Contributor proposal submissions can be seen as something similar to the submission of a CV or job application. Selected contributors will usually be paid for their contribution efforts to help with the execution of different ideas. This creates a natural incentive for people to submit proposals with any information about themselves so that they have the opportunity to be selected and become a compensated contributor. Incentives could potentially be used to help support a referral process to further attract the submission of contributor proposals. Incentives could also be used to reward voters that participate in the selection process.
+Submitting a contributor proposal is much like sending a CV or job application. Chosen contributors are usually paid for their work, which gives people a natural reason to submit information about themselves. Incentives could support a referral process to attract more contributor proposals, and could reward voters who take part in choosing contributors.
 
 
 
-**Potential incentive approaches**
+**Possible incentives**
 
-* **No incentive** - There is a natural incentive for contributors to submit their professional information and be considered as a potential candidate to help with the execution of ideas. Having no incentives for the submission process could be the simplest and most suitable option.
-* **Selection incentive** - A selection incentive may be useful for situations where contributors are referred by other people to join the ecosystem as a potential contributor. There are risks that this process is gamed by people who are only looking to extract this compensation. This risk would be more problematic in situations where contributors are not identity checked as this referral incentive could then be more easily and repeatedly abused.
+* **No incentive.** Contributors already have a natural reason to submit their professional information and be considered. No incentive could be the simplest and most suitable option.
+* **Selection incentive.** Rewarding people who refer new contributors may be useful, but it could be gamed by people only interested in the reward, especially if contributors' identities aren't checked, making the reward easier to claim again and again.

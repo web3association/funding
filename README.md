@@ -1,9 +1,13 @@
 ---
-description: Treasury funding resources overview
+description: >-
+  How a Web3 network's treasury can decide what to fund and who to pay, and
+  which approaches work best.
 ---
 
-# About
+# Overview
 
-<figure><img src=".gitbook/assets/funding-header (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/funding-header.png" alt=""><figcaption></figcaption></figure>
 
-Contributors are often able to request funding from an ecosystems treasury through a funding process. A Web3 ecosystem could adopt many different funding processes to help with allocating treasury assets towards initiatives that can generate impact for the ecosystem. These resources explore some of the ways that a Web3 funding process could be approached and developed. These resources cover the key parts of the funding process, what approaches could be the most promising to adopt and numerous other factors that could be considered when implementing a funding process.
+A Web3 network's treasury pays contributors to maintain and improve the network. How it decides what to fund, who to pay and how to check their work shapes how quickly the network improves, and how well its funds are used.
+
+Funding follows the same four-step [operating process](https://app.gitbook.com/s/qIN4B3DGHPqKOl7e6VuV/running-and-improving-a-treasury/operating-process) as running any treasury: gathering knowledge, then choosing priorities, ideas and contributors. Comparing the approaches for each part of the process points to a clear combination: funding work from the network's treasury rather than through project tokens, keeping submissions and decisions separate, letting chosen contributors decide which ideas to carry out, paying contributors for their time, and recording each contributor's work in monthly logs.

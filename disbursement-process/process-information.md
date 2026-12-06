@@ -1,119 +1,133 @@
 ---
-description: Exploring what information is involved in each step of the funding process
+description: >-
+  The information gathered at each step of the funding process, and what each
+  step draws from the others.
 ---
 
-# Process information
+# Information each step needs
 
-A lot of information will often be needed to effectively operate a funding process. Voters need to be well informed when making decisions on how to effectively disburse treasury assets to generate impactful outcomes. A variety of different information is needed across each step of the funding process, voters will need to review this information to be sufficiently informed when making any decisions.
+Running a funding process well takes a lot of information. Voters need to be well informed to decide how treasury funds can create the most impact, and each step of the process gathers different information for them to review.
 
 <figure><img src="../.gitbook/assets/funding-processes-gathered-information.jpg" alt=""><figcaption></figcaption></figure>
 
-
-
-There is a vast amount of information that can be gathered prior to making any funding decisions. It is the application of this information that will heavily influence an ecosystem's decision on what to prioritise, which ideas are the most promising and which contributors should help execute those ideas. Ideas will also include a wide range of information, a sufficient level of depth will often be needed to properly articulate how any suggested solution idea can effectively address a priority. The amount of information needed to understand the skills and experience of a contributor is also fairly sizable, along with the ongoing information gathered about how those contributors operate together and the measured outcomes from executed ideas. Priorities may not require the same quantity of information as some of the other funding steps, but priorities could still see a moderate amount of information being gathered, this could come in the form of community responses that help highlight overall sentiment and feedback about the current priorities as they are being addressed over time.
-
-
-
-<figure><img src="../.gitbook/assets/knowledge-title.png" alt=""><figcaption></figcaption></figure>
-
-**Potential information gathered in this process**
-
-Any information relevant to the ecosystem that could help with making more well informed funding decisions could be included in this process of aggregating information for the ecosystem to consider.
-
-* **Current state of an ecosystem** - On-chain data covering usage and performance, historical funded initiatives and the impact they generated, security audits covering ecosystem protocols and applications, current user sentiment and feedback, SDKs, tools and libraries available for software development, available products & services in the ecosystem with their current usage, adoption, problems and opportunities and performance and metrics for current execution approach.
-* **External ecosystem information** - Competitor on-chain data covering usage and performance, other approaches used for technical infrastructure, protocol design or security audits, products and services launched in other ecosystems, latest industry technical advancements along with any reports and insights, industry overall sentiment and adoption data, economic data with any current forecasts and any regulatory changes.
+Knowledge gathers the most, because it covers anything that could inform a funding decision, and how it is applied shapes the priorities, ideas and contributors that are chosen. Ideas also need a lot of detail, to explain how a proposed solution would address a priority. Contributors need a sizeable amount too: their skills and experience, how they work together and the outcomes they achieve. Priorities need less, but still gather a moderate amount, such as community feedback on how current priorities are progressing.
 
 
 
-**Other information relevant to this process**
-
-* **Execution** - Any progress or outcomes generated from the execution of ideas will help to create new information that can be fed back into the funding process as new knowledge. Measuring the impact of outcomes generated will be an important approach for improving future prioritisation, idea selection and the approaches that get adopted for executing those ideas.
+## Knowledge
 
 
 
-<figure><img src="../.gitbook/assets/priorities-title.png" alt=""><figcaption></figcaption></figure>
+**Information gathered**
 
-**Potential information gathered in this process**
+Any information that could help the network make better-informed funding decisions:
 
-* **Priority information:**
-  * Title - Short sentence outlining the priority.
-  * Description - The rationale behind why the priority is important and which of the relevant information made available has led to the suggestion of the priority.
-  * Relevant knowledge - List of the relevant pieces of information that support why this priority is important at the moment.
-  * Authors - Who created the priority, this could be a person, wallet address or it could be untracked and remain anonymous.
-  * Community feedback & comments - Any feedback or comments provided by the community towards how the priority could be improved and what information might be missing or lacking to properly justify why the priority is important at the moment.
-  * Voter sentiment - Community responses about the priority which could be around urgency or any other opportunities and concerns.
-  * Current progress - Evidence of any current progress in achieving the priority or community responses indicating how much progress they believe has been made towards addressing the priority. Progress responses could help with identifying when priorities have already been addressed or when they are becoming less relevant or redundant.
-  * Metadata - Date when the priority was submitted and any other dates and related information.
+* **The network's current state.** On-chain usage and performance data, past funded initiatives and their impact, security audits of protocols and applications, user sentiment and feedback, the SDKs, tools and libraries available to developers, and the products and services on the network with their usage, problems and opportunities.
+* **Outside the network.** Competitors' on-chain usage and performance, other approaches to infrastructure, protocol design and security audits, products and services launched on other networks, technical advances, industry reports and insights, industry sentiment and adoption data, economic data and forecasts, and regulatory changes.
 
 
 
-**Other information relevant to this process**
+**Drawn from other steps**
 
-* **Knowledge** - The priority setting process benefits from participants knowing as much of the information as possible that came out of the knowledge aggregation process. The more information that participants have about the ecosystem the more they are able to effectively analyse it and apply that information when thinking about what the current problems and opportunities are. The application of ecosystem knowledge will lead to thinking about many areas of the ecosystem before then trying to determine which areas may create the most impact if they were to receive more resources and attention. Some example areas and leading questions might include:
-  * Protocols & infrastructure - Are they any flaws in the current system design? How is it currently scaling against competition? Are more security audits needed? Should any recent advancements in cryptography or available software libraries be integrated?
-  * Applications & services - What are the missing applications and services in the ecosystem that can be found elsewhere? What feature sets are missing in any of the existing applications? Can the amount of interoperability be increased to accommodate other ecosystems? What applications or services will help increase overall adoption?
-  * Software libraries - Are there any missing software SDKs, frameworks, libraries or scripts that would make it easier for developers to create solutions? Is there anything that can be improved with the existing libraries? Do any of these need better security guarantees? Should any of them be rewritten in other programming languages?
-  * Ecosystem education - Do people understand how to participate and use all of the solutions and tools made available? Are any of the applications, services, libraries or pieces of infrastructure too difficult to understand for their intended audience? Are resources available in enough languages to increase the diversity of participation in the ecosystem?
+* **Contributors.** The progress and outcomes of funded work become new knowledge. Measuring their impact helps improve future priorities, idea selection and the way ideas are carried out.
 
 
 
-<figure><img src="../.gitbook/assets/ideas-title.png" alt=""><figcaption></figcaption></figure>
-
-**Potential information gathered in this process**
-
-* **Idea information:**
-  * Title - Short name for the idea.
-  * Summary - Brief overview of what the idea is about.
-  * Relevant priorities - List of the priorities the idea would help with addressing.
-  * Goals & objectives - Intended scope of idea outlining what outcomes the idea could help with for addressing ecosystem priorities.
-  * Plan for measuring outcomes - What existing or new approach could be used to measure the outcomes of the executed idea when measuring the impact it generated.
-  * Research & analysis - Any supporting evidence for why the idea could be effective at addressing the relevant priorities
-  * Detailed description - A full breakdown of what the idea is including how it would operate, how it could be made (e.g. tech stack), what’s included in the idea (e.g. list of application features).
-  * Technical & non-technical requirements - Breakdown of the requirements involved for the idea to be executed as intended.
-  * Existing solution comparison - List of any existing similar ideas that have been executed and the similarities and differences this idea has with those other ideas. Rationale provided towards why the idea being suggested is relevant and useful compared to the alternatives that have been identified.
-  * Opportunities & risks - The opportunities and risks that may emerge or that already exist when executing the idea.
-  * Dependencies - List of any external dependencies that the idea relies on for it to be effectively executed.
-  * Authors - Who created the idea.
-  * Execution breakdown & milestones - A breakdown of the tasks involved in executing the idea which could be grouped by skill or task. Milestone based groupings could be made to better identify when key parts of an idea will be executed that can help with demonstrating progress.
-  * Total cost - A breakdown of the total cost to execute the idea based on the execution breakdown and milestones. Costings would only be needed if the funding decisions for idea selection are the point where compensation is awarded.
-  * Voter sentiment - Community responses to an idea that help to highlight any concerns, problems or opportunities worth consideration.
-  * Community feedback & comments - Any feedback or comments provided by the community towards how an idea could be improved or requests for further clarification about certain areas.
-  * Tags & categorisations - Tags or categorisations that make it easier to traverse and find this idea when it is amongst many others.
-  * Metadata - Date the idea was created or updated along with any other relevant information.
-  * Resources - Links to external resources that are relevant for helping explain the idea further or for justifying the ideas potential to address ecosystem priorities.
-* **Impact measuring information** - The outcomes from executed ideas can be recorded and analysed to better understand what impact is being generated. Data could include usage and system metrics or qualitative feedback about people's experience when using or participating in the events, resources, applications or any other executed outcome.
+## Priorities
 
 
 
-**Other information relevant to this process**
+**Information gathered**
 
-* **Knowledge** - All of the available knowledge in the ecosystem could be useful for thinking about how ideas are created and selected. Some example areas for consideration would include whether that idea has been executed inside or outside the ecosystem before? If it has, was it executed fully, what impact did it make and what risks or opportunities might exist for executing that idea based on the historical evidence?
-* **Priorities** - When ideas are created they will need to articulate what priorities the idea is addressing, is it a problem in the ecosystem or an opportunity to improve something or try something new? Is this idea currently a priority set by the ecosystem or is it a completely new priority that the author is suddenly suggesting? An understanding of the current priorities can help with inspiring people to think about what ideas might be suitable to help address them.
+For each priority:
 
-
-
-<figure><img src="../.gitbook/assets/contributors-title.png" alt=""><figcaption></figcaption></figure>
-
-**Potential information gathered in this process**
-
-* **Contributor information**:
-  * Personal information - Full name, nationality, date of birth, wallet address, proof of being human, national identity. Some or most of this information such as full name, date of birth or nationality may not be required for many ecosystems, however in certain circumstances it may be useful or required.
-  * Passions & preferences - Details about what the contributor is passionate about working on and what their current preferences are in terms of how they work and focus areas. This could also include why they might want to work in certain environments and ecosystems.
-  * Compensation request - The expected amount of compensation that a contributor is looking for when working in the ecosystem. This may also include some justifications and rationale towards why this compensation value is reasonable.
-  * Education - A list of any educational credentials from schools, colleges, universities or online educational platforms. This could also include any other relevant forms of education such as from internships or apprenticeships.
-  * Professional background - The roles and responsibilities a contributor has previously had in other organisations and ecosystems. This could include their responsibilities, any achievements whilst in the role and the total amount of time they were working there for.
-  * Historical contributions - Evidence of any previous contributions made to different ecosystems that are relevant.
-  * Historical participation - Evidence of where a contributor has participated previously such as events, conferences, hackathons or anything else that might be relevant.
-  * Resources - Links to any resources that help provide more evidence about a contributors background, participation, contributions, skills and experience.
-  * Community feedback & comments - Any feedback or comments provided by the community towards how a contributor could improve the information provided or requests to further clarify certain areas.
-* **Operating process information** - When executing ideas a group of contributors can gather a range of information when using tools and adopting different processes.
-  * Collaboration tools - Any tools being used to collaborate, schedule and organise a group of contributors execution efforts can help with creating insights and information that could be useful for making considerations about how to improve future execution efforts.
-  * Progress and audit data - Any tools used to track progress and completion can help with creating insights and information about how well execution efforts are going and also help with providing auditable information that ecosystem members can consider in future decisions.
+* **Title.** A short sentence stating the priority.
+* **Description.** Why it matters, and what information led to it being suggested.
+* **Relevant knowledge.** The information that shows why it matters now.
+* **Authors.** Who suggested it: a person, a wallet address, or no one if it is anonymous.
+* **Community feedback.** Comments on how the priority could be improved, or what evidence is missing.
+* **Voter sentiment.** Community responses, for example on urgency, opportunities or concerns.
+* **Progress.** Evidence of progress, or community views on how much has been made. This helps show when a priority has been met or is becoming less relevant.
+* **Metadata.** When it was submitted, and other dates and details.
 
 
 
-**Other information relevant to this process**
+**Drawn from other steps**
 
-* **Knowledge** - Understanding how different ecosystems are executing their own ideas, operating as a group of contributors and measuring their own outcomes will provide useful information that existing contributors can reflect on when improving their own processes. Changes in technology, security best practices and the available software and libraries are all example areas of new information that could benefit future execution efforts, contributors could consider and integrate any of this emerging information into how they operate in the future.
-* **Priorities** - Understanding the current priorities will help with thinking about what range of skills and experience might be useful to effectively help address those priorities during execution.
-* **Ideas** - Suggesting or understanding the current ideas preferred by an ecosystem will give a better indication of the exact skills and experience required to execute them. The more complex an idea is the more important it will be that the contributors involved in execution have the relevant skills and experience.
+* **Knowledge.** The more people know about the network, the better they can judge its problems and opportunities, and which areas would gain most from more resources. Example areas and questions include:
+  * **Protocols and infrastructure.** Are there flaws in the current design? How is it scaling against competitors? Are more security audits needed? Should recent advances in cryptography or new software libraries be adopted?
+  * **Applications and services.** Which applications and services found on other networks are missing? Which features do existing applications lack? Could interoperability with other networks improve? What would increase adoption?
+  * **Software libraries.** Are SDKs, frameworks, libraries or scripts missing that would make building easier? Could existing ones be improved, made more secure or written in other languages?
+  * **Education.** Do people understand how to take part and use the tools available? Is anything too hard for its intended audience? Are resources available in enough languages?
+
+
+
+## Ideas
+
+
+
+**Information gathered**
+
+For each idea:
+
+* **Title.** A short name for the idea.
+* **Summary.** A brief overview of the idea.
+* **Priorities addressed.** The priorities the idea would help with.
+* **Goals.** The outcomes the idea aims for.
+* **Plan for measuring outcomes.** How the impact of the idea would be measured once it is carried out.
+* **Research and analysis.** Evidence that the idea could address its priorities.
+* **Detailed description.** How the idea would work, how it would be built, such as its tech stack, and what it includes, such as its features.
+* **Requirements.** The technical and non-technical requirements for carrying it out.
+* **Comparison with existing solutions.** Similar ideas that have been carried out, how this one differs, and why it is still useful.
+* **Opportunities and risks.** Those that already exist or could emerge.
+* **Dependencies.** Anything outside the idea that it relies on.
+* **Authors.** Who created the idea.
+* **Tasks and milestones.** The work involved, grouped by skill or task, with milestones that show when key parts will be delivered.
+* **Total cost.** The cost of carrying out the idea, broken down by task and milestone. Only needed if contributors are paid at the point ideas are chosen.
+* **Voter sentiment.** Community responses that highlight concerns, problems or opportunities.
+* **Community feedback.** Suggested improvements, or requests for more detail.
+* **Tags.** Labels that make the idea easy to find among many others.
+* **Metadata.** When the idea was created or updated, and other details.
+* **Resources.** Links that explain the idea further or support its case.
+
+The results of funded ideas are also recorded, such as usage and system metrics, or feedback from people who used or took part in them, to show what impact was created.
+
+
+
+**Drawn from other steps**
+
+* **Knowledge.** Has the idea been tried on this network or another before? If so, was it completed, what impact did it have, and what risks or opportunities does that history suggest?
+* **Priorities.** Each idea should say which priorities it addresses, and whether they are current priorities or new ones the author is proposing. Knowing the current priorities helps inspire ideas to address them.
+
+
+
+## Contributors
+
+
+
+**Information gathered**
+
+For each contributor:
+
+* **Personal information.** Name, nationality, date of birth, wallet address, proof of personhood and national identity. Many networks will not need most of this, but some situations may require it.
+* **Interests and preferences.** What they want to work on, how they like to work, and why.
+* **Expected pay.** What they would like to be paid, and why that is reasonable.
+* **Education.** Qualifications from schools, colleges, universities or online courses, and other relevant training such as internships or apprenticeships.
+* **Professional background.** Previous roles and responsibilities, achievements, and how long they held each role.
+* **Past contributions.** Relevant contributions to this or other networks.
+* **Past participation.** Events, conferences, hackathons and similar.
+* **Resources.** Links that support their background, participation, contributions, skills and experience.
+* **Community feedback.** Suggested improvements to the information provided, or requests for more detail.
+
+How contributors work together also produces information:
+
+* **Collaboration tools.** The tools used to organise and schedule work give insight into how future work could improve.
+* **Progress and audit data.** Tools that track progress show how well work is going, and give voters auditable information for future decisions.
+
+
+
+**Drawn from other steps**
+
+* **Knowledge.** How other networks carry out ideas, organise contributors and measure outcomes helps contributors improve their own processes. Changes in technology, security practice and available software are all worth building in.
+* **Priorities.** The current priorities show which skills and experience will be needed.
+* **Ideas.** The chosen ideas show exactly which skills and experience are needed. The more complex an idea, the more those skills matter.

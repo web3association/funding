@@ -1,47 +1,42 @@
 ---
 description: >-
-  Fully combined submission for suggesting knowledge, priorities, ideas and
-  contributors
+  One submission covers knowledge, priorities, an idea and the contributors to
+  carry it out. Score: 3 out of 15.
 ---
 
 # Fully combined submission
 
-<div align="left">
+<div align="left"><figure><img src="../../.gitbook/assets/fully-combined-submission.png" alt="" width="340"><figcaption></figcaption></figure></div>
 
-<figure><img src="../../.gitbook/assets/fully-combined-submission.png" alt="" width="340"><figcaption></figcaption></figure>
+In a fully combined submission, each suggestion includes all the relevant knowledge, priorities, an idea and the contributors who would carry it out.
 
-</div>
-
-
-
-**Overview**
-
-A fully combined submission means that a contributor suggestion for the funding process will include any relevant knowledge, priority, idea and contributor information in the same submission.
-
-<div align="left">
-
-<figure><img src="../../.gitbook/assets/fully-combined-submission-list.jpg" alt="" width="563"><figcaption></figcaption></figure>
-
-</div>
+<div align="left"><figure><img src="../../.gitbook/assets/fully-combined-submission-list.jpg" alt="" width="563"><figcaption></figcaption></figure></div>
 
 
 
-**Very high contributor participation time required (Score - 1)**
+## Scores
 
-For contributors to participate they have to spend the largest possible amount of time to create a suggestion. They will need to gather and submit relevant information that covers knowledge, priorities, idea information and contributors that could execute the idea in a single suggestion. The contributor would need to spend time doing all of the background research and analysis to understand the potential priorities that exist, suggest the most important priorities in their submission, think and decide on a suitable idea, and then finally find a team of other suitable contributors to work on this initiative. The time this would take would be very high, making it very difficult for many contributors to practically participate if this approach was adopted.
-
-
-
-**Very high contribution complexity (Score - 1)**
-
-Each funding process requires a mixture of different knowledge and skills. Combining these funding processes into a single submissions results in the contributor having to have a lot of knowledge about what is happening in the ecosystem and what problems and opportunities exist, they need to then have the skill to effectively to compare and understand which potential priorities might be the most important, then turn that priority into a suggested idea and finally articulate how it would be executed along with identifying any other community members that would be suitable and keen to support the execution of that idea. The approach could easily require research, analytical, marketing and recruitment skills in the same submission as well as some relevant domain expertise in the idea actually being suggested. Due to this combination of different factors this contribution approach is highly complex.
-
-
-
-**Very low contribution expressiveness (Score - 1)**
-
-If a contributor just wanted to suggest a piece of knowledge as relevant to an ecosystem or suggest that a new priority might be more important than the existing ones they would not be able to do so using a combined submission approach. Instead they would need to submit an entire proposal that covers every part of the process. This is the least expressive the system could be for enabling these different forms of contribution.
+| Factor                      | Score           | Why                                                               |
+| --------------------------- | --------------- | ----------------------------------------------------------------- |
+| Participation time          | 1               | Every submission needs research, priorities, an idea and a team   |
+| Contribution complexity     | 1               | Needs research, analysis, marketing and recruiting skills at once |
+| Contribution expressiveness | 1               | No way to suggest just a piece of knowledge or a priority         |
+| **Total**                   | **3 out of 15** |                                                                   |
 
 
 
-**Total score = 3 / 15**
+## Participation time: Very high
+
+Contributors have to spend the most time possible to make a suggestion. In a single submission, they need to gather and submit knowledge, priorities, an idea and the contributors who could carry it out. That means doing all the background research and analysis to understand the possible priorities, choosing the most important, deciding on a suitable idea and then finding a team to work on it. This takes so long that many contributors would find it impractical to take part.
+
+
+
+## Contribution complexity: Very high
+
+Each step needs different knowledge and skills. Combining them means a contributor has to know a lot about what is happening in the network and what problems and opportunities exist, judge which priorities matter most, turn one into an idea, explain how it would be carried out and find other community members willing and able to help. A single submission could easily need research, analysis, marketing and recruiting skills, as well as expertise in the idea itself.
+
+
+
+## Contribution expressiveness: Very low
+
+A contributor who just wants to share a piece of relevant knowledge, or to suggest that a new priority matters more than the existing ones, can't do so. They have to submit an entire proposal covering every step. This is the least expressive the process could be.

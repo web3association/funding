@@ -1,35 +1,38 @@
+---
+description: 'Contributors include idea costs in their requests for pay. Score: 4 out of 15.'
+---
+
 # Costs attached to contributors
 
-<div align="left">
+<div align="left"><figure><img src="../../../.gitbook/assets/idea-costs-contributor-attached.png" alt="" width="225"><figcaption></figcaption></figure></div>
 
-<figure><img src="../../../.gitbook/assets/idea-costs-contributor-attached.png" alt="" width="225"><figcaption></figcaption></figure>
-
-</div>
+With this approach, contributors account for any idea costs when requesting their own pay. They could add a buffer to their request to cover costs, or request the exact amount needed on top of their pay.
 
 
 
-**Overview**
+## Scores
 
-Attaching idea costs to contributor proposals means that contributors would need to account for any idea related costs when they are requesting their own compensation. This could be achieved by either just increasing their requested amount to include a buffer to handle these costs or it could be more exact by requesting the exact amount needed plus the compensation they are requesting.
-
-
-
-**High idea cost budgeting complexity (Score - 2)**
-
-The obvious problem with attaching idea costs to contributors is it is not suitable for the larger idea related costs such as real estate, production costs, office rent or lease payments or the larger software subscriptions or security service agreements. This approach would only truly work in situations where these types of larger shared costs are not accepted in the funding process and instead the ecosystem is focussed on compensating peoples contribution efforts. Some idea related costs could be suitable to attach to the contributors compensation requests when they are more relevant to the contributor such as smaller pieces of hardware or low cost insurance, software subscriptions, education & training and office supplies. Overall this approach can be fairly limiting in what types of idea costs it can easily handle.
-
-
-
-**Very high idea cost change complexity (Score - 1)**
-
-Without a separate process for handling idea costs the contributor wouldn’t be able to request further funds unless they could amend their original contributor compensation request. This would require approval and if they are only changing the idea related costs then this would start to look more like a separate idea costs process. Without this process a contributor would need to request for those funds in a future contributor funding process.
+| Factor               | Score           | Why                                                  |
+| -------------------- | --------------- | ---------------------------------------------------- |
+| Budgeting complexity | 2               | Only suits small costs that relate to one person     |
+| Change complexity    | 1               | New costs mean amending or waiting for a pay request |
+| Voter expressiveness | 1               | Voters can't support or reject particular costs      |
+| **Total**            | **4 out of 15** |                                                      |
 
 
 
-**Very low voter expressiveness (Score - 1)**
+## Budgeting complexity: High
 
-Voters would not easily be able to express their exact preferences about what idea costs should and shouldn’t be included unless this was handled separately.
+The obvious problem is that this doesn't suit larger idea costs, such as property, production, office rent or leases, or larger software subscriptions and security services. It only really works if the funding process doesn't accept these larger shared costs and focuses on paying people for their work. Some costs could suit being added to a contributor's request when they relate more to that person, such as smaller pieces of hardware, low-cost insurance, software subscriptions, education and training, and office supplies. Overall, the approach is fairly limited in the costs it can handle.
 
 
 
-**Total score = 4 / 15**
+## Change complexity: Very high
+
+Without a separate process for idea costs, a contributor couldn't request more funds unless they could amend their original request for pay. That would need approval, and if only the idea costs were changing, it would start to look like a separate idea costs process anyway. Otherwise, they would have to wait and request the funds in a future contributor funding round.
+
+
+
+## Voter expressiveness: Very low
+
+Unless costs were handled separately, voters couldn't easily say which idea costs should and shouldn't be included.

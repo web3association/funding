@@ -1,59 +1,57 @@
 ---
 description: >-
-  Independent decisions for selecting priorities, ideas and contributors, ideas
-  are passively selected
+  Separate decisions, with voters encouraged to choose priorities and
+  contributors, and to vote on ideas only where they want to. Score: 22 out of
+  24.
 ---
 
 # Passive idea selection
 
-<div align="left">
+<div align="left"><figure><img src="../../.gitbook/assets/passive-idea-selection.png" alt="" width="260"><figcaption></figcaption></figure></div>
 
-<figure><img src="../../.gitbook/assets/passive-idea-selection.png" alt="" width="260"><figcaption></figcaption></figure>
+Voters can choose priorities, ideas and contributors in separate decisions, just as with independent decisions. The difference is that the network doesn't try to keep increasing participation in idea selection. Instead, it strongly encourages voters to choose priorities and contributors, and leaves idea selection to community members with relevant skills or a particular interest. Voters' decisions on ideas still decide which ideas are carried out.
 
-</div>
-
-
-
-**Overview**
-
-This decision approach includes the same ability for voters to select priorities, ideas and contributors that the independent decision approach does. The main difference is that under this approach these is an acceptance that there is not a goal of continuously trying to increase voter participation in the idea selection process. Instead only priority and contributor selection is highly encouraged. Community members who have relevant skills or a particular interest in certain idea focus areas are left to participate in the idea process. The voters decision on which ideas are selected and executed is still authoritative with this approach, the voters decide on which ideas are executed.
-
-<div align="left">
-
-<figure><img src="../../.gitbook/assets/passive-idea-selection.jpg" alt="" width="563"><figcaption></figcaption></figure>
-
-</div>
+<div align="left"><figure><img src="../../.gitbook/assets/passive-idea-selection.jpg" alt="" width="563"><figcaption></figcaption></figure></div>
 
 
 
-**Low voter participation time required (Score - 4)**
+## Scores
 
-Voters could participate in one or all of the different decisions involved with selecting priorities, ideas and contributors. This voter has the full freedom to participate in whichever decisions they want to for the funding process. The main areas that the ecosystem encourages is participation in priority selection and contributor selection which results in reducing the total average time required for voters to participate.
-
-
-
-**Low voter decision complexity (Score - 4)**
-
-Each voter can decide between the priorities, ideas and contributors individually. Voters are mainly just encouraged to try and vote on the priority and contributors being selected. This helps to reduce the overall decision complexity as if voters don’t feel the need to understand and compare every idea that gets suggested in the ecosystem they are more likely to just participate in areas they feel are either necessary to support or areas they are interested in or have expertise in that are relevant.
-
-
-
-**Very high voter expressiveness (Score - 5)**
-
-Voters are able to select the exact priorities, ideas and contributors they prefer individually. Voters do not have to make any compromises when making decisions that match their opinions and preferences.
+| Factor                     | Score            | Why                                                           |
+| -------------------------- | ---------------- | ------------------------------------------------------------- |
+| Participation time         | 4                | Voters are mainly asked to choose priorities and contributors |
+| Decision complexity        | 4                | Voters judge ideas only where they want to                    |
+| Voter expressiveness       | 5                | Voters choose exactly what they prefer in each decision       |
+| Funding outcome influence  | 4                | Votes still decide which ideas are carried out                |
+| Decision change complexity | 5                | The same processes can be reused for any change               |
+| **Total**                  | **22 out of 24** |                                                               |
 
 
 
-**Very high funding outcome influence (Score - 5, Multiply by importance of 4/5 or 0.8, Final Score - 4)**
+## Participation time: Low
 
-The voters decision will influence exactly what priorities, ideas and contributors are preferred which will directly influence how contribution efforts are being directed through the selection of proposals in each process. The only key difference in this approach is that voters are not actively encouraged or expected to vote on every idea, however as mentioned the outcome of any decision from voters is still authoritative on what ideas will actually be executed. This means this approach has a very high influence on the outcomes of funding.
-
-
-
-**Very low voter decision change complexity (Score - 5)**
-
-Voters would be able to use the same decision processes with minimal modification for future decisions about making changes to which priorities, ideas or contributors are most important for the ecosystem. Contributors could make new suggestions for new priorities, ideas or contributors to help with executing those ideas at any point by operating these processes separately.
+Voters can take part in any or all of the decisions. The network mainly encourages them to take part in choosing priorities and contributors, which reduces the average time it takes to vote.
 
 
 
-**Total score = 22 / 24**
+## Decision complexity: Low
+
+Voters decide on priorities, ideas and contributors separately, and are mainly encouraged to vote on priorities and contributors. That reduces complexity: voters who don't feel they need to understand and compare every idea are more likely to take part only where they feel it is needed, or where they have interest or expertise.
+
+
+
+## Voter expressiveness: Very high
+
+Voters choose exactly the priorities, ideas and contributors they prefer, each one separately, with no compromises.
+
+
+
+## Funding outcome influence: Very high
+
+Voters decide exactly which priorities, ideas and contributors are preferred, which directly shapes how work is directed. Voters aren't expected to vote on every idea, but their decisions still determine which ideas are carried out, so their influence over funding outcomes is very high. This scores 5 points, or 4 after scaling.
+
+
+
+## Decision change complexity: Very low
+
+Voters can use the same processes, with little change, for later decisions about which priorities, ideas or contributors matter most. Because the processes run separately, contributors can suggest new priorities, ideas or contributors at any time.

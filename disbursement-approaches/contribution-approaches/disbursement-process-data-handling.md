@@ -1,51 +1,47 @@
 ---
 description: >-
-  Considerations about the data structures used for handling funding process
-  data
+  Why funding data should be stored separately for each step but linked
+  together, and how that helps usability, scaling, maintenance and reuse.
 ---
 
-# Funding process data handling
+# Storing funding data
 
 <figure><img src="../../.gitbook/assets/funding-process-data-handling-title.png" alt=""><figcaption></figcaption></figure>
 
-Knowledge, priorities, ideas and execution cover the four key processes involved in funding. Contributors handle the step of execution. There is a many to many relationship between knowledge and priorities, priorities and ideas and ideas and contributors:
+The funding process has four steps: knowledge, priorities, ideas and contributors. Each pair of neighbouring steps has a many-to-many relationship:
 
-* Knowledge & priorities - Many pieces of knowledge can be relevant to the importance of many different priorities.
-* Priorities & ideas - Many different priorities can have many different ideas that could help with addressing each of those priorities.
-* Ideas & contributors - Many different ideas can have many different contributors that are helping to execute those ideas.
+* **Knowledge and priorities.** Many pieces of knowledge can support many different priorities.
+* **Priorities and ideas.** Each priority can have many ideas that could address it, and each idea can address many priorities.
+* **Ideas and contributors.** Many contributors can work on many different ideas.
 
-
-
-<figure><img src="/broken/files/ETp8yoHEGFXQN8VCiCeK" alt=""><figcaption><p>Many to many relationships between knowledge, priorities, ideas and contributors</p></figcaption></figure>
-
-In relational databases, data normalisation is a process in database design that helps with organising data to minimise redundancy and dependency. The principles behind data normalisation are relevant for how a funding process can handle and process its data due to the amount of duplicated data that can emerge because of the numerous many to many relationships. A funding process could need to handle an ever increasing amount of data being stored and used across the different systems and processes involved in funding.
+In relational databases, normalisation organises data to minimise redundancy and dependency. Its principles apply to funding data, because these many-to-many relationships can produce a lot of duplicated data, and a funding process may have to store and use ever more data across its systems.
 
 
 
-### Importance of separate but interlinked data structures
+## Separate but linked data
 
-Storing the funding processes data separately whilst also allowing this data to reference data from the other processes is one way that a funding system can increase its usability, scalability, maintainability and composability.
+Storing each step's data separately, while letting it refer to data from the other steps, makes a funding system more usable, scalable, maintainable and composable.
 
 
 
 **Usability**
 
-If data from each process is handled separately but can be interlinked with each other it will make it easier for voters in the funding process to review one piece of data such as an idea and then see all of the related and linked priorities that this idea could help with and also what contributors are involved in executing that idea. A key outcome that the end user benefits is being able to more easily see and traverse through the data to more easily understand what other ideas are tackling those same priorities and what other ideas those same contributors might be working on. All of this information is highly beneficial for the voter when making more informed decisions during funding. If this data was all bundled into the same data structure the issue of duplication could make it far more difficult for a user to find all of the related information about a priority, idea or contributor. Another benefit of having the data for these processes stored and verified separately is that contributors would be able to more easily submit information about any of the processes immediately. For instance a contributor might submit information about themselves so everyone else in the ecosystem can immediately see what skills and background they have and how they’re interested in supporting the ecosystem. This can help speed up the matchmaking between new contributors and emerging project teams. Another contributor could submit a priority the moment they believe it could be of high importance. This separation of concerns in the data structure allows the contributors to more easily submit the relevant information for each funding process. The community can then more immediately consider and respond to this information.
+With separate but linked data, a voter reviewing an idea can see every priority it addresses and every contributor working on it, and easily find other ideas tackling the same priorities and other ideas the same contributors are working on. All of this helps voters make more informed decisions. If everything were bundled together, duplication would make related information much harder to find. Storing and verifying each step's data separately also lets contributors submit information about any step straight away. A contributor could submit information about themselves so that everyone can see their skills, background and interests at once, speeding up matching between new contributors and emerging teams. Another could submit a priority the moment they believe it matters. The community can then consider and respond to the information sooner.
 
 
 
 **Scalability**
 
-Ensuring that data can be referenced and used in other processes can help with reducing the amount of duplicated data being stored. Achieving this can help decrease the storage cost of maintaining the funding process as it scales. If the data is not interlinked in any way it could also become more difficult to find the relevant surrounding data, such as which ideas share the same priority. If priorities were stored as copies and not written or maintained in the same way then identifying where there is overlap becomes increasingly difficult. If the principles of data normalisation are considered and integrated into a funding processes data structure another concern that could emerge is whether the read performance of that data is scalable. If faster read performance is required then the data layer could be treated as a source of truth and solutions could be built on top of that data layer to cache this data and potentially denormalise it for those specific use cases that require a faster read performance.
+Letting data be referred to from other steps reduces duplication, which lowers the cost of storing funding data as the process grows. Without links, it becomes harder to find related data, such as which ideas share a priority, and if priorities are stored as copies written in different ways, spotting overlaps becomes increasingly difficult. Normalised data can be slower to read. If faster reads are needed, the normalised data can serve as the source of truth, with caches or denormalised copies built on top for the uses that need speed.
 
 
 
 **Maintainability**
 
-If data is not consistent across the funding process there is a higher risk that the system becomes harder to maintain as it tries to scale. For instance if priority and idea data was stored in a single structure the amount of duplicated priorities could easily increase over time. If there was new information relevant to that priority that meant updating the existing information then that could require updating every idea that has some form of variation of that priority. If this priority is normalised and managed in one place then this information could have been shared across many ideas and updated by itself. Due to the variation in how people document and update their own priority and idea submissions it could be difficult to even try and automate this process. Even if the process was automated in some capacity it would still be far more costly than maintaining a single priority separately that each idea can then reference. The faster and easier it is for the funding process to maintain and update important information the quicker a community can become at responding to that information.
+Inconsistent data makes a system harder to maintain as it grows. If priorities and ideas were stored together, duplicated priorities would multiply over time, and new information about a priority could mean updating every idea that includes a version of it. Kept in one place, a priority can be shared by many ideas and updated once. Because people document priorities and ideas in different ways, automating those updates would be hard, and even partly automated it would cost far more than maintaining one shared priority. The faster important information can be updated, the faster a community can respond to it.
 
 
 
 **Composability**
 
-How data is stored and linked with other data influences how easily it can be used. If data is stored independently it can still be combined to create a new data set such as a decision proposal. A proposal could combine information about priorities, ideas and contributors and then be put to the voters for a decision if this was required. Alternatively that same data could also be used in completely separate proposals. Maintaining this data in independent structures whilst allowing each process to easily reference data from other processes can help with making it easier for proposals to be created that bring together any of this relevant information from different sources. For example, there could be a range of different priorities and contributors that already exist in the ecosystem. A new idea being submitted could then reference the relevant priorities and contributors that are relevant to this new idea. Only the new idea information is needed and can be stored in the funding system independently from the other priorities and contributors. Those same priorities and contributors being referenced in one idea can then also be referenced in any other future idea that gets submitted in the future.
+How data is stored and linked affects how easily it can be used. Independently stored data can still be combined into new sets, such as a proposal that brings together priorities, ideas and contributors for voters to decide on, and the same data can be reused in other proposals. A new idea, for example, can refer to existing priorities and contributors, so that only the idea's own information needs storing. The same priorities and contributors can then be referred to by any future idea.

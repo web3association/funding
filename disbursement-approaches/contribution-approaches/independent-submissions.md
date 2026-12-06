@@ -1,47 +1,42 @@
 ---
 description: >-
-  Independent submissions for suggesting knowledge, priorities, ideas and
-  contributors
+  Knowledge, priorities, ideas and contributors are each submitted separately,
+  and can link to one another. Score: 15 out of 15.
 ---
 
 # Independent submissions
 
-<div align="left">
+<div align="left"><figure><img src="../../.gitbook/assets/independent-submissions.png" alt="" width="340"><figcaption></figcaption></figure></div>
 
-<figure><img src="../../.gitbook/assets/independent-submissions.png" alt="" width="340"><figcaption></figcaption></figure>
+With independent submissions, knowledge, priorities, ideas and contributor information each have their own submission process, and none depends on the others. Submissions can still link to one another, so an idea could, optionally, refer to priorities that have already been submitted.
 
-</div>
-
-
-
-**Overview**
-
-Independent submissions means that submitting suggestions for knowledge, priorities, ideas and contributor information are handled as independent submission processes. Submissions can happen independently and would not rely on other funding process submissions. The submissions should also be able to reference the submission data from other processes, for instance ideas should optionally be able to reference any existing priorities that have been submitted.
-
-<div align="left">
-
-<figure><img src="../../.gitbook/assets/independent-submissions-list.jpg" alt="" width="563"><figcaption></figcaption></figure>
-
-</div>
+<div align="left"><figure><img src="../../.gitbook/assets/independent-submissions-list.jpg" alt="" width="563"><figcaption></figcaption></figure></div>
 
 
 
-**Very low contributor participation time required (Score - 5)**
+## Scores
 
-Contributors could create submissions in one or all of the funding processes whether that’s suggesting priorities or ideas or suggesting that they could be a potential contributor to help with execution. If a contributor only wanted to submit their own contributor information then they would be able to do so which reduces the time required to participate as they wouldn’t have to spend time on other processes in funding if they didn’t have anything valuable to suggest at that stage.
-
-
-
-**Very low contribution complexity (Score - 5)**
-
-The contributor who is submitting any suggestions for knowledge, priorities, ideas or their own contributor information only needs to understand the data and format required for that specific submission they are making. This reduces complexity to the minimum as contributions only need to understand and bring together the information required for that submission rather than multiple processes in a single submission.
-
-
-
-**Very high contribution expressiveness (Score - 5)**
-
-Contributors can make submissions in the exact processes they want to and do not need to spend time on areas they have less expertise in or that they aren’t interested in. One contributor could decide to spend all their time applying knowledge to create and improve priorities and then spend no time on suggesting ideas or finding contributors to execute those ideas. Contributors would be able to highly express their preferences on how they want to participate in supporting the funding process.
+| Factor                      | Score            | Why                                                     |
+| --------------------------- | ---------------- | ------------------------------------------------------- |
+| Participation time          | 5                | Contributors submit only what they want to              |
+| Contribution complexity     | 5                | Each submission needs only its own information          |
+| Contribution expressiveness | 5                | Contributors take part in exactly the steps they choose |
+| **Total**                   | **15 out of 15** |                                                         |
 
 
 
-**Total score = 15 / 15**
+## Participation time: Very low
+
+Contributors can submit to any or all of the steps, whether that means suggesting priorities or ideas, or offering to help carry ideas out. Someone who only wants to submit their own contributor information can do just that, without spending time on other steps where they have nothing to add yet.
+
+
+
+## Contribution complexity: Very low
+
+A contributor only needs to understand the information and format for the one kind of submission they are making. This keeps complexity to a minimum, as they bring together only what that submission needs rather than covering several steps at once.
+
+
+
+## Contribution expressiveness: Very high
+
+Contributors can submit to exactly the steps they want, without spending time on areas they know less about or aren't interested in. One contributor could spend all their time applying knowledge to create and improve priorities, and none on suggesting ideas or finding people to carry them out.

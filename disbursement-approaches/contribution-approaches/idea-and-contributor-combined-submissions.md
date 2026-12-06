@@ -1,47 +1,42 @@
 ---
 description: >-
-  Idea & contributor combined submission for suggesting ideas and contributors
-  along with a combined submission for knowledge and priorities
+  Knowledge and priorities are submitted together, and ideas are submitted
+  together with their contributors. Score: 9 out of 15.
 ---
 
-# Idea & contributor combined submissions
+# Idea and contributor combined submissions
 
-<div align="left">
+<div align="left"><figure><img src="../../.gitbook/assets/idea-contributor-combined-submission.png" alt="" width="340"><figcaption></figcaption></figure></div>
 
-<figure><img src="../../.gitbook/assets/idea-contributor-combined-submission.png" alt="" width="340"><figcaption></figcaption></figure>
+This approach splits submissions in two: knowledge with priorities, and ideas with contributors. Each submission can link to submissions of the other kind, so an idea and contributor submission could, optionally, refer to an existing knowledge and priority submission.
 
-</div>
-
-
-
-**Overview**
-
-The idea and contributor combined submission approach separates the funding processes into a knowledge and priority submission and an idea and contributor submission. The submissions should be able to reference the submission data from other processes, for instance an idea and contributor combined submission should optionally be able to reference an existing knowledge and priority combined submission.
-
-<div align="left">
-
-<figure><img src="../../.gitbook/assets/idea-contributor-combined-submission-list.jpg" alt="" width="563"><figcaption></figcaption></figure>
-
-</div>
+<div align="left"><figure><img src="../../.gitbook/assets/idea-contributor-combined-submission-list.jpg" alt="" width="563"><figcaption></figcaption></figure></div>
 
 
 
-**Moderate contributor participation time required (Score - 3)**
+## Scores
 
-Contributors are able to select which area of funding they want to contribute towards with more flexibility using a separated approach. Now contributors would only need to spend time submitting knowledge and priorities to make a submission or alternatively could look at suggesting ideas along with the contributors that could help with executing those ideas.
-
-
-
-**Moderate contribution complexity (Score - 3)**
-
-Not every piece of knowledge needs to be submitted with a priority and vice versa just like an idea doesn’t need to have contributors ready to execute it for it to start receiving feedback. Requiring this combined information in both these two submissions approaches increases the complexity for contributors to bring together the required information for them to participate instead of letting them contribute with only the relevant information that they wanted to provide.
-
-
-
-**Moderate contribution expressiveness (Score - 3)**
-
-Contributors can more easily suggest multiple different ideas to address the numerous priorities that could exist, however they are still limited in that they would need to define the contributors that would be working on those ideas.
+| Factor                      | Score           | Why                                                              |
+| --------------------------- | --------------- | ---------------------------------------------------------------- |
+| Participation time          | 3               | Contributors can choose one of two kinds of submission           |
+| Contribution complexity     | 3               | Each submission still has to combine two kinds of information    |
+| Contribution expressiveness | 3               | Ideas still have to come with the contributors to carry them out |
+| **Total**                   | **9 out of 15** |                                                                  |
 
 
 
-**Total score = 9 / 15**
+## Participation time: Moderate
+
+Contributors have more choice over which part of funding to contribute to. They only need to spend time on submitting knowledge and priorities, or on suggesting ideas along with the contributors who could carry them out.
+
+
+
+## Contribution complexity: Moderate
+
+Not every piece of knowledge needs a priority, or every priority a piece of knowledge, and an idea doesn't need contributors ready to carry it out before it can get feedback. Requiring combined information in both kinds of submission makes it harder to take part, rather than letting contributors provide only the information they want to.
+
+
+
+## Contribution expressiveness: Moderate
+
+Contributors can more easily suggest several ideas to address the many priorities that could exist, but they still have to name the contributors who would work on each idea.

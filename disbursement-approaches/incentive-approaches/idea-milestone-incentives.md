@@ -1,70 +1,74 @@
 ---
-description: Incentive approach for executing ideas using budgeted milestones
+description: >-
+  Funding is tied to carrying out an idea, and paid out as planned milestones
+  are completed. Score: 12 out of 30.
 ---
 
 # Idea milestone incentives
 
-<div align="left">
+<div align="left"><figure><img src="../../.gitbook/assets/idea-milestone-incentives.png" alt="" width="225"><figcaption></figcaption></figure></div>
 
-<figure><img src="../../.gitbook/assets/idea-milestone-incentives.png" alt="" width="225"><figcaption></figcaption></figure>
-
-</div>
+With idea milestone incentives, a proposal sets out the tasks and steps involved in carrying out an idea as a series of milestones, each with the payment needed to complete it. Time can be set against each task to arrive at that payment. Funds are released as each milestone is completed, with evidence that it is done. Milestones are strict about the output expected before the milestone is paid in full, and any changes to them need some form of approval.
 
 
 
-**Overview**
+## Scores
 
-Idea milestone incentives mean that a proposal would detail out the different tasks and steps involved in executing an idea across different milestones. Each of those milestones would have to specify the amount of compensation that is required to execute each one. An amount of time could be specified against each of the execution tasks to achieve this total required compensation. Funds are released as each milestone gets executed and evidence is provided to prove that a milestone is complete. The milestones are strict in terms of the expected execution output that must occur for the current milestone to be fully compensated. Any changes to the milestones would need to go through some form of approval process.
-
-
-
-**High budgeting complexity (Score - 2)**
-
-* **Budget planning complexity** - Proposals would need to break down the idea into milestones with the tasks that will be executed in each one. The amount of compensation required for that milestone then needs to be attached. The time taken for each of those tasks could also optionally be included to demonstrate the exact calculations. This creates a high amount of complexity for the proposer as they need to be accurate on the exact time that will be spent on each milestone. This can be difficult to achieve as there are often many changing surrounding factors that can influence the time it takes to execute an idea as well as changes in the scope of the idea as more is learnt over time. Contributors will need to respond to this changing information and environment as it occurs.
-* **Execution scope risks** - The larger the scope of the idea the more risk there is that the execution efforts could take longer or shorter than expected due to a range of emerging and changing factors during execution. This could result in contributors being under or over compensated for different pieces of work due to the requirement of using milestone based budgets. Differences in actual compensation with the expected compensation could easily increase tension between contributors when they are underpaid for their efforts. Alternatively there is also a risk that contributors could try to exploit the process and repeatedly get overcompensated. Changes of scope that result in different budgeting outcomes is a high risk for proposers. Smaller scoped proposals also do not remove the budgeting complexity as now proposers need to repeatedly make many smaller proposals with accurate budget planning which still adds large amounts of administrative overhead as well uncertainty in being selected and funded for each of those ideas.
-
-
-
-**High voter decision complexity (Score - 2)**
-
-* **Ease of understanding** - Voters need to roughly understand the feasibility of the budget that has been allocated to each of the suggested milestones to determine if the compensation is fair and reasonable. Voters would be able to see how much time and effort is going to be spent on each milestone. Voters would either accept or decline that suggestion based on their own expertise and understanding. There is a high complexity for voters due to the fact they need to have enough understanding of the idea and required skills to effectively judge what is fair and reasonable. When the incentive is more closely attached to the tasks itself the voter needs to have the right background and expertise to truly understand the skills and time it might take to execute certain areas of work. This is in contrast to time incentives where the voter only needs to understand what the market rates are for different roles and the experience level of the contributors involved in the idea.
-* **Ease of comparison** - Each idea would have completely different milestones and scoping of those milestones. This factor makes it harder to standardise the milestone structure and content which then makes it harder for voters to make easy comparisons between the different proposals that are requesting compensation. In comparison, it is far easier for voters to compare time based incentives as the voter is able to look at the requested salary against existing market data to be sufficiently informed on whether that request is fair and reasonable.
+| Factor                    | Score            | Why                                                        |
+| ------------------------- | ---------------- | ---------------------------------------------------------- |
+| Budgeting complexity      | 2                | Every milestone must be estimated accurately in advance    |
+| Voter decision complexity | 2                | Unique milestones are hard to judge and compare            |
+| Governance complexity     | 3                | Budgets held by one person or a multisig                   |
+| Game theory risk          | 2                | Self-set milestones invite exaggeration                    |
+| Contribution flexibility  | 1                | Changing work means changing approved milestones           |
+| Income stability          | 2                | Estimates are often wrong, and future funding is uncertain |
+| **Total**                 | **12 out of 30** |                                                            |
 
 
 
-**Moderate governance complexity (Score - 3)**
+## Budgeting complexity: High
 
-* **Incentive distribution risks** - The proposal budget could be handled by an individual or a group of people using a multi-sig. If it is managed by one person they have influence over how and when this incentive is distributed which could cause tensions if they misuse or restrict how this incentive is distributed. Similarly a multi-sig also introduces issues where conflicts could occur during execution that slow down or prevent funds from being distributed.
-* **Size of compensation risk** - Idea funded proposals could request funding beyond what is needed for compensating the initial contributors involved. For instance funding could be requested to help fund future contributors. The risk of misusing these funds increases with the amount of funds that can be requested. The larger the available incentive is the higher the likelihood that people could be willing to try and abuse the funding process for self gain. Sufficient checks and balances will be needed to ensure transparent or verifiable usage of funds.
-* **Community moderation complexity** - Community governance would help with identifying which ideas are not being executed well so that more competent contributors can be selected in future decisions. If there are only idea milestone submissions as contribution logs there is a higher governance complexity for the community as it could become more difficult to determine if there are highly performant contributors in that group of people executing the idea as they won’t have the individual contribution logs to compare with other people who were compensated. The community would require more accurate contribution information using individual time based logs rather than a milestone task approach if they wanted to more easily understand and compare the performance of contributors across the ecosystem.
-
-
-
-**High game theory risks (Score - 2)**
-
-* **Proposal submissions** - There is an incentive for contributors to submit multiple ideas to increase their chance of receiving compensation. Ideas can come in many sizes so a funding process restricting contributors to only one idea submission could be limiting. In contrast if the process accepts multiple ideas from the same contributors this means that there is a higher complexity for voters to compare and select from these.
-* **Proposal details** - There is an incentive to exaggerate the amount of work it will take to complete a milestone so that the contributors can receive more compensation than the work to be completed. This can increase the verification complexity as the moderators need the right skills and context to be able to properly understand whether a milestones budget is fair and reasonable. If milestones are based on grouped tasks this gives the contributors more ability to manipulate this number and for it to be hard to spot due to the fact that milestones will often be unique which makes them difficult to compare with other milestones in the ecosystem.
-* **Execution verification** - Proposers would be required to submit evidence to prove they have completed a given milestone. The main way that the contributors could try to exploit this process for their benefit is by claiming they did the work of someone else in a milestone and using that as evidence.
-* **Malicious voters** - Malicious groups of voters that are trying to benefit themselves would have a larger incentive and ability to get access to more funding compared to just contributor incentives. This is because the cost of an idea could be budgeted to exceed the costs of the contributors salaries that are suggesting the proposal.
-* **Voting outcomes** - Voters have the personal incentive of voting on things that will benefit them. The risk of this occurring at a wider scale is that novel research and innovation that does not immediately benefit the voter does not get actively supported. This could just be because the potential impact of this work is not easily understood due to its complexity or novelty. It could be difficult to get the community to widely agree on every idea that should be supported that could have the potential to generate large amounts of impact.
+* **Budget planning.** Proposals have to break the idea into milestones, with the tasks in each and the payment each needs, and can include the time for each task to show the calculation. This is hard, because proposers need to be accurate about exactly how long each milestone will take, while many factors can change how long an idea takes, and its scope changes as more is learned. Contributors have to respond to this changing information as it arrives.
+* **Scope risk.** The larger an idea's scope, the more likely the work takes longer or shorter than expected as new factors emerge, so milestone budgets can leave contributors underpaid or overpaid. Underpayment can easily cause tension between contributors, and some may try to exploit the process to be overpaid repeatedly. Changes in scope that change the budget are a high risk for proposers. Smaller proposals don't remove the problem: proposers then have to make many smaller proposals, each with accurate budgets, adding administrative work and uncertainty about whether each will be funded.
 
 
 
-**Very low contribution flexibility (Score - 1)**
+## Voter decision complexity: High
 
-* **Changing an existing idea** - A contributor would only partially be able to change how they execute an idea as the outcomes would still need to still match the milestones that have been budgeted and set. If the contributor wanted to change the milestones they would need to seek approval from the community to make changes to those existing milestones. If contributors were able to change these milestones without any form of approval then it would remove the reason for using milestones incentives in the first place as instead they could have simply just adopted time based incentives so that the contributors could change their execution approach at any point. This approach is not inherently very flexible for enabling contributors to change how they execute their already funded idea.
-* **Contributing to a different idea** - For other funded ideas a contributor would need to come to some form of agreement with those other contributors about how they will be compensated and how they could contribute under their available budget. This approach is not very flexible for enabling contributors to work on different ideas.
-* **Contributing to a different priority** - The contributor would need to get funding for an idea that addresses the other priority or come to some form of agreement with another team who already has funding for an idea that is addressing the different priority. This approach is not very flexible for enabling contributors to work on different priorities.
-* **Incentive complexities** - A contributor looking to contribute towards a different idea would need to determine how much compensation is needed for them to contribute to those initiatives and then also come to some form of agreement with the other contributors who were funded for that initiative. This is more complex to handle as the milestone budgets would have already been set which increases the chance that they need to be adjusted due to contributors moving around their contribution efforts. It could also be difficult to budget for the future work correctly due to many changing factors that could influence how long they actually spend contributing to these other ideas. Contributors would also face incentive complexity when they want to change any existing milestones and budgets that they have already planned for their own ideas. Incentive complexities would likely occur for any type of contribution change.
-* **Moderation complexity** - Some form of approval process is likely needed when milestones need to be changed for an already funded idea.
+* **Understanding.** Voters need a rough understanding of whether the budget for each milestone is realistic, to judge whether the payment is fair and reasonable. They can see how much time and effort will go into each milestone, and accept or reject it based on their own expertise. That is hard, because voters need enough understanding of the idea and the skills involved, and the closer the incentive is to the tasks themselves, the more relevant background they need to judge the skills and time required. With time-based incentives, voters only need to know the market rates for different roles and the experience of the contributors involved.
+* **Comparison.** Every idea has completely different milestones, which makes them hard to standardise and hard for voters to compare. With time-based incentives, voters can compare the requested salary against market data to judge whether it is fair and reasonable.
 
 
 
-**Low income stability (Score - 2)**
+## Governance complexity: Moderate
 
-* **Likelihood of future income** - Being selected for one idea will not result in any high certainty that the contributor will have their future ideas get selected. The contributor will need to identify the most promising ideas that might get selected and then request to join those proposals if they want to increase the chances that they receive future compensation.&#x20;
-* **Compensation accuracy** - Predicting the time it takes for every execution milestone is challenging. Ideas that need to be executed may change due to factors outside of the contributors control during execution. Changes in the idea being executed and surrounding factors and environments can lead to situations where the contributor is under or over compensated for their contribution efforts.
+* **Payment risk.** The proposal's budget could be handled by one person or by several through a multisig. One person controls how and when funds are paid out, which could cause tension if they misuse or withhold them. A multisig brings its own problems, as disagreements during the work can slow or block payments.
+* **Size of payment.** Idea proposals could ask for more than the contributors named need, for example to pay future contributors. The more that can be requested, the greater the risk of misuse, and the larger the funds, the more likely people are to try to abuse the process. Enough checks and balances are needed to make sure funds are used transparently and verifiably.
+* **Moderation.** Community governance helps identify ideas that aren't being carried out well, so that more capable contributors can be chosen in future. If milestone submissions are the only record of contributions, it is harder for the community to identify the strongest contributors in a team, because there are no individual contribution logs to compare. Individual, time-based logs would make it much easier to compare contributors across the network.
 
 
 
-**Total score =  12 / 30**
+## Game theory risk: High
+
+* **Proposal submissions.** Contributors have an incentive to submit several ideas to improve their chances of being paid. Ideas come in many sizes, so limiting contributors to one submission could be restrictive, but accepting several from the same contributors makes comparing and choosing harder for voters.
+* **Proposal details.** Contributors have an incentive to exaggerate how much work a milestone needs, to be paid more than the work is worth. Checking this needs moderators with the right skills and context. Milestones built from grouped tasks give contributors more room to inflate them, and because milestones are usually unique, inflation is hard to spot by comparison.
+* **Verifying the work.** Proposers must submit evidence that each milestone is complete. The main way to exploit this is to claim someone else's work as their own.
+* **Malicious voters.** Groups of voters seeking to benefit themselves have more incentive and ability to capture funding than with contributor incentives, because an idea's budget can exceed the pay of the contributors proposing it.
+* **Voting outcomes.** Voters have a personal incentive to vote for things that benefit them. At scale, novel research and innovation that doesn't immediately benefit voters may go unsupported, perhaps simply because its potential impact is hard to understand. It can be hard to get wide community agreement on every idea that could create a large impact.
+
+
+
+## Contribution flexibility: Very low
+
+* **Changing an idea.** Contributors can only partly change how they carry out an idea, because the results still have to match the budgeted milestones. Changing the milestones would need community approval. If contributors could change them without approval, there would be no point using milestones: time-based incentives would let them change their approach at any point.
+* **Working on another idea.** Contributors would need to agree with the contributors on another funded idea how they will be paid and work within its budget.
+* **Working on another priority.** Contributors would need funding for an idea that addresses the other priority, or agreement with a team that already has it.
+* **Payment complications.** Moving to another idea means working out how much pay is needed and agreeing it with the contributors already funded, whose milestone budgets are already set and more likely to need adjusting as people move around. Budgeting future work accurately is hard when so much can change, and changing existing milestones and budgets is complicated too. Almost any change of work brings payment complications.
+* **Moderation.** Some form of approval is likely to be needed whenever a funded idea's milestones change.
+
+
+
+## Income stability: Low
+
+* **Future income.** Being chosen for one idea gives little certainty of being chosen again. Contributors need to find the most promising ideas and ask to join those proposals to improve their chances.
+* **Accuracy of pay.** Predicting how long each milestone will take is hard, and ideas and circumstances can change for reasons outside contributors' control, so contributors may be underpaid or overpaid.

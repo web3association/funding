@@ -1,35 +1,40 @@
+---
+description: >-
+  Idea costs go through their own approval process, separate from votes on
+  ideas. Score: 14 out of 15.
+---
+
 # Independent idea costs process
 
-<div align="left">
+<div align="left"><figure><img src="../../../.gitbook/assets/idea-costs-independent-process.png" alt="" width="150"><figcaption></figcaption></figure></div>
 
-<figure><img src="../../../.gitbook/assets/idea-costs-independent-process.png" alt="" width="150"><figcaption></figcaption></figure>
-
-</div>
+With an independent idea costs process, idea costs are handled separately from any vote to support or reject an idea. An idea that already has support could submit further costs for the community to consider. The process could work in many ways, depending on what the network needs. Some funding processes could approve small costs automatically, and use a separate approval process only for costs above a certain amount.
 
 
 
-**Overview**
+## Scores
 
-An independent idea costs process means that idea related costs are handled separately from any voting that supports or rejects any suggested ideas. An already supported idea could submit further idea related costs for consideration to the community. A separate idea cost process could function in a multitude of ways depending on the requirements of the ecosystem. As one example some funding processes could decide to automatically include and approve idea related costs when the request value being requested is small. Those ecosystems could then adopt an independent approval process for situations where those costs exceed a certain value.
-
-
-
-**Very low idea cost budgeting complexity (Score - 5)**
-
-Idea costs don’t need to be fully planned upfront. An initial idea suggestion could focus on what they are able to plan and estimate at the time of submission. When other estimated costs can be more accurately determined those requests could be submitted at the point in which more accurate justifications and evidence can be provided. This approach helps to increase the timeliness and accuracy of any idea cost requests.
-
-
-
-**Low idea cost change complexity (Score - 4)**
-
-At any point the contributors involved in an idea could request a change to the costs required for any part of an idea. A separate idea cost process could handle these requests in any way that makes sense for the ecosystem. For instance the purpose, usage and beneficiary details could all be part of the idea cost request. The policies for how idea cost funding can be requested and updated could be very different across each ecosystem. The main concern with having an independent process is if this process is used often it could increase the overall complexity to handle idea cost changes by having too much flexibility. An ecosystem could obviously put limits on how often a proposer could request for changes if this flexibility in handling idea costs became a growing problem.
+| Factor               | Score            | Why                                              |
+| -------------------- | ---------------- | ------------------------------------------------ |
+| Budgeting complexity | 5                | Costs can be requested once they are known       |
+| Change complexity    | 4                | Changes can be requested at any time             |
+| Voter expressiveness | 5                | Voters can back or reject each cost individually |
+| **Total**            | **14 out of 15** |                                                  |
 
 
 
-**Very high voter expressiveness (Score - 5)**
+## Budgeting complexity: Very low
 
-Voters would be able to indicate their exact preferences on any of the requested funds for idea related costs. The ecosystem could also decide that the community only needs to be involved in idea costs that go above a certain amount being requested. Anything below that could be automatically approved and determined by the selected contributors. The funding could come from a set budget that is made available for idea costs.
+Idea costs don't need to be fully planned up front. An idea can start with what can be planned and estimated when it is submitted, and request other costs once they can be worked out more accurately, with better justification and evidence. That makes cost requests more timely and more accurate.
 
 
 
-**Total score = 14 / 15**
+## Change complexity: Low
+
+Contributors can request a change to the costs of any part of an idea at any time, and the process can handle requests however suits the network. A request could include the purpose, the use and who benefits, for example, and each network could set very different rules for requesting and updating costs. The main concern is that if the process is used very often, too much flexibility could make cost changes more complex overall. A network could limit how often a proposer can request changes if that became a growing problem.
+
+
+
+## Voter expressiveness: Very high
+
+Voters can say exactly what they think of each requested cost. The network could also decide that the community only needs to vote on costs above a certain amount, with anything smaller approved automatically and decided by the chosen contributors, funded from a set budget for idea costs.

@@ -1,61 +1,55 @@
 ---
 description: >-
-  Comparing the different contribution verification approaches that could be
-  used for checking the execution outputs of different individuals and teams
+  How contributors could record their work for the community to check, and why
+  individual monthly logs work best.
 ---
 
-# Contribution verification approaches
+# Contribution verification approaches compared
 
 <figure><img src="../../.gitbook/assets/contribution-verification-approaches-title.png" alt=""><figcaption></figcaption></figure>
 
-Contribution verification is used to verify the contribution efforts of contributors. Contributors would submit evidence about their contribution efforts and the community could then check and verify those outputs. Funding can benefit from having a verification process to reduce the risk of bad actors trying to misuse or steal community funds. Verification can also help future decision making if a community is more easily able to determine if the execution outputs made by different individuals and teams is sufficient for the compensation they are receiving.
-
-The importance of recording, measuring and verifying contributions has been covered in more detail separately:
-
-{% content-ref url="../../contributions/contribution-verification/" %}
-[contribution-verification](../../contributions/contribution-verification/)
-{% endcontent-ref %}
+Contribution verification checks the work contributors say they have done. Contributors submit evidence of their work, and the community checks it. A verification process reduces the risk of bad actors misusing or stealing community funds, and helps future decisions by making it easier to judge whether the work of different people and teams justifies what they are paid. [Why contributions should be recorded and verified](../../contributions/contribution-verification/) explains this in more detail.
 
 
 
-## Approaches for verifying contribution outputs
+## The three approaches
 
-There are three main approaches that have been compared to consider how contributors could submit contribution logs to showcase their recent efforts:
-
-* [**Task milestone based contribution logs**](task-milestone-based-contribution-logs.md) - A contribution log records the completion of the milestone tasks involved in a project.
-* [**Project time based contribution logs**](project-time-based-contribution-logs.md) **-** A contribution log records a projects execution outputs after a set period of time.
-* [**Individual time based contribution logs**](individual-time-based-contribution-logs.md) - A contribution log records an individuals execution outputs after a set period of time.
+* [**Task milestone contribution logs**](task-milestone-based-contribution-logs.md)**.** A team logs its work each time it completes a planned milestone.
+* [**Project time contribution logs**](project-time-based-contribution-logs.md)**.** A team logs its combined work at the end of each set period.
+* [**Individual time contribution logs**](individual-time-based-contribution-logs.md)**.** Each contributor logs their own work at the end of each set period.
 
 
 
-To compare these contribution verification approaches a number of [factors have been considered](contribution-verification-factors-for-consideration.md) and then applied to each approach to try and determine the strengths and weaknesses of each one.
+## Scores
+
+Each approach is scored out of 5 on eight factors. Six are treated as very important, with a maximum score of 5. Verification time and submission time are treated as moderately important, so their points are scaled to a maximum of 3, giving a maximum total of 36. [How contribution verification approaches are scored](contribution-verification-factors-for-consideration.md) explains each factor. For the first five factors, a high score means more. For the other three, a high score means less risk or less time.
 
 <figure><img src="../../.gitbook/assets/contribution-verification-approaches.png" alt=""><figcaption></figcaption></figure>
 
+| Approach                          | Measurability | Log accuracy | Building reputation | Measuring performance | Future votes | Game theory risk | Verification time | Submission time | Total |
+| --------------------------------- | ------------- | ------------ | ------------------- | --------------------- | ------------ | ---------------- | ----------------- | --------------- | ----- |
+| Task milestone contribution logs  | 1             | 1            | 1                   | 2                     | 1            | 1                | 3                 | 3               | 13    |
+| Project time contribution logs    | 2             | 2            | 3                   | 2                     | 3            | 3                | 2.4               | 2.4             | 19.8  |
+| Individual time contribution logs | 4             | 5            | 5                   | 5                     | 5            | 4                | 1.2               | 1.2             | 30.4  |
 
 
-**Key takeaways**
 
-* **Automation of submission and verification** - The time it takes to submit contribution logs and verify the outputs should reduce over time due to new tools and processes that can be developed. This results in these two factors becoming increasingly less important over time due to the fact that much of the data could be added and verified automatically with the right systems in place. This means that some of the main important factors are around contribution measurability, accuracy of the information provided and reducing the ongoing game theory risks. All of the suggested approaches benefit from automating the submission and verification of different contribution outputs. Code commits or document submissions would be some examples areas that can be more easily recorded and verified. Improved tooling for recording contribution efforts will make it simpler for contributors to automatically log their contribution efforts and for the community to have more confidence in knowing who was responsible for different contributions.
-* **Individual time based contribution logs approach is preferred** - Out of these three approaches the most effective approach for making it easy and scalable for community moderators to handle verification is the individual time based contribution logs approach. Individual contribution logs give much more accuracy and in depth information that can improve contributors ability to build their reputation, improve voter decision making and accuracy of performance measurement.
-* **Individual time based contribution logs also produce project time based logs and task milestone based logs** - Contributors can indicate which ideas they are working on when making submissions in their contribution log. They could also indicate which phase or milestone of the idea their contributions are relevant to. If this information is also added the individual contribution logs are able to be used in aggregation to generate project time based contribution logs and task milestone based contribution logs. This makes individual contribution logs much more composable and useful than the other two verification approaches due to how they can be used.
+## Main findings
 
-&#x20;
 
-**Contribution verification approaches analysis**
 
-{% content-ref url="contribution-verification-factors-for-consideration.md" %}
-[contribution-verification-factors-for-consideration.md](contribution-verification-factors-for-consideration.md)
-{% endcontent-ref %}
+**Automation will make submitting and checking logs quicker**
 
-{% content-ref url="task-milestone-based-contribution-logs.md" %}
-[task-milestone-based-contribution-logs.md](task-milestone-based-contribution-logs.md)
-{% endcontent-ref %}
+New tools and processes should steadily cut the time it takes to submit contribution logs and to check them, as more of the data can be added and verified automatically. Those two factors should therefore matter less over time, leaving measurability, accuracy and game theory risk as the most important. Every approach benefits from automating how work is logged and checked. Code commits and published documents, for example, are easy to record and verify. Better tools will make it simpler for contributors to log their work automatically, and give the community more confidence about who did what.
 
-{% content-ref url="project-time-based-contribution-logs.md" %}
-[project-time-based-contribution-logs.md](project-time-based-contribution-logs.md)
-{% endcontent-ref %}
 
-{% content-ref url="individual-time-based-contribution-logs.md" %}
-[individual-time-based-contribution-logs.md](individual-time-based-contribution-logs.md)
-{% endcontent-ref %}
+
+**Individual time contribution logs work best**
+
+Of the three, individual time contribution logs make verification easiest and most scalable for community moderators. They give far more accurate and detailed information, which helps contributors build a reputation, helps voters decide, and makes performance easier to measure.
+
+
+
+**Individual logs can produce the other two kinds**
+
+Contributors can note which ideas they worked on in their logs, and which phase or milestone of each idea. With that information, individual logs can be combined to produce project time logs and task milestone logs, which makes them far more flexible and useful than the other two approaches.

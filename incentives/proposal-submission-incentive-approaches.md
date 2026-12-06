@@ -1,123 +1,109 @@
 ---
 description: >-
-  Comparing different approaches that could be used to incentivise proposal
-  submissions
+  What any incentive for submitting proposals needs to get right, and the
+  trade-offs of no incentive, submission incentives and selection incentives.
 ---
 
 # Proposal submission incentive approaches
 
 <figure><img src="../.gitbook/assets/submission-approaches.png" alt=""><figcaption></figcaption></figure>
 
-A proposal process can use incentives to help encourage the submission of proposals that can help with the different processes involved in treasury funding. Proposal submissions could be relevant for any of the knowledge, priorities, ideas or execution process steps. Each of these funding processes have a number of differences in the types of proposal information that could be collected, discussed, compared and then voted on.
+A funding process can use incentives to encourage people to submit proposals for any step: knowledge, priorities, ideas or contributors. Each step differs in the kind of information proposals contain, and in how it is discussed, compared and voted on.
 
-These incentives only cover how people could be encouraged to participate in a proposal process with their own suggestions. The incentives that help with the execution of proposals are covered separately. Incentives that cover the operation of the funding process itself would also be covered elsewhere in some separate treasury operation analysis.
-
-
-
-## Proposal incentive concerns
-
-The following are some general concerns worth considering about the influence that incentives could have on a proposal submission process.
+These incentives only cover encouraging people to put forward their own suggestions. Incentives for carrying proposals out are covered in [contribution incentive approaches](contribution-incentive-approaches.md), and incentives for running the funding process itself are a separate question.
 
 
 
-**Minimising submission bloat and duplication**
-
-Allocating most of the incentive to the author of a suggested proposal creates a high risk of increasing the duplication of similar submissions. If it is only the author of a submission that gets sufficiently compensated there would be a reduced incentive for further collaboration on existing proposals. Due to this misalignment people may decide to duplicate the most promising submissions in an attempt to get their own version to become the selected proposal that then receives compensation. The complexity that emerges from trying to tackle this problem is determining the value of contributions from other people who provide feedback, discussion and supporting or conflicting evidence about a given proposal.
+## What any incentive needs to get right
 
 
 
-**Encouraging** **quality over quantity**
+**Avoiding bloat and duplication**
 
-The incentives introduced into a proposal process can have a big impact on how people end up contributing. One ongoing concern will be to think about how any suggested incentive structure incentivises quantity or quality. For processes that are trying to scale to many participants the focus will often benefit from leaning towards incentives that promote more quality submissions over a higher quantity of submissions. This is because when you increase the number of people that are participating in a process the cost of having too many submissions becomes even greater as the number of either proposal submissions or participants scale. Adopting an approach that incentivises a high quantity of submissions should be well justified due to this scaling cost. In most cases the incentive approach should preferably help with encouraging higher quality submissions.
-
-
-
-**Depth of thought & discussion**
-
-Many Web3 ecosystems are trying to tackle big societal problems that cover important areas such as money, financial services and governance amongst many other areas. Creating effective funding processes will mean making considerations towards how any suggested incentive approaches can help with encouraging more depth of thought and discussion. The better this is achieved the more well informed the wider community can become on the nuances of different topics and potential decisions. Some of the complexity with this area of incentivisation is that each person can contribute vastly different amounts of value and allocate different amounts of time when making their own contributions and sharing their opinions.
+Giving most of the reward to a proposal's author makes duplicate submissions much more likely. If only authors are well paid, there is little reason to collaborate on existing proposals, and people may copy the most promising ones, hoping their version is chosen and paid. The difficulty is valuing the contributions of others who give feedback, discussion, and supporting or conflicting evidence on a proposal.
 
 
 
-**Supporting evidence for submissions**
+**Quality over quantity**
 
-A lot of effort and time can be needed to create and maintain resources that get used as evidence for supporting why a proposal is important. The incentives introduced to any funding processes will need to factor in how they are effective in encouraging the authors of a proposal to provide sufficient evidence to support their submission. This incentive could also extend to encouraging those authors or other contributors to keep the resources and any information up to date so that community members are kept well informed about the ongoing importance of a proposal over time.
-
-
-
-## **No incentives**
-
-<div align="left">
-
-<figure><img src="../.gitbook/assets/incentive-none.png" alt="" width="150"><figcaption></figcaption></figure>
-
-</div>
-
-Not adding an incentive to the proposal submission process means there would be no financial compensation for making proposal submissions. The incentive to encourage submissions is either dealt with elsewhere or relies on other forms of incentives.
+Incentives strongly shape how people contribute, so a key question is whether they reward quantity or quality. Processes that need to scale to many people usually benefit from rewarding better submissions rather than more of them, because the cost of too many submissions grows as the number of participants grows. An incentive that rewards lots of submissions needs a strong justification. In most cases, incentives should encourage higher-quality submissions.
 
 
 
-**Reasons to adopt this approach**
+**Depth of thought and discussion**
 
-* **Outcome based incentive** - Suggesting and supporting proposal submissions can be an impactful contribution to an ecosystem. Community members may not expect a financial incentive if they already have other intrinsic incentives that encourage them to contribute towards making positive change. The more complex a submission process is or the more that there is ongoing work involved in maintaining a proposal the more difficult it could become to attract many willing contributors without a sufficient incentive to support those contributions.
-* **Simplicity** - Not introducing a direct incentive for submissions can help with simplifying the proposal process. This would mean the process is either relying on execution incentives for people to make the submissions or that other incentives exist. For some proposal processes having no incentive around the submission of proposals could be the simpler and more effective approach.
-
+Many Web3 networks tackle big societal problems in areas such as money, financial services and governance. Effective funding processes need incentives that encourage depth of thought and discussion, so that the wider community understands the nuances of different topics and decisions. The difficulty is that people contribute very different amounts of value and time when sharing their views.
 
 
-**Concerns for this approach**
 
-* **Low incentive for complex submissions** - Not introducing any incentives to encourage proposal submissions or for handling the maintenance of existing proposals could lead to a lack of depth in the submissions being made. Proposals could end up lacking enough supporting evidence, critical thinking, research or analysis due to the lack of incentive. Under a no proposal submission incentive approach any incentive for supporting complex submissions would need to be handled elsewhere through other incentives.
-* **Low incentive to maintain existing submissions** - No incentive for proposal submissions means community members would not have any direct incentive to maintain and improve existing proposals. This could be a problem if new information or factors become relevant for an existing proposal. An ecosystem can benefit from having the latest information connected to proposals so that they are able to make more informed decisions about the importance of a different proposal submission against alternatives.
-* **Risk of under submission** - Having no incentives means the process is reliant on other forms of incentives existing that are effective for encouraging submissions. Execution based incentives would likely be one of the most prominent of these incentives to encourage a sufficient amount of submissions.
-* **Contributor influence risks** - Having no incentives for submission means that there is less incentive for unpaid community members to submit their own proposals. If there are existing execution incentives that pay for contributors to support an ecosystem there is a risk that this lack of incentive for submission gives an increasing amount of influence to existing contributors. This would be due to the fact they might have more capacity to participate in a proposal process than other community members because they are already receiving compensation elsewhere.
+**Supporting evidence**
+
+Creating and maintaining the evidence for why a proposal matters can take a lot of time and effort. Incentives need to encourage authors to provide enough evidence, and could also encourage authors or others to keep it up to date, so that the community stays informed about a proposal's importance over time.
+
+
+
+## No incentives
+
+<figure><img src="../.gitbook/assets/incentive-none.png" alt=""><figcaption></figcaption></figure>
+
+With no incentive, there is no payment for submitting proposals. Encouraging submissions is either handled elsewhere, or relies on other kinds of incentive.
+
+
+
+**Reasons to use it**
+
+* **The outcome is the reward.** Suggesting and supporting proposals can be an impactful contribution, and community members who already want to make positive change may not expect payment. But the more complex the submission, or the more ongoing work a proposal needs, the harder it may be to attract enough contributors without an incentive.
+* **Simplicity.** No direct incentive keeps the process simple, relying on incentives for carrying out work, or on other incentives. For some processes, this may be the simpler and more effective approach.
+
+
+
+**Concerns**
+
+* **Little reason to tackle complex proposals.** Without incentives to submit or maintain proposals, submissions may lack depth, supporting evidence, critical thinking, research or analysis. Any incentive for complex submissions would need to come from elsewhere.
+* **Little reason to maintain proposals.** Community members would have no direct reason to update and improve existing proposals, which matters when new information becomes relevant. A network benefits from proposals carrying the latest information, so that it can compare them more accurately.
+* **Too few submissions.** The process relies on other incentives being effective at encouraging submissions, most likely the incentives for carrying out work.
+* **Paid contributors gain influence.** Unpaid community members have less reason to submit proposals. If contributors are already paid to carry out work, they may have more time to take part than others, giving them growing influence over proposals.
 
 
 
 ## Submission incentives
 
-<div align="left">
+<figure><img src="../.gitbook/assets/incentive-submission.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/incentive-submission.png" alt="" width="150"><figcaption></figcaption></figure>
-
-</div>
-
-Providing submission incentives means compensation is rewarded at the point of proposal submission. A verification process could also be part of this approach that determines whether a proposal submission meets a certain quality threshold before it gets accepted.
+With submission incentives, people are paid when they submit a proposal. A verification step could check that each proposal meets a quality threshold before it is accepted.
 
 
 
-**Reasons to adopt this approach**
+**Reasons to use it**
 
-* **Incentivises a diversity of submissions** - Incentives at the point of submission could help with encouraging many members of a community to make a range of different proposals for that process. This could be effective for discovering the wide range of ideas and opinions that exist in the community.
+* **A wide range of submissions.** Paying for submissions could encourage many community members to put forward a range of proposals, which could surface the full range of ideas and views in the community.
 
 
 
-**Concerns for this approach**
+**Concerns**
 
-* **Risk of over submission** - There is a high risk that this incentive leads to encouraging contributors to suggest many variations of similar proposals as they would be compensated for doing so. This type of incentive could easily be abused as it could lead to low effort submissions that are suggested regardless of whether the contributor actually thought the proposal was important or not. Adopting a process for removing duplicated entries and ensuring quality thresholds are met could help to resolve this but could mean introducing an expensive moderation process.
-* **Risk of duplication** - If the incentive is attached to submission there is a higher risk that people end up submitting variations of similar proposals instead of trying to improve existing ones. This could mean many existing proposals get duplicated with slight variation instead of those same contributors helping to improve existing proposals.
+* **Too many submissions.** There is a high risk of contributors submitting many variations of similar proposals because they are paid to, and of low-effort submissions regardless of whether the contributor thinks the proposal matters. Removing duplicates and enforcing quality thresholds could help, but may need an expensive moderation process.
+* **Duplication.** People are more likely to submit variations of existing proposals than to help improve them, so many proposals could be duplicated with slight changes.
 
 
 
 ## Selection incentives
 
-<div align="left">
+<figure><img src="../.gitbook/assets/incentive-selected.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/incentive-selected.png" alt="" width="150"><figcaption></figcaption></figure>
-
-</div>
-
-Incentives at the point of proposal selection means that compensation for making a proposal submission would only occur if that proposal is selected through voting. The voting process itself could operate in many forms such as confidence voting, preference rankings, yes / no outcomes or using numerous other potential voting approaches.
+With selection incentives, people are only paid for a proposal if voters choose it. The vote itself could take many forms, such as confidence voting, ranked preferences or yes-or-no votes.
 
 
 
-**Reasons to adopt this approach**
+**Reasons to use it**
 
-* **Aligned incentive for creating quality submissions** - If the only way to be compensated for a submission is through the proposal being selected by the voters there is a higher alignment for contributors to create quality proposals that are important and that would have higher chance of being selected.
-* **Aligned incentive to handle complex submissions** - Spreading the available incentive amongst the winning proposals means there could be more of an incentive available to help ensure the complexities involved in a proposal are sufficiently covered with any supporting evidence.
-* **Opportunity to help incentivise wider contribution** - Some proposals will be suggesting things that require a certain amount of contribution effort. The authors that submit a proposal do not have to be the same people that execute the proposal. This can be beneficial for increasing the amount of contribution involved as now the author doesn’t have to be responsible for executing the proposal. Instead they may only have the capacity and willingness to make good suggestions that they think are important. This is a lower threshold of required contribution which could help with increasing the amount of contribution across a community due to this separation of proposal incentives and execution incentives.
+* **Rewards quality.** If the only way to be paid is for a proposal to be chosen, contributors have more reason to create high-quality, important proposals that are more likely to be chosen.
+* **Rewards tackling complexity.** Sharing the reward among the winning proposals leaves more to make sure each one covers its complexities with supporting evidence.
+* **Wider participation.** Some proposals involve work to carry them out, but authors don't have to be the people who carry them out. Some people may only have the time and willingness to make good suggestions. Separating rewards for proposing from rewards for carrying out work lowers the bar to contributing, which could increase participation across the community.
 
 
 
-**Concerns for this approach**
+**Concerns**
 
-* **Risk of over submission** - If there is an incentive rewarded at the point of selection there is still a risk of over submission of proposals as it might not take much effort to submit a proposal. The larger the incentive the higher the risk that this occurs. Some contributors may decide to make a wide range of proposal submissions to increase their chances of their proposals getting selected and then receiving some compensation.
-* **Risk of duplication** - An incentive provided at the point of proposal selection instead of submission will still mean there is a risk that people suggest variations of similar proposals instead of making contributions towards improving existing ones. This could easily lead to higher levels of duplication where many variants of similar proposals get submitted.
+* **Too many submissions.** It may still take little effort to submit a proposal, so there is still a risk of too many. The larger the reward, the greater the risk, as some contributors may submit many proposals to improve their chances of being chosen and paid.
+* **Duplication.** People may still submit variations of similar proposals rather than help improve existing ones, which could easily lead to many variants of the same proposal.

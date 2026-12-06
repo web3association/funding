@@ -1,57 +1,32 @@
 ---
-description: Overview of the different processes involved in treasury funding
+description: >-
+  How the four-step operating process of knowledge, priorities, ideas and
+  contributors applies to funding.
 ---
 
-# Funding process
+# How the funding process works
 
-<div align="left">
+<figure><img src="../.gitbook/assets/treasury-funding-process.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/treasury-funding-process.png" alt="" width="563"><figcaption></figcaption></figure>
-
-</div>
-
-The [general purpose operating process](https://app.gitbook.com/s/qIN4B3DGHPqKOl7e6VuV/web3-treasuries/operating-process) can be applied more directly to the treasury funding process. Applying this process can help with thinking about how each of the processes involved in funding could be improved over time and how funding and each of its processes can play an important role in helping an ecosystem achieve its priorities and generate impact for the ecosystem.
-
-Each part of the funding process is covered in more detail in the following documentation:
-
-{% content-ref url="../knowledge/adoption-of-knowledge-systems.md" %}
-[adoption-of-knowledge-systems.md](../knowledge/adoption-of-knowledge-systems.md)
-{% endcontent-ref %}
-
-{% content-ref url="../priorities/independent-priority-process.md" %}
-[independent-priority-process.md](../priorities/independent-priority-process.md)
-{% endcontent-ref %}
-
-{% content-ref url="../ideas/idea-process.md" %}
-[idea-process.md](../ideas/idea-process.md)
-{% endcontent-ref %}
-
-{% content-ref url="../contributors/independent-contributor-process.md" %}
-[independent-contributor-process.md](../contributors/independent-contributor-process.md)
-{% endcontent-ref %}
+The [operating process](https://app.gitbook.com/s/qIN4B3DGHPqKOl7e6VuV/running-and-improving-a-treasury/operating-process) set out in Treasuries applies directly to funding. Treating funding as a repeating cycle of knowledge, priorities, ideas and contributors shows how each step can be improved over time, and how funding helps a Web3 network meet its priorities and create impact.
 
 
 
-## **Funding process comparisons**
+## The four steps
 
-Each of the funding processes can be compared with each other to better understand the amount of information that is involved, the rates of change, how important each one is for funding, how responsibilities could be delegated in each of the processes and the overall complexity of each process:&#x20;
+* [**Knowledge**](../process/adoption-of-knowledge-systems.md)**.** Gathering what is known about the network and the wider industry.
+* [**Priorities**](../process/independent-priority-process.md)**.** Deciding which problems and opportunities matter most.
+* [**Ideas**](../process/idea-process.md)**.** Proposing and choosing ways to address the top priorities.
+* [**Contributors**](../process/independent-contributor-process.md)**.** Choosing who carries out the chosen ideas, and measuring the results.
 
-{% content-ref url="process-information.md" %}
-[process-information.md](process-information.md)
-{% endcontent-ref %}
 
-{% content-ref url="process-rate-of-change.md" %}
-[process-rate-of-change.md](process-rate-of-change.md)
-{% endcontent-ref %}
 
-{% content-ref url="process-rankings-of-importance.md" %}
-[process-rankings-of-importance.md](process-rankings-of-importance.md)
-{% endcontent-ref %}
+## Comparing the steps
 
-{% content-ref url="delegating-process-decisions.md" %}
-[delegating-process-decisions.md](delegating-process-decisions.md)
-{% endcontent-ref %}
+The steps differ in how much information they need, how quickly they change, how much they matter, how they can be delegated and how complex they are:
 
-{% content-ref url="process-complexity.md" %}
-[process-complexity.md](process-complexity.md)
-{% endcontent-ref %}
+* [**Information each step needs**](process-information.md)**.** What is gathered at each step, and what each step draws from the others.
+* [**How quickly each step changes**](process-rate-of-change.md)**.** How often each step changes, and what that means for the process.
+* [**Which steps matter most**](process-rankings-of-importance.md)**.** A suggested ranking of the steps, and how each affects the others.
+* [**Delegating funding decisions**](delegating-process-decisions.md)**.** What voters could delegate at each step, and why.
+* [**What makes funding complex**](process-complexity.md)**.** The complexities at each step, and ways to reduce them.

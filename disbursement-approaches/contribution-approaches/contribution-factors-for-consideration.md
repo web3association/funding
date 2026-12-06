@@ -1,36 +1,39 @@
 ---
 description: >-
-  Listing the different contribution factors that will be considered for each
-  funding contribution approach
+  The three factors each submission approach is scored against, and what earns a
+  high or low score.
 ---
 
-# Contribution factors for consideration
+# How submission approaches are scored
 
-The [methodology](https://docs.treasuries.io/analysis/approach-comparison-methodology) used for this approach comparison is documented separately.
-
-
-
-**Contributor participation time required**
-
-* **Description** - How long does it take for a contributor to make suggestions and participate in the funding process when suggesting knowledge, priorities, ideas or themselves as a contributor.
-* **Maximum score** - 5, Very important. The longer it takes for someone to try and participate in the funding process and contribute to an ecosystem the less likely it is for someone to participate. This becomes even more likely if that initial contribution effort is not compensated.
-* **Scoring questions** - How long does it take for a contributor to make contributions to the priority, idea or contributor processes involved in funding? Do they need to spend extra time on other less relevant areas for them to participate?
-* **Scoring** - Low time required is good (Score - 5. High time required is bad (Score - 1).
+Each submission approach is scored out of 5 against the three factors below. All three are treated as very important, so each has a maximum score of 5 and the highest possible total is 15. The Income and Governance spaces score their approaches the same way, and Treasuries describes [the comparison method](https://app.gitbook.com/s/qIN4B3DGHPqKOl7e6VuV/running-and-improving-a-treasury/how-approaches-are-compared) in full.
 
 
 
-**Contribution complexity**
+## Participation time
 
-* **Description** - A funding process wants to avoid being too complex for someone to make useful contributions. Contributions could be creating or helping with emerging priorities or ideas or instead helping with the execution of ideas.
-* **Maximum score** - 5, Very important. The higher the complexity is for people to contribute to a funding process the harder it becomes for people to make potentially impactful contributions.
-* **Scoring questions** - How easy is it for someone to suggest priorities, ideas or execution approaches? What amount of information and context is required for someone to contribute to any of the funding areas?
-* **Scoring** - Lower complexity is good (Score - 5). Higher complexity is bad (Score - 1).
+How long it takes a contributor to take part in the funding process by suggesting knowledge, priorities, ideas or themselves as a contributor.
+
+* **Why it matters:** the longer it takes to take part, the less likely people are to do so, especially if that first contribution is unpaid.
+* **Questions asked:** How long does it take a contributor to contribute to the priority, idea or contributor steps? Do they have to spend extra time on less relevant areas to take part?
+* **Scoring:** little time scores 5, and a lot of time scores 1.
 
 
 
-**Contribution expressiveness**
+## Contribution complexity
 
-* **Description** - Contribution expressiveness means people should be able to contribute the full range of potential suggestions that correspond to the type of value and involvement they want to provide. Contributors could express themselves and create impact in an ecosystem in many ways, the funding process can either help to enable or prevent some or all of these different types of contribution.
-* **Maximum score** - 5, Very important. Every contributor can have a different set of preferences and capabilities in how they would like to help support an ecosystem. Adopting an expressive approach to contribution will allow them to contribute in the exact way they want to. This maximises the chance that contributors will get involved as they aren’t being forced to make contributions to areas they aren’t interested in doing.
-* **Scoring questions** - How do contributors suggest priorities, ideas or execution approaches? What flexibility does the approach give people for contributing in multiple ways that could be beneficial to an ecosystem?
-* **Scoring** - Higher expressiveness is good (Score - 5). Lower expressiveness is bad (Score - 1).
+A funding process should not be so complex that it puts people off making useful contributions, whether that means creating or helping with priorities and ideas, or helping to carry ideas out.
+
+* **Why it matters:** the more complex it is to contribute, the harder it is for people to make impactful contributions.
+* **Questions asked:** How easy is it to suggest priorities, ideas or ways of carrying them out? How much information and context does someone need to contribute to each step?
+* **Scoring:** low complexity scores 5, and high complexity scores 1.
+
+
+
+## Contribution expressiveness
+
+People should be able to make the full range of suggestions that match the kind of value and involvement they want to offer. A funding process can enable or prevent some or all of these kinds of contribution.
+
+* **Why it matters:** every contributor has their own preferences and abilities. An expressive approach lets them contribute exactly as they want, which makes them more likely to get involved, as they aren't forced into areas that don't interest them.
+* **Questions asked:** How do contributors suggest priorities, ideas or ways of carrying them out? How much freedom does the approach give people to contribute in different ways?
+* **Scoring:** high expressiveness scores 5, and low expressiveness scores 1.

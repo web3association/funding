@@ -1,85 +1,90 @@
 ---
-description: Factors for consideration for different ecosystem funding approaches
+description: >-
+  The seven factors token and network funding are scored against, and what earns
+  a high or low score.
 ---
 
-# Ecosystem funding factors for consideration
+# How token and network funding are scored
 
-The [methodology](https://docs.treasuries.io/analysis/approach-comparison-methodology) used for this approach comparison is documented separately.
-
-
-
-**Funding complexity**
-
-* **Description** - Network improvements, protocols and applications will all need a sufficient amount of access to funding to pay for the contribution efforts involved with developing high quality software. How an ecosystems funding flows through the network will influence the incentives that exist and how easy it is for contributors to sustainably receive funding.
-* **Maximum score** - 5, Very important. Access to funding is a vital part of making a sustainable ecosystem over the long term and paying contributors to improve and maintain the network whilst also developing new protocols, applications and software libraries.
-* **Scoring questions**
-  * **Public goods funding** - How does the approach influence how contributors receive funding and does this approach increase or decrease the ease and complexity of funding publics goods? Does the approach help to increase a communities access to open source software?
-  * **Upfront commitment complexity** - Does the approach increase the amount of upfront commitment and complexity for the contributors due to how funding is made available?
-  * **Investment complexity** - How would funding be allocated to the ideas being suggested? Who would need to be involved in that decision and who’s capital is being used? What are the implications for projects that are not as suitable for creating high returns on investment? Do the ideas that are competing with established players have more or less access to funding?
-* **Scoring** - Lower complexity is good (Score - 5). Higher complexity is bad (Score - 1).
+Token funding and network funding are each scored out of 5 against the seven factors below. All seven are treated as very important, so each has a maximum score of 5 and the highest possible total is 35. The Income and Governance spaces score their approaches the same way, and Treasuries describes [the comparison method](https://app.gitbook.com/s/qIN4B3DGHPqKOl7e6VuV/running-and-improving-a-treasury/how-approaches-are-compared) in full.
 
 
 
-**Contribution flexibility**
+## Funding complexity
 
-* **Description** - Contributors can work on many different ideas to generate impact in an ecosystem. An ecosystem can benefit from the top performers being able to easily align themselves with the execution of initiatives that can generate the most impact for the ecosystem.
-* **Maximum score** - 5, Very important. Contributors being able to direct their efforts to the most impactful initiatives could be of paramount importance to the stability and development of a network. Critical problems or sudden opportunities can be more quickly identified and addressed if contributors are able to allocate their time towards the most important initiatives.
-* **Scoring questions**
-  * **Contributor commitment complexity** - Does the approach increase the amount of commitment a contributor needs to make when executing an idea? What contribution problems could this approach cause?
-* **Scoring** - Higher flexibility is good (Score - 5). Lower flexibility is bad (Score - 1).
+Network upgrades, protocols and applications all need enough funding to pay for developing high-quality software. How funding flows through a network shapes the incentives that exist, and how easily contributors can be paid sustainably.
 
-
-
-**Collaboration complexity**
-
-* **Description** - How funding flows through an ecosystem can have a large influence on the amount of collaboration that occurs due to the structures and processes that have been put in place and the incentives that this produces.
-* **Maximum score** - 5, Very important. An ecosystem that is more collaborative and aligned in executing similar ideas could be more performant at generating impact across the ecosystem. If funding encourages more competition over collaboration there is a risk that contribution efforts are increasingly wasted due to duplicated outcomes.
-* **Scoring questions**
-  * **Collaboration incentives alignment** - Are other individuals and teams incentivised to collaborate with other projects? Are the incentives more aligned for collaboration or competition?
-* **Scoring** - Lower complexity is good (Score - 5). Higher complexity is bad (Score - 1).
+* **Why it matters:** access to funding is vital to a network that lasts, paying contributors to maintain and improve the network and to build new protocols, applications and software libraries.
+* **Questions asked:**
+  * **Public goods.** How does the approach affect how contributors are paid? Does it make public goods easier or harder to fund? Does it give the community more access to open-source software?
+  * **Upfront commitment.** Does the way funding is made available ask contributors to commit to more, sooner?
+  * **Investment.** How would funding be allocated to ideas, who decides, and whose money is it? What happens to projects unlikely to produce high returns? Do ideas that compete with established projects get more or less access to funding?
+* **Scoring:** low complexity scores 5, and high complexity scores 1.
 
 
 
-**Varied outcomes complexity**
+## Contribution flexibility
 
-* **Description** - Using a token or network for funding different initiatives can have a number of positive or negative implications on the different potential outcomes that can occur when executing an idea.
-* **Maximum score** - 5, Very important. Executed ideas can create very different outcomes and the skill and competencies of each contributor could be relevant to a wide range of ideas. The most adopted funding approaches will impact how effective a Web3 ecosystem is at responding to these different potential scenarios.
-* **Scoring questions**
-  * **Contributor stops working on project** - What happens if a contributor decides to stop working on a project? Does the contributor continue to receive income? What further impact would likely be generated by this project?
-  * **Contributor works on another project** - What issues exist when a contributor wants to work on another project? What complexities and incentives exist that might prevent a contributor from doing this?
-  * **Limited ongoing contribution effort is needed** - What happens if there is a limited amount of ongoing contribution effort needed for an idea? How does the income get used? How could the contributor use their time to make impact for the ecosystem? What complexities does this situation create?
-  * **Small to moderate idea success** - If a project only receives a small to moderate amount of success how can the contributor respond to this outcome? Does this response represent the most impactful thing that the contributor could do for the ecosystem?
-  * **Project fails to get adoption** - What happens when a project fails to gain enough adoption? When it becomes more clear that the project would not be successful how would the contributor likely respond due to their commitment and incentives? How does this failure impact the contributor and their reputation?
-* **Scoring** - Lower complexity is good (Score - 5). Higher complexity is bad (Score - 1).
+Contributors can work on many different ideas. A network benefits when its best contributors can easily move to the work that will have the most impact.
+
+* **Why it matters:** if contributors can direct their time to the most important work, critical problems and sudden opportunities can be dealt with more quickly, which could be vital to a network's stability and development.
+* **Questions asked:** Does the approach increase how much a contributor must commit to when carrying out an idea? What problems could that cause?
+* **Scoring:** high flexibility scores 5, and low flexibility scores 1.
 
 
 
-**Governance complexity**
+## Collaboration complexity
 
-* **Description** - How funding flows through an ecosystem can have an impact on what governance complexities can emerge based on each persons incentives, commitment and involvement with a project.
-* **Maximum score** - 5, Very important. The most adopted funding approaches in a Web3 ecosystem can result in different governance structures and behaviours. Decisions and behaviours that emerge from governance may or may not be positive for generating impact for an ecosystem over the long term.
-* **Scoring questions**
-  * **Ownership complexity** - Who owns the project and how could this ownership change over time based on how the project is being funded? What risks and complexities does this ownership have?
-  * **Leadership complexity** - What complexities exist when identifying and selecting leadership that is suitable for leading and executing an idea? How could this leadership change based on how the project is structured and funded?
-  * **Governance complexity** - How is the project governed and is there any added governance complexities in operating the project due to the involvement of a token for governance or parameter changes?
-* **Scoring** - Lower complexity is good (Score - 5). Higher complexity is bad (Score - 1).
+How funding flows through a network strongly affects how much people collaborate, through the structures, processes and incentives it creates.
+
+* **Why it matters:** a network whose contributors collaborate on similar ideas could create more impact. If funding encourages competition over collaboration, more and more effort is wasted on duplicated work.
+* **Questions asked:** Are people and teams encouraged to collaborate with other projects? Do the incentives favour collaboration or competition?
+* **Scoring:** low complexity scores 5, and high complexity scores 1.
 
 
 
-**Token utility complexity**
+## Varied outcomes complexity
 
-* **Description** - Introducing a token has a number of considerations and complexities to consider. The long term value of a token can be highly influenced by the use cases it has and its purpose.
-* **Maximum score** - 5, Very important. Projects need to consider the longevity and importance of the use cases for their token before minting a new token that they issue to investors. It is difficult to abandon a token once it has been created. Committing to a token increases the importance that the contributors involved have a high conviction that the token is absolutely necessary for the project over the long term.
-* **Scoring questions**
-  * **Long term use case complexity** - What utilities will the token be used for? Could the base network coin be used instead of the token? If the token is used for governance why does this make sense for the project? Could the project end up with centralised actors who control the project and is this a good outcome for the project?
-* **Scoring** - Lower complexity is good (Score - 5). Higher complexity is bad (Score - 1).
+Ideas can turn out very differently once carried out, and a contributor's skills could suit many ideas. Funding through a token or through the network affects how well each possible outcome can be handled.
+
+* **Why it matters:** the funding approaches a network adopts affect how well it responds to each of these situations.
+* **Questions asked:**
+  * **The contributor stops working on the project.** Do they keep receiving income? What further impact is the project likely to have?
+  * **The contributor wants to work on another project.** What complications or incentives might stop them?
+  * **The idea needs little ongoing work.** How is its income used? How could the contributor use their time to create impact elsewhere?
+  * **The idea has small to moderate success.** How can the contributor respond, and is that the most impactful thing they could do?
+  * **The project fails to gain adoption.** How is the contributor likely to respond, given their commitments and incentives? How does the failure affect them and their reputation?
+* **Scoring:** low complexity scores 5, and high complexity scores 1.
 
 
 
-**Community usage complexity**
+## Governance complexity
 
-* **Description** - Adding a token to a project can have a number of implications for the community members using the project due to how the token could influence how the project is used and governed.
-* **Maximum score** - 5, Very important. Projects that introduce tokens into their project need to consider what complexities that token could introduce for the end user of the idea. Community members might need to be concerned with how they use the protocol or application due to the tokens utility or they might need to be more aware or even involved with governance due to how it impacts their own usage.
-* **Scoring questions**
-  * **Usage complexity** - How could the project be influenced by the usage of a token? What could community members be concerned with due to how the project is funded and governed? What complexities are introduced for the end user and are those complexities justified?
-* **Scoring** - Lower complexity is good (Score - 5). Higher complexity is bad (Score - 1).
+How funding flows affects the governance complexities that emerge, depending on each person's incentives, commitment and involvement in a project.
+
+* **Why it matters:** the funding approaches a network adopts lead to different governance structures and behaviours, which may or may not help it create impact over the long term.
+* **Questions asked:**
+  * **Ownership.** Who owns the project, and how could that change over time given how it is funded? What risks come with that ownership?
+  * **Leadership.** How hard is it to find and choose suitable leaders for an idea? How could leadership change, given how the project is structured and funded?
+  * **Governance.** How is the project governed? Does using a token for governance or parameter changes add complexity?
+* **Scoring:** low complexity scores 5, and high complexity scores 1.
+
+
+
+## Token utility complexity
+
+Introducing a token brings many considerations, and its long-term value depends heavily on its uses and purpose.
+
+* **Why it matters:** a token is hard to abandon once created, so a project should be confident it will be needed over the long term before minting one and selling it to investors.
+* **Questions asked:** What will the token be used for? Could the network's own coin be used instead? If the token is used for governance, why does that make sense for the project? Could a few holders end up controlling the project, and would that be a good outcome?
+* **Scoring:** low complexity scores 5, and high complexity scores 1.
+
+
+
+## Community usage complexity
+
+A token can affect the people using a project, through how it shapes the way the project is used and governed.
+
+* **Why it matters:** users may have to think about how the token affects their use of a protocol or application, or follow and even take part in its governance because it affects them.
+* **Questions asked:** How could a token affect how the project is used? What might users worry about, given how the project is funded and governed? What complexity does it add for users, and is that justified?
+* **Scoring:** low complexity scores 5, and high complexity scores 1.
