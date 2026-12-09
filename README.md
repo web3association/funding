@@ -1,9 +1,3 @@
----
-description: >-
-  How a Web3 network's treasury can decide what to fund and who to pay, and
-  which approaches work best.
----
-
 # Overview
 
 <figure><img src=".gitbook/assets/funding-header.png" alt=""><figcaption></figcaption></figure>
