@@ -1,0 +1,181 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Funding",
+  "favicon": "/favicon.png",
+  "colors": {
+    "primary": "#24659A",
+    "light": "#24659A",
+    "dark": "#24659A"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Funding",
+        "pages": [
+          "readme"
+        ]
+      },
+      {
+        "group": "The funding process",
+        "pages": [
+          {
+            "group": "How the funding process works",
+            "root": "process/disbursement-operating-process",
+            "pages": [
+              "process/disbursement-operating-process/process-information",
+              "process/disbursement-operating-process/process-rate-of-change",
+              "process/disbursement-operating-process/process-rankings-of-importance",
+              "process/disbursement-operating-process/delegating-process-decisions",
+              "process/disbursement-operating-process/process-complexity"
+            ]
+          },
+          "process/adoption-of-knowledge-systems",
+          "process/independent-priority-process",
+          "process/idea-process",
+          "process/independent-contributor-process",
+          "process/disbursement-process-differences"
+        ]
+      },
+      {
+        "group": "Funding approaches",
+        "pages": [
+          {
+            "group": "Token and network funding compared",
+            "root": "approaches/token-funding-vs-network-funding",
+            "pages": [
+              "approaches/token-funding-vs-network-funding/circular-economy-ideas",
+              "approaches/token-funding-vs-network-funding/web2-protocols-and-software-library-examples",
+              "approaches/token-funding-vs-network-funding/ecosystem-funding-factors-for-consideration",
+              "approaches/token-funding-vs-network-funding/token-funding",
+              "approaches/token-funding-vs-network-funding/network-funding",
+              "approaches/token-funding-vs-network-funding/funding-the-network-protocol-and-application-layers"
+            ]
+          },
+          {
+            "group": "Submission approaches compared",
+            "root": "approaches/contribution-approaches",
+            "pages": [
+              "approaches/contribution-approaches/contribution-factors-for-consideration",
+              "approaches/contribution-approaches/fully-combined-submission",
+              "approaches/contribution-approaches/idea-and-contributor-combined-submissions",
+              "approaches/contribution-approaches/independent-submissions",
+              "approaches/contribution-approaches/disbursement-process-data-handling"
+            ]
+          },
+          {
+            "group": "Decision approaches compared",
+            "root": "approaches/decision-approaches",
+            "pages": [
+              "approaches/decision-approaches/factors-for-consideration",
+              "approaches/decision-approaches/fully-combined-decision",
+              "approaches/decision-approaches/idea-and-contributor-combined-decision",
+              "approaches/decision-approaches/independent-decisions",
+              "approaches/decision-approaches/passive-idea-selection",
+              "approaches/decision-approaches/delegated-idea-selection",
+              "approaches/decision-approaches/contributor-vs-voter-idea-selection"
+            ]
+          },
+          {
+            "group": "Idea ownership approaches compared",
+            "root": "approaches/idea-ownership-approaches",
+            "pages": [
+              "approaches/idea-ownership-approaches/factors-for-consideration",
+              "approaches/idea-ownership-approaches/owned-ideas-with-fixed-leadership",
+              "approaches/idea-ownership-approaches/owned-ideas-with-distributed-decisions",
+              "approaches/idea-ownership-approaches/shared-ideas-with-elected-leadership",
+              "approaches/idea-ownership-approaches/shared-ideas-with-emergent-leadership"
+            ]
+          },
+          {
+            "group": "Incentive approaches compared",
+            "root": "approaches/incentive-approaches",
+            "pages": [
+              "approaches/incentive-approaches/unsuitable-incentive-approaches",
+              "approaches/incentive-approaches/incentive-factors-for-consideration",
+              "approaches/incentive-approaches/priority-milestone-incentives",
+              "approaches/incentive-approaches/priority-time-incentives",
+              "approaches/incentive-approaches/idea-milestone-incentives",
+              "approaches/incentive-approaches/idea-time-incentives",
+              "approaches/incentive-approaches/contributor-time-incentives",
+              {
+                "group": "Idea cost approaches compared",
+                "root": "approaches/incentive-approaches/idea-cost-approaches",
+                "pages": [
+                  "approaches/incentive-approaches/idea-cost-approaches/idea-cost-factors-for-consideration",
+                  "approaches/incentive-approaches/idea-cost-approaches/costs-attached-to-contributors",
+                  "approaches/incentive-approaches/idea-cost-approaches/costs-attached-to-ideas",
+                  "approaches/incentive-approaches/idea-cost-approaches/independent-idea-costs-process"
+                ]
+              },
+              "approaches/incentive-approaches/proposal-submission-incentives",
+              "approaches/incentive-approaches/maintenance-of-information-incentives"
+            ]
+          },
+          {
+            "group": "Contribution verification approaches compared",
+            "root": "approaches/contribution-verification-approaches",
+            "pages": [
+              "approaches/contribution-verification-approaches/contribution-verification-factors-for-consideration",
+              "approaches/contribution-verification-approaches/task-milestone-based-contribution-logs",
+              "approaches/contribution-verification-approaches/project-time-based-contribution-logs",
+              "approaches/contribution-verification-approaches/individual-time-based-contribution-logs"
+            ]
+          },
+          {
+            "group": "Impact measurement approaches compared",
+            "root": "approaches/impact-measurement-approaches",
+            "pages": [
+              "approaches/impact-measurement-approaches/ecosystem-areas-for-impact-measurement",
+              "approaches/impact-measurement-approaches/contributors-areas-for-impact-measurement",
+              "approaches/impact-measurement-approaches/impact-measuring-factors-for-consideration",
+              "approaches/impact-measurement-approaches/priority-impact-measurement",
+              "approaches/impact-measurement-approaches/idea-impact-measurement",
+              "approaches/impact-measurement-approaches/contributor-impact-measurement"
+            ]
+          }
+        ]
+      },
+      {
+        "group": "Carrying out and verifying work",
+        "pages": [
+          {
+            "group": "What to consider when carrying out ideas",
+            "root": "contributions/idea-execution-considerations",
+            "pages": [
+              "contributions/idea-execution-considerations/idea-examples"
+            ]
+          },
+          {
+            "group": "Why verify contributions",
+            "root": "contributions/contribution-verification",
+            "pages": [
+              "contributions/contribution-verification/current-landscape",
+              "contributions/contribution-verification/recording-and-measuring-contribution-efforts",
+              "contributions/contribution-verification/individual-monthly-contribution-logs"
+            ]
+          },
+          "contributions/self-sovereign-identity-opportunities"
+        ]
+      },
+      {
+        "group": "Voters, incentives and impact",
+        "pages": [
+          "incentives/voter-preferences-and-opinions",
+          "incentives/voter-outcome-influence",
+          "incentives/proposal-submission-incentive-approaches",
+          "incentives/contribution-incentive-approaches",
+          "incentives/creating-impactful-outcomes"
+        ]
+      },
+      {
+        "group": "🔗 Related resources",
+        "pages": [
+          "related-resources/treasuries",
+          "related-resources/income",
+          "related-resources/governance"
+        ]
+      }
+    ]
+  }
+}
