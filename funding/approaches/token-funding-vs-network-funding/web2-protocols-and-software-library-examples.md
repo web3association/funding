@@ -8,11 +8,11 @@ description: >-
 
 Web3 networks could build many new protocols and software libraries that don't need a token, and improve and maintain them over time. Well-known Web2 protocols and libraries show that utility and governance tokens may not be needed for many Web3 projects.
 
-
+<br>
 
 ## Examples
 
-
+<br>
 
 **Network protocols**
 
@@ -21,7 +21,7 @@ Web3 networks could build many new protocols and software libraries that don't n
 * [FTP](https://en.wikipedia.org/wiki/File_Transfer_Protocol)
 * [SMTP](https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol)
 
-
+<br>
 
 **Software libraries**
 
@@ -29,7 +29,7 @@ Web3 networks could build many new protocols and software libraries that don't n
 * [Express](https://expressjs.com/), a back-end web framework
 * [React](https://react.dev/), a front-end web framework
 
-
+<br>
 
 ## Advantages
 
@@ -40,24 +40,24 @@ Web3 networks could build many new protocols and software libraries that don't n
 * **No governance participation needed.** Users don't need to be involved in development, or worry about a governance decision suddenly affecting them. They can leave changes to the contributors who maintain the software, guided by community feedback, and decide for themselves when to adopt new releases. Teams focused on getting work done usually prefer not to oversee every open-source project they use.
 * **No token to buy.** Anyone can give feedback or suggest improvements in forums, code repositories and other channels without buying a token, and is free to fork the code and make their own version.
 
-
+<br>
 
 ## Drawbacks
 
 * **Paying contributors.** These protocols and libraries can be highly complex and need specialists to maintain and improve them. Because they are open source and free to use, they don't generate revenue, so funding can be a problem. Many rely on large sponsors, often companies but also governments and individuals.
 * **Sponsor influence.** The largest sponsors can gain outsized influence over the direction of development. A wider range of sponsors better protects the interests of all users.
 
-
+<br>
 
 ## Main findings
 
-
+<br>
 
 **Tokens are often unnecessary**
 
 Tokens can add complexity for people who just want to use and build on open-source protocols and software. If every project had its own token, users would have to worry about token prices and about how token governance could affect their use. Utility tokens can also open the door to malicious actors buying up enough tokens to harm how a protocol, application or library is used or developed.
 
-
+<br>
 
 **Web3 networks can fix open-source funding**
 

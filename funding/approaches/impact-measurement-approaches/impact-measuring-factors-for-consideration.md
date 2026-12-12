@@ -8,7 +8,7 @@ description: >-
 
 Each impact measurement approach is scored out of 5 against the four factors below. All four are treated as very important, so each has a maximum score of 5 and the highest possible total is 20. The Income and Governance spaces score their approaches the same way, and Treasuries describes [the comparison method](https://docs.web3treasuries.org/running-and-improving-a-treasury/how-approaches-are-compared) in full.
 
-
+<br>
 
 ## Impact measurability
 
@@ -18,7 +18,7 @@ Addressing priorities, carrying out ideas and contributors' work can all create 
 * **Questions asked:** How much impact was created in total? How easy is it to measure each area of impact? How easily can the impact be compared with other initiatives?
 * **Scoring:** high measurability scores 5, and low measurability scores 1.
 
-
+<br>
 
 ## Future impact opportunity
 
@@ -28,7 +28,7 @@ When an initiative's outcomes can be measured, its return on investment is easie
 * **Questions asked:** How easily can impact be created again using what was learned about past initiatives? Does measuring impact this way help improve how treasury funds are allocated in future?
 * **Scoring:** high opportunity scores 5, and low opportunity scores 1.
 
-
+<br>
 
 ## Game theory risk
 
@@ -38,7 +38,7 @@ The metrics and perceived outcomes of a funded initiative could be manipulated o
 * **Questions asked:** How could contributors lie or mislead about the areas measured? How could they exaggerate an outcome and its impact?
 * **Scoring:** low risk scores 5, and high risk scores 1.
 
-
+<br>
 
 ## Verification time
 

@@ -10,7 +10,7 @@ description: >-
 
 Contributors submit a proposal with their personal and professional information, contribution history, expected pay and how long they plan to contribute. If chosen, they are paid that amount over the agreed period, for example monthly for six months. To be paid each time, they submit a contribution log showing the work they did over the period. Contributors help address priorities by carrying out ideas that are suggested and maintained in a separate process. Salary ranges could be suggested as guidance, and lower and upper limits could even be set as system parameters. The comparison assumes no limits are set, because of the governance complexity they bring and the ways they could restrict how contributors take part.
 
-
+<br>
 
 ## Scores
 
@@ -24,21 +24,21 @@ Contributors submit a proposal with their personal and professional information,
 | Income stability          | 4                | Steady pay, and good contributors are likely chosen again     |
 | **Total**                 | **28 out of 30** |                                                               |
 
-
+<br>
 
 ## Budgeting complexity: Very low
 
 * **Budget planning.** Contributors only need to state what they expect to be paid for the period they will contribute. Plenty of market data exists on roles and salary ranges, which makes this simpler. It is up to the contributor what they are happy with, and up to the community whether to accept it. Contributors can also show evidence of previous roles and pay, or their contribution history, to justify their request.
 * **Scope risk.** The scope is a period of time for one person, so there is no risk of the work taking longer or shorter than expected. The contributor is paid for the time requested and approved, and becomes eligible for the next payment by showing evidence of each month's work.
 
-
+<br>
 
 ## Voter decision complexity: Very low
 
 * **Understanding.** Voters only need to understand who the contributors are, along with their education, professional background and contribution history, to judge how much impact each could have. They can check market data on salaries and experience levels, reuse it to judge whether each contributor's request is fair, and easily compare contributors.
 * **Comparison.** Each contributor provides similar information, which is easy to structure, so many contributors can be compared easily. That makes it much easier for voters to choose the most promising from a long list.
 
-
+<br>
 
 ## Governance complexity: Very low
 
@@ -46,7 +46,7 @@ Contributors submit a proposal with their personal and professional information,
 * **Size of payment.** Payment only covers one person's salary, which leaves less opportunity or incentive for corruption and misuse.
 * **Moderation.** Removing bad actors still takes some effort, as the community has to compare contribution logs and decide which fall short of the expected standard. A probation period could limit the damage, stopping poor contributors from receiving further funding without community intervention. Because pay is tied to the contributor, a contributor who isn't doing well on one idea can move to another straight away, which makes community feedback more useful in helping contributors create impact elsewhere.
 
-
+<br>
 
 ## Game theory risk: Low
 
@@ -57,7 +57,7 @@ Contributors submit a proposal with their personal and professional information,
 * **Malicious voters.** Voters trying to benefit themselves or people they know can only direct funding to individuals, who can only ask for enough to pay their salaries.
 * **Voting outcomes.** Novel research and innovation is much less likely to be neglected, because nothing stops contributors from finding and working on it themselves. Contributors choose the most impactful opportunities, so the wider community doesn't need to approve every idea, and contributors, who should be well informed, have the freedom to judge where their time creates the most impact.
 
-
+<br>
 
 ## Contribution flexibility: Very high
 
@@ -67,7 +67,7 @@ Contributors submit a proposal with their personal and professional information,
 * **Payment complications.** Contributors don't need to agree terms with any other initiative or work out how they should be paid, as their pay is already agreed.
 * **Moderation.** No approval is needed to change an idea, or to move to another idea or priority.
 
-
+<br>
 
 ## Income stability: High
 

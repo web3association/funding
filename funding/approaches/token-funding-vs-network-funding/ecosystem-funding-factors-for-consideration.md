@@ -8,7 +8,7 @@ description: >-
 
 Token funding and network funding are each scored out of 5 against the seven factors below. All seven are treated as very important, so each has a maximum score of 5 and the highest possible total is 35. The Income and Governance spaces score their approaches the same way, and Treasuries describes [the comparison method](https://docs.web3treasuries.org/running-and-improving-a-treasury/how-approaches-are-compared) in full.
 
-
+<br>
 
 ## Funding complexity
 
@@ -21,7 +21,7 @@ Network upgrades, protocols and applications all need enough funding to pay for 
   * **Investment.** How would funding be allocated to ideas, who decides, and whose money is it? What happens to projects unlikely to produce high returns? Do ideas that compete with established projects get more or less access to funding?
 * **Scoring:** low complexity scores 5, and high complexity scores 1.
 
-
+<br>
 
 ## Contribution flexibility
 
@@ -31,7 +31,7 @@ Contributors can work on many different ideas. A network benefits when its best 
 * **Questions asked:** Does the approach increase how much a contributor must commit to when carrying out an idea? What problems could that cause?
 * **Scoring:** high flexibility scores 5, and low flexibility scores 1.
 
-
+<br>
 
 ## Collaboration complexity
 
@@ -41,7 +41,7 @@ How funding flows through a network strongly affects how much people collaborate
 * **Questions asked:** Are people and teams encouraged to collaborate with other projects? Do the incentives favour collaboration or competition?
 * **Scoring:** low complexity scores 5, and high complexity scores 1.
 
-
+<br>
 
 ## Varied outcomes complexity
 
@@ -56,7 +56,7 @@ Ideas can turn out very differently once carried out, and a contributor's skills
   * **The project fails to gain adoption.** How is the contributor likely to respond, given their commitments and incentives? How does the failure affect them and their reputation?
 * **Scoring:** low complexity scores 5, and high complexity scores 1.
 
-
+<br>
 
 ## Governance complexity
 
@@ -69,7 +69,7 @@ How funding flows affects the governance complexities that emerge, depending on 
   * **Governance.** How is the project governed? Does using a token for governance or parameter changes add complexity?
 * **Scoring:** low complexity scores 5, and high complexity scores 1.
 
-
+<br>
 
 ## Token utility complexity
 
@@ -79,7 +79,7 @@ Introducing a token brings many considerations, and its long-term value depends 
 * **Questions asked:** What will the token be used for? Could the network's own coin be used instead? If the token is used for governance, why does that make sense for the project? Could a few holders end up controlling the project, and would that be a good outcome?
 * **Scoring:** low complexity scores 5, and high complexity scores 1.
 
-
+<br>
 
 ## Community usage complexity
 

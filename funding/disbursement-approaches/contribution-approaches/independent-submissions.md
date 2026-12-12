@@ -12,7 +12,7 @@ With independent submissions, knowledge, priorities, ideas and contributor infor
 
 <div align="left"><figure><img src="../../.gitbook/assets/independent-submissions-list.jpg" alt="" width="563"><figcaption></figcaption></figure></div>
 
-
+<br>
 
 ## Scores
 
@@ -23,19 +23,19 @@ With independent submissions, knowledge, priorities, ideas and contributor infor
 | Contribution expressiveness | 5                | Contributors take part in exactly the steps they choose |
 | **Total**                   | **15 out of 15** |                                                         |
 
-
+<br>
 
 ## Participation time: Very low
 
 Contributors can submit to any or all of the steps, whether that means suggesting priorities or ideas, or offering to help carry ideas out. Someone who only wants to submit their own contributor information can do just that, without spending time on other steps where they have nothing to add yet.
 
-
+<br>
 
 ## Contribution complexity: Very low
 
 A contributor only needs to understand the information and format for the one kind of submission they are making. This keeps complexity to a minimum, as they bring together only what that submission needs rather than covering several steps at once.
 
-
+<br>
 
 ## Contribution expressiveness: Very high
 

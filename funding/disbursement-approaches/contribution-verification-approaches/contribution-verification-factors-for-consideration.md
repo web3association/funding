@@ -8,7 +8,7 @@ description: >-
 
 Each contribution verification approach is scored out of 5 against the eight factors below. Six are treated as very important, with a maximum score of 5. Verification time and submission time are treated as moderately important, with a maximum score of 3, so their points out of 5 are multiplied by 0.6. The highest possible total is 36. The Income and Governance spaces score their approaches the same way, and Treasuries describes [the comparison method](https://docs.web3treasuries.org/running-and-improving-a-treasury/how-approaches-are-compared) in full.
 
-
+<br>
 
 ## Contribution measurability
 
@@ -18,7 +18,7 @@ How easy it is to quantify and compare the work that contributors log.
 * **Questions asked:** How measurable are the logs each approach produces? Is the time period the same each time? Is the scope of work fairly consistent?
 * **Scoring:** high measurability scores 5, and low measurability scores 1.
 
-
+<br>
 
 ## Log accuracy
 
@@ -28,7 +28,7 @@ An accurate log makes it clear who did each piece of work on an idea.
 * **Questions asked:** How easily can a piece of work be traced back to the person who did it? How accurate is a log likely to be about this?
 * **Scoring:** high accuracy scores 5, and low accuracy scores 1.
 
-
+<br>
 
 ## Use for building reputation
 
@@ -38,7 +38,7 @@ Logs can help a person or team build a reputation over time, based on the qualit
 * **Questions asked:** How can a team or person build a reputation with this kind of log? How useful are the logs for reputation when contributors move between ideas and teams?
 * **Scoring:** very useful scores 5, and of little use scores 1.
 
-
+<br>
 
 ## Use for measuring performance
 
@@ -48,7 +48,7 @@ Measuring contributors' performance helps show the full value of their work, and
 * **Questions asked:** How well can an individual's or team's performance be understood and measured with this kind of log?
 * **Scoring:** very useful scores 5, and of little use scores 1.
 
-
+<br>
 
 ## Use for future votes
 
@@ -58,7 +58,7 @@ Logs could become an increasingly useful source of information for voters about 
 * **Questions asked:** How could voters use the logs in future votes? Do the logs become more insightful and useful over time?
 * **Scoring:** very useful scores 5, and of little use scores 1.
 
-
+<br>
 
 ## Game theory risk
 
@@ -68,7 +68,7 @@ How work is logged and checked affects how easily bad actors can game the system
 * **Questions asked:** How could contributors try to be paid more for doing less? How could they lie about how much work they are doing?
 * **Scoring:** low risk scores 5, and high risk scores 1.
 
-
+<br>
 
 ## Verification time
 
@@ -78,7 +78,7 @@ How long it takes a community moderator to check that logs are correct.
 * **Questions asked:** On average, how long would it take a moderator to check the logs contributors submit?
 * **Scoring:** little time scores 5 points, and a lot of time scores 1, before scaling to a maximum of 3.
 
-
+<br>
 
 ## Submission time
 

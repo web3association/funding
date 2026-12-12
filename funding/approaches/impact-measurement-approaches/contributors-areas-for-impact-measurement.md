@@ -8,7 +8,7 @@ description: >-
 
 Contributors create impact for a network through their work. The quantitative and qualitative examples below show some of the ways a contributor's work could be measured, to understand how much impact it has helped create.
 
-
+<br>
 
 ## Quantitative
 
@@ -22,7 +22,7 @@ Contributors create impact for a network through their work. The quantitative an
 * **Culture.** Time spent taking part in and improving community discussions and events.
 * **Governance.** Participation in governance decisions, and time spent advocating and discussing parameter and policy changes.
 
-
+<br>
 
 ## Qualitative
 

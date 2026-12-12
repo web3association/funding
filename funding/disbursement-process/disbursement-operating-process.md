@@ -10,7 +10,7 @@ description: >-
 
 The [operating process](https://docs.web3treasuries.org/running-and-improving-a-treasury/operating-process) set out in Treasuries applies directly to funding. Treating funding as a repeating cycle of knowledge, priorities, ideas and contributors shows how each step can be improved over time, and how funding helps a Web3 network meet its priorities and create impact.
 
-
+<br>
 
 ## The four steps
 
@@ -19,7 +19,7 @@ The [operating process](https://docs.web3treasuries.org/running-and-improving-a-
 * [**Ideas**](../process/idea-process.md)**.** Proposing and choosing ways to address the top priorities.
 * [**Contributors**](../process/independent-contributor-process.md)**.** Choosing who carries out the chosen ideas, and measuring the results.
 
-
+<br>
 
 ## Comparing the steps
 

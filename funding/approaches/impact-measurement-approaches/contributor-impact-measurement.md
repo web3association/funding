@@ -10,7 +10,7 @@ description: >-
 
 Contributor impact measurement looks at how much impact a person's work creates across the network.
 
-
+<br>
 
 ## Scores
 
@@ -22,7 +22,7 @@ Contributor impact measurement looks at how much impact a person's work creates 
 | Verification time         | 1                | Judging quality takes a lot of manual effort             |
 | **Total**                 | **10 out of 20** |                                                          |
 
-
+<br>
 
 ## Impact measurability: Moderate
 
@@ -30,21 +30,21 @@ Contributor impact measurement looks at how much impact a person's work creates 
 * **Ease of measurement.** Quantifiable contributions can be fairly easy to measure, but aren't worth much without analysing their quality. One developer writing twice as much code as another means little without understanding the complexity, novelty and thought the code required.
 * **Comparability.** If contributions can be measured well enough, different contributors' outcomes and potential impact can be compared moderately well. Adopting [individual monthly contribution logs](../../contributions/contribution-verification/individual-monthly-contribution-logs.md) makes it easier to compare one contributor's work with another's.
 
-
+<br>
 
 ## Future impact opportunity: Very high
 
 * **Usefulness for future decisions.** Measuring contributors' impact well shows which contributors are most closely linked to impactful outcomes. That is very useful for a funding process, because the community can direct future funding to the contributors who create impact most consistently. Knowing that pay is linked to impact also gives contributors even more reason to find and carry out the work that creates the most impact.
 * **Repeatability.** The best contributors carry out ideas quickly and to a high standard, and keep improving as they gain skills and experience. There is a good chance they will keep creating impact for the network.
 
-
+<br>
 
 ## Game theory risk: Very high
 
 * **Manipulated outcomes.** Each contributor submits their own information about the work they have done and the impact it created. Because this is done separately by each person, it could be far easier to lie about work that can't be tracked automatically online.
 * **Exaggerated outcomes.** The quality of contributions, and the qualitative side of impact, are harder to verify. A contributor could help in many areas of the network and overstate their part in impactful outcomes, and is more likely to do so if it improves their chances of future funding.
 
-
+<br>
 
 ## Verification time: Very high
 

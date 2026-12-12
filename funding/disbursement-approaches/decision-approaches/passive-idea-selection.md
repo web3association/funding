@@ -13,7 +13,7 @@ Voters can choose priorities, ideas and contributors in separate decisions, just
 
 <div align="left"><figure><img src="../../.gitbook/assets/passive-idea-selection.jpg" alt="" width="563"><figcaption></figcaption></figure></div>
 
-
+<br>
 
 ## Scores
 
@@ -26,31 +26,31 @@ Voters can choose priorities, ideas and contributors in separate decisions, just
 | Decision change complexity | 5                | The same processes can be reused for any change               |
 | **Total**                  | **22 out of 24** |                                                               |
 
-
+<br>
 
 ## Participation time: Low
 
 Voters can take part in any or all of the decisions. The network mainly encourages them to take part in choosing priorities and contributors, which reduces the average time it takes to vote.
 
-
+<br>
 
 ## Decision complexity: Low
 
 Voters decide on priorities, ideas and contributors separately, and are mainly encouraged to vote on priorities and contributors. That reduces complexity: voters who don't feel they need to understand and compare every idea are more likely to take part only where they feel it is needed, or where they have interest or expertise.
 
-
+<br>
 
 ## Voter expressiveness: Very high
 
 Voters choose exactly the priorities, ideas and contributors they prefer, each one separately, with no compromises.
 
-
+<br>
 
 ## Funding outcome influence: Very high
 
 Voters decide exactly which priorities, ideas and contributors are preferred, which directly shapes how work is directed. Voters aren't expected to vote on every idea, but their decisions still determine which ideas are carried out, so their influence over funding outcomes is very high. This scores 5 points, or 4 after scaling.
 
-
+<br>
 
 ## Decision change complexity: Very low
 

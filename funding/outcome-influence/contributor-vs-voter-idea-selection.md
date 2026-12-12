@@ -14,17 +14,17 @@ Delegated idea selection instead makes contributors responsible for choosing whi
 
 It shows how many problems arise when trying to scale voter idea selection. Even if both approaches could produce good decisions, delegated idea selection is still strongly preferred, because it greatly reduces the time and complexity of taking part. Giving voters responsibility for choosing ideas needs strong justification, given the cost of scaling such a time-consuming, complex decision to many voters, especially when most don't work full time in the area or lack the context to understand each idea's nuances. Scaling to millions of voters is a major ongoing challenge for Web3 networks, so the time and complexity of taking part need to keep coming down.
 
-
+<br>
 
 ## Voter idea selection
 
-
+<br>
 
 **Advantages**
 
 * **Exact outcome influence.** Voters directly decide which ideas are carried out, and can apply their own experience and expertise to that decision.
 
-
+<br>
 
 **Drawbacks**
 
@@ -34,7 +34,7 @@ It shows how many problems arise when trying to scale voter idea selection. Even
 * **Slower responses.** If ideas need community-wide support in a vote before they can be carried out, the network responds more slowly to promising new ideas or suddenly changing priorities.
 * **Less support for novel research and innovation.** If the majority decides which ideas are carried out, novel ideas with little early support may never happen. Less obvious areas of science or research could change the network's understanding or lead to new discoveries, and exploring them is easily stifled when a large population has to approve each one.
 
-
+<br>
 
 **What makes voter idea selection more practical**
 
@@ -43,7 +43,7 @@ It shows how many problems arise when trying to scale voter idea selection. Even
 * **More accountable voters.** Public votes, or some form of reputation attached to votes, could encourage voters to spend enough time becoming well informed.
 * **Paying voters.** Paying voters enough would encourage them to spend more time understanding ideas, but voters could game this just to collect the rewards, so it isn't an effective solution.
 
-
+<br>
 
 **An example from a large company**
 
@@ -51,11 +51,11 @@ There are no well-known cases of large companies letting all their staff vote on
 
 In Web3 networks these problems of scale, complexity and accountability are far worse, because voters usually don't work full time on the network, and so have even less experience of what is possible and practical than full-time contributors. Even if it isn't practical to give large groups responsibility for choosing ideas, people should still be able to share their preferences and opinions on which ideas are most promising.
 
-
+<br>
 
 ## Contributor idea selection
 
-
+<br>
 
 **Advantages**
 
@@ -64,7 +64,7 @@ In Web3 networks these problems of scale, complexity and accountability are far 
 * **Accountability.** Voters will keep choosing and supporting the contributors who create the most impact. Paid contributors are accountable for creating impact, which gives them every reason to choose the most promising ideas.
 * **Scalable.** Contributors choosing the ideas they carry out scales far better than giving voters that responsibility. Only the contributors relevant to and interested in an area need to take part, which makes it more likely they are well informed and stops them spreading themselves too thin across the whole network. Voters only need to choose the most capable and effective contributors, which is much easier and quicker than comparing and choosing ideas.
 
-
+<br>
 
 **Drawbacks**
 

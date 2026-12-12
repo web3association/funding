@@ -8,7 +8,7 @@ description: >-
 
 Each decision approach is scored out of 5 against the five factors below. Four are treated as very important, with a maximum score of 5. Funding outcome influence is treated as fairly important, with a maximum score of 4, so its points out of 5 are multiplied by 0.8. The highest possible total is 24. The Income and Governance spaces score their approaches the same way, and Treasuries describes [the comparison method](https://docs.web3treasuries.org/running-and-improving-a-treasury/how-approaches-are-compared) in full.
 
-
+<br>
 
 ## Participation time
 
@@ -18,7 +18,7 @@ How much time a voter must spend to take part in voting.
 * **Questions asked:** How much context and information does someone need to be well informed? How much time would they need to commit? How long might a decision take? Can voters take part only in the decisions they are interested in or able to help with, or must they be involved in priorities, ideas and contributors alike?
 * **Scoring:** little time scores 5, and a lot of time scores 1.
 
-
+<br>
 
 ## Decision complexity
 
@@ -28,7 +28,7 @@ How complex it is for a voter to choose their preferred priorities, ideas and co
 * **Questions asked:** How complex is it to make an informed decision in each vote? How quickly can a voter make an informed decision?
 * **Scoring:** low complexity scores 5, and high complexity scores 1.
 
-
+<br>
 
 ## Voter expressiveness
 
@@ -38,7 +38,7 @@ An expressive voting system lets voters express their opinions and preferences t
 * **Questions asked:** Can voters say exactly what they prefer across a set of decisions, or can they only respond to the options put in front of them? How much information is lost?
 * **Scoring:** high expressiveness scores 5, and low expressiveness scores 1.
 
-
+<br>
 
 ## Funding outcome influence
 
@@ -48,7 +48,7 @@ Votes have the most influence when they produce a fixed, exact outcome, such as 
 * **Questions asked:** How much influence do voters have over each decision? Is any reduction in their influence justified by what the approach gains?
 * **Scoring:** high influence scores 5 points, and low influence scores 1, before scaling to a maximum of 4.
 
-
+<br>
 
 ## Decision change complexity
 

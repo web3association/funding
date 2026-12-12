@@ -12,7 +12,7 @@ With independent decisions, priorities, ideas and contributors are each chosen i
 
 <div align="left"><figure><img src="../../.gitbook/assets/independent-decisions.jpg" alt="" width="563"><figcaption></figcaption></figure></div>
 
-
+<br>
 
 ## Scores
 
@@ -25,31 +25,31 @@ With independent decisions, priorities, ideas and contributors are each chosen i
 | Decision change complexity | 5                | The same processes can be reused for any change         |
 | **Total**                  | **20 out of 24** |                                                         |
 
-
+<br>
 
 ## Participation time: Moderate
 
 Voters can take part in any or all of the decisions on priorities, ideas and contributors. It still takes time to understand and compare the options across every process, especially ideas, which usually take the most time to understand and analyse. That is reason enough for voters to disengage as the process grows, given how many areas they would need to cover.
 
-
+<br>
 
 ## Decision complexity: Moderate
 
 Voters decide on priorities, ideas and contributors separately, so they only compare a limited amount of information in each decision, rather than weighing everything at once in different combinations. The main complexity left is that voters still need to understand and compare potentially complex ideas to take part properly in idea selection, which can be time-consuming and very hard for people without the skills to judge each idea's impact and feasibility.
 
-
+<br>
 
 ## Voter expressiveness: Very high
 
 Voters choose exactly the priorities, ideas and contributors they prefer, each one separately, with no compromises.
 
-
+<br>
 
 ## Funding outcome influence: Very high
 
 Voters decide exactly which priorities, ideas and contributors are preferred, which directly shapes how work is directed. This scores 5 points, or 4 after scaling.
 
-
+<br>
 
 ## Decision change complexity: Very low
 
