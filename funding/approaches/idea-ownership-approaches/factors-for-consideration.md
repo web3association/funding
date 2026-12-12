@@ -8,7 +8,7 @@ description: >-
 
 Each idea ownership approach is scored out of 5 against the five factors below. All five are treated as very important, so each has a maximum score of 5 and the highest possible total is 25. The Income and Governance spaces score their approaches the same way, and Treasuries describes [the comparison method](https://docs.web3treasuries.org/running-and-improving-a-treasury/how-approaches-are-compared) in full.
 
-
+<br>
 
 ## Vision complexity
 
@@ -18,7 +18,7 @@ How ideas are owned affects how an idea's vision is set and kept up to date.
 * **Questions asked:** How easily can a clear vision be set and maintained? How will it be updated as circumstances change? Who decides the overall direction?
 * **Scoring:** low complexity scores 5, and high complexity scores 1.
 
-
+<br>
 
 ## Governance complexity
 
@@ -28,7 +28,7 @@ Every idea needs governance to decide its direction, how it is carried out and w
 * **Questions asked:** How many people make decisions about the idea? How hard is it for them to be well informed? How long might decisions take, and how quickly can decision makers respond to change?
 * **Scoring:** low complexity scores 5, and high complexity scores 1.
 
-
+<br>
 
 ## Leadership change flexibility
 
@@ -38,7 +38,7 @@ How easily the community can change who leads an idea.
 * **Questions asked:** How easily can an idea's leaders be changed? How can the community back new leaders when it makes sense? What would a change involve?
 * **Scoring:** high flexibility scores 5, and low flexibility scores 1.
 
-
+<br>
 
 ## Contributor participation flexibility
 
@@ -48,7 +48,7 @@ How easily different contributors can take part in carrying out an idea.
 * **Questions asked:** How hard is it for a contributor to help carry out an idea? Do they need permission?
 * **Scoring:** high flexibility scores 5, and low flexibility scores 1.
 
-
+<br>
 
 ## Openness risk
 

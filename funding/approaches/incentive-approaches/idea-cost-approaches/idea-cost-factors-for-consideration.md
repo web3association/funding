@@ -8,7 +8,7 @@ description: >-
 
 Each idea cost approach is scored out of 5 against the three factors below. All three are treated as very important, so each has a maximum score of 5 and the highest possible total is 15. The Income and Governance spaces score their approaches the same way, and Treasuries describes [the comparison method](https://docs.web3treasuries.org/running-and-improving-a-treasury/how-approaches-are-compared) in full.
 
-
+<br>
 
 ## Budgeting complexity
 
@@ -18,7 +18,7 @@ Contributors need to plan and justify the costs of carrying out an idea, beyond 
 * **Questions asked:** How much cost planning needs to be done up front? How hard is it for a contributor to work out accurate costs?
 * **Scoring:** low complexity scores 5, and high complexity scores 1.
 
-
+<br>
 
 ## Change complexity
 
@@ -28,7 +28,7 @@ Where and when idea costs can be requested affects how complex it is to add new 
 * **Questions asked:** How can new costs be requested? How can existing costs be changed or returned? How much effort does a contributor need to make future requests?
 * **Scoring:** low complexity scores 5, and high complexity scores 1.
 
-
+<br>
 
 ## Voter expressiveness
 

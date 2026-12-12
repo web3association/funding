@@ -14,7 +14,7 @@ Many parts of the funding process could be measured: priorities that are address
 
 Measuring impact depends on being able to [record and verify contributions](../../contributions/contribution-verification/). There are many quantitative and qualitative measures to choose from, covered in [what to measure across the network](ecosystem-areas-for-impact-measurement.md) and [what to measure for contributors](contributors-areas-for-impact-measurement.md).
 
-
+<br>
 
 ## The three approaches
 
@@ -22,7 +22,7 @@ Measuring impact depends on being able to [record and verify contributions](../.
 * [**Idea impact measurement**](idea-impact-measurement.md)**.** Measuring how much each idea carried out helped address its priorities, and what other impact it created.
 * [**Contributor impact measurement**](contributor-impact-measurement.md)**.** Measuring how much impact each contributor's work created, through the ideas they carried out and in other ways.
 
-
+<br>
 
 ## Scores
 
@@ -36,23 +36,23 @@ Each approach is scored out of 5 on four factors, all treated as very important,
 | Idea impact measurement        | 3                    | 3                         | 2                | 2                 | 10    |
 | Contributor impact measurement | 3                    | 5                         | 1                | 1                 | 10    |
 
-
+<br>
 
 ## Main findings
 
-
+<br>
 
 **Every approach matters, and every approach is hard**
 
 All three approaches are hard to measure, carry game theory risks and take a moderate to large amount of time to verify. Networks benefit from improving how they measure every area that matters to them and their contributors. More accurate measurement gives the community more insight for improving future priorities and funding decisions.
 
-
+<br>
 
 **Measuring contributors' impact is the biggest opportunity**
 
 Priorities and ideas change over time, and new ones replace them: a funding process wouldn't keep funding the same priorities and ideas once they have been addressed and carried out. Knowing which priorities and ideas created the most impact doesn't necessarily make future decisions easier. Funding similar ones may sometimes work, but not always. Contributors are different. Those paid by the treasury can keep supporting the network for a long time, so if a network can identify which contributors consistently create impact, the community can keep choosing them. Better measurement of contributors' impact also lets a network reliably pay its most impactful contributors more, perhaps even adjusting pay automatically as performance and impact are measured. Paying more to those who create more impact aligns incentives.
 
-
+<br>
 
 **Measuring impact is one of the hardest parts of funding**
 

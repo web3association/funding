@@ -12,7 +12,7 @@ Knowledge lets a community understand what is happening inside and outside its n
 
 A knowledge system is any system that helps gather, combine or present information. Such systems help with the growing challenge of handling large amounts of complex information across Web3 networks. To scale decision making, voters need quick access to important information they can understand, so that they are well informed before governance decisions. Better-informed voters make better decisions about the network's most important priorities, and about how treasury funds can go to impactful work that addresses them. Good knowledge systems make it easier to take part in governance at scale, which could help further decentralise networks and their governance.
 
-
+<br>
 
 ## Steps
 
@@ -22,7 +22,7 @@ A knowledge system is any system that helps gather, combine or present informati
 * **Taking in and choosing information.** Community members use what they learn, consciously and unconsciously, in future decisions. The more relevant and accurate information someone takes in, the better informed their views. Each person decides which information matters most for their own decisions, and some networks could also try a knowledge selection system, where community members openly vote on the most useful or important knowledge.
 * **Updating information.** Information goes out of date quickly if it isn't maintained. Some, such as on-chain data, can be gathered automatically and kept current more easily. Research and analysis need updating over time to spot new trends and insights.
 
-
+<br>
 
 ## Good outcomes
 
@@ -41,7 +41,7 @@ A knowledge system is any system that helps gather, combine or present informati
 * **Transparency and awareness.** Knowledge systems can make information that would otherwise be hard to find publicly available, which builds trust in the network and makes it easier for the community to respond to important information.
 * **Integration.** Knowledge systems can feed other systems. AI tools, for example, could combine their information with other sources to produce new insights or a better understanding of what is happening.
 
-
+<br>
 
 ## Concerns
 

@@ -12,7 +12,7 @@ Here, ideas and contributors are chosen in the same decision. Contributors submi
 
 <div align="left"><figure><img src="../../.gitbook/assets/idea-contributor-combined-decision.jpg" alt="" width="563"><figcaption></figcaption></figure></div>
 
-
+<br>
 
 ## Scores
 
@@ -25,31 +25,31 @@ Here, ideas and contributors are chosen in the same decision. Contributors submi
 | Decision change complexity | 3                | Priorities are easy to change, ideas and teams less so        |
 | **Total**                  | **14 out of 24** |                                                               |
 
-
+<br>
 
 ## Participation time: High
 
 Voters can take part in the priority decision and the idea and contributor decision separately, and can choose to vote in only one. That reduces the context and information they need. Some may vote only on priorities, and never need to review the idea and contributor proposals.
 
-
+<br>
 
 ## Decision complexity: High
 
 Ideas usually offer voters the widest range of options. Combining them with contributor selection makes voting more complex, because voters must understand and compare the trade-offs of each combination of idea and contributors against all the others, rather than deciding separately which ideas are most promising and which contributors are most suitable.
 
-
+<br>
 
 ## Voter expressiveness: Moderate
 
 Voters can choose exactly the priorities they think matter most. But they have to pick from the idea and contributor combinations presented, so they can't easily influence which ideas and which contributors are chosen individually, and those make up most of the decision. People with ideas who don't want to carry them out, and contributors who want to carry out ideas but don't have one, would both find it harder to take part. That could limit voters' choices further, as some ideas and contributors might never be put forward.
 
-
+<br>
 
 ## Funding outcome influence: Very high
 
 Voters decide exactly which priorities are preferred, and exactly how work is directed, through proposals that set out the idea and the contributors involved. This scores 5 points, or 4 after scaling.
 
-
+<br>
 
 ## Decision change complexity: Moderate
 

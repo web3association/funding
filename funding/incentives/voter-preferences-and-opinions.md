@@ -16,11 +16,11 @@ Recording preferences and opinions doesn't mean a final decision is being made. 
 
 Votes that decide a specific outcome could be made by voters or by contributors. A network always benefits from the community expressing which ideas it thinks are most promising, but who actually chooses which ideas are carried out is a design choice. The choice could be left to contributors, who would need to take into account all the preferences and opinions the community has shared. That is where gathering community views proves its worth: contributors stay accountable for the outcome, while the system remains fully expressive and inclusive, inviting every view from the community to inform which ideas are chosen.
 
-
+<br>
 
 ## Why capture preferences and opinions
 
-
+<br>
 
 **Advantages**
 
@@ -31,20 +31,20 @@ Votes that decide a specific outcome could be made by voters or by contributors.
 * **Engagement.** The more obvious it is that each person's views are heard and taken into account, the more likely community members are to engage, knowing their input is valued. Letting voters always express their views makes sure they can always be heard.
 * **Responsiveness.** Letting the community share its views across funding straight away helps a network respond faster to new information and changing opinions. That can head off problems before they grow, or reveal opportunities that can be explored sooner, creating positive outcomes more quickly.
 
-
+<br>
 
 **Concerns**
 
 * **Information overload.** Community views produce invaluable information for the community and contributors, but the larger the funding process, the greater the risk of too much information to handle. Systems and processes need to consider how this information is structured, organised, moderated and presented, so that it stays concise but informative.
 * **Sybil attacks.** How identity is handled affects how easy sybil attacks are. If voters' views directly influence how funds are spent, bad actors have an incentive to create many identities to sway them.
 
-
+<br>
 
 ## Views on priorities
 
 A network benefits from voters always being able to say straight away what problems and opportunities it should consider, which is especially important in a changing environment or an emergency. Fast-flowing information helps contributors respond sooner. When the community can be heard through submitting priorities, and others can show their views on them, work can more easily be aligned with those priorities to create impact. Capturing views on priorities gives contributors a clearer idea of where to focus, and the faster and easier it is to see the biggest problems and opportunities, the faster contributors can respond.
 
-
+<br>
 
 ## Views on ideas
 
@@ -52,7 +52,7 @@ Carrying out ideas addresses the network's priorities, and ideas can differ grea
 
 Even so, there is great value in letting the community share its views on which ideas are most promising. It lets people with a particular interest or expertise help refine and carry out ideas through their feedback and participation. There is no need to stop anyone offering views to help improve or support an idea. Only some of a large voting population will have the time and willingness to engage with ideas in depth, but it helps to let anyone do so, as they could give very useful feedback. It also lets voters who become increasingly interested in an idea go on to become active contributors, which is far easier when voters can readily join in discussing and giving feedback on ideas.
 
-
+<br>
 
 ## Views on contributors
 

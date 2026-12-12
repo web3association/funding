@@ -12,7 +12,7 @@ Contributors carry out the most promising ideas, creating impact for the network
 
 A network addresses its priorities and creates impact when the right work is carried out and improved over time, so it needs to decide which potential contributors are best suited to its most promising ideas. Many funding processes use some form of [contribution verification](../contributions/contribution-verification/) to make sure funded contributors are making progress. The results of contributors' work produce data and insight into what is and isn't working, and can help contributors work better together. Those lessons feed back into the funding process to improve how future funds are allocated. Networks that are good at attracting and keeping high-quality contributors should be able to develop faster than their competitors.
 
-
+<br>
 
 ## Steps
 
@@ -22,7 +22,7 @@ A network addresses its priorities and creates impact when the right work is car
 * **Improving how contributors work.** Chosen contributors keep reflecting on and improving how they carry out ideas: current best practice, how to communicate and coordinate, how to set lower-level priorities and goals, and how to head off future problems, among much else. They need to balance getting work done with improving how they work.
 * **Measuring outcomes.** A contributor's history, performance and impact produce useful data on which contributors created the most impact, which helps decide who should be chosen again.
 
-
+<br>
 
 ## Good outcomes
 
@@ -31,7 +31,7 @@ A network addresses its priorities and creates impact when the right work is car
 * **Up-to-date contributor information.** The contributor process can encourage contributors to keep their personal and professional information, and their record of contributions, up to date. Making that information visible helps the community choose the best contributors to carry out promising ideas.
 * **Tracked outcomes.** Voters benefit from seeing what previously funded contributors achieved. The contributor process needs to consider how it identifies poor performers, and how it keeps and rewards high performers.
 
-
+<br>
 
 ## Concerns
 

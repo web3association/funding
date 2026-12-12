@@ -12,7 +12,7 @@ Prioritisation is where a network decides which areas and initiatives are most i
 
 Treasury funds could go to many initiatives, each with its own opportunities, risks and trade-offs. Good prioritisation can make the difference between long-term growth and the stagnation and decline that come from poorly allocated funds. Community members apply what they know about the network to identify and compare the most important problems and opportunities at the time. A priority process lets the community express its exact preferences, showing where it agrees and where compromises are needed when allocating limited resources.
 
-
+<br>
 
 ## Steps
 
@@ -22,7 +22,7 @@ Treasury funds could go to many initiatives, each with its own opportunities, ri
 * **Maintaining priorities.** As ideas are carried out to address priorities, new information and changing factors affect their progress and importance, as do outside events and changing preferences. Priorities need to be kept up to date with progress and other changes.
 * **Measuring outcomes.** It isn't always possible to measure exactly whether a priority has been achieved, but it is still worth trying to measure the outcomes of priorities that have been addressed or are nearly complete.
 
-
+<br>
 
 ## Good outcomes
 
@@ -37,7 +37,7 @@ Treasury funds could go to many initiatives, each with its own opportunities, ri
 * **Important priorities get addressed.** A priority process should have enough influence over funding to make sure the most important priorities are addressed, with incentives aligned to support the work that addresses them.
 * **Measurable outcomes.** It isn't always easy or possible, but measurable priorities make progress and completion easier to track and review.
 
-
+<br>
 
 ## Concerns
 

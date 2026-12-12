@@ -11,19 +11,19 @@ The incentive comparison looks at approaches that could pay for most of the work
 
 Several of the [contribution incentive approaches](../../incentives/contribution-incentive-approaches.md) wouldn't suit most of a large network's funding.
 
-
+<br>
 
 ## No incentives
 
 Paying skilled contributors nothing is not sustainable over the long term, whether the approach is tied to priorities, ideas or contributors. Even if skilled contributors were willing to give a lot of time for free, their work makes the network more valuable, so they would be working for the network's existing owners, making them wealthier at their own expense. The incentives aren't aligned.
 
-
+<br>
 
 ## Task incentives
 
 Task incentives are a great way to reward contributions that need to scale to large numbers of people, such as answering a survey or taking part in a vote. They don't suit most of a large network's funding, because creating tasks for every possible problem and opportunity adds too much governance overhead. Much of contributors' work is unique or narrowly focused, carried out by separate teams in their own areas, and novel research and innovation can't easily be planned in advance as repeatable tasks.
 
-
+<br>
 
 ## Impact incentives
 
@@ -31,7 +31,7 @@ Impact incentives reward contributors for the impact their work creates. The imm
 
 Impact incentives don't suit most funding, but can work very well alongside another approach. A network that wants to pay more through impact incentives over time needs to get steadily better at understanding and measuring impact accurately, so that rewards aren't misallocated.
 
-
+<br>
 
 ## Performance incentives
 

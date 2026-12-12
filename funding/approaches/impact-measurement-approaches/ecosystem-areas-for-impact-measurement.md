@@ -8,7 +8,7 @@ description: >-
 
 Funded work can create impact for a network in many ways. The quantitative and qualitative examples below show some of what a network could measure to understand the impact of different initiatives. They apply to both priorities and ideas.
 
-
+<br>
 
 ## Quantitative
 
@@ -23,7 +23,7 @@ Funded work can create impact for a network in many ways. The quantitative and q
 * **Interoperability.** The number of connected networks, the time and cost of transacting across chains and applications, the number of partnerships and the number of cross-chain transactions.
 * **Research.** The number of novel innovations and research findings.
 
-
+<br>
 
 ## Qualitative
 

@@ -18,13 +18,13 @@ Funded work could achieve any of these in many ways, sometimes intentionally and
 
 Thinking about what creates meaningful impact helps in working out how future work can be measured against the impact it creates. The better a network can tell when funding is going to impactful work, the easier it is to keep funding the work that consistently creates meaningful outcomes.
 
-
+<br>
 
 ## Supporting principles and values
 
 Some people join a network because of the principles and values it shows. A network may set these out formally, in written principles and values, a mission statement or a constitution, or they may come from the community itself, shown through how people work and get on together.
 
-
+<br>
 
 **Example principles**
 
@@ -41,7 +41,7 @@ Some people join a network because of the principles and values it shows. A netw
 * **Sustainability.** Decisions made with long-term viability in mind, including environmental sustainability.
 * **Verifiability.** Transactions and data that are publicly auditable.
 
-
+<br>
 
 **Example values**
 
@@ -59,13 +59,13 @@ Some people join a network because of the principles and values it shows. A netw
 * **Experimentation.** Openness to trying new governance models, economic ideas and technical solutions.
 * **Resource efficiency.** Effective, responsible use of community assets and treasury funds.
 
-
+<br>
 
 ## Addressing priorities
 
 Networks can choose from many priorities when deciding which initiatives could create the most impact. Good prioritisation addresses the network's most important problems and opportunities.
 
-
+<br>
 
 **Example priorities**
 
@@ -84,13 +84,13 @@ Networks can choose from many priorities when deciding which initiatives could c
 * **Incentive design.** Incentives that engage community members and create impactful long-term outcomes.
 * **Developer experience.** APIs and software development kits that make it easier for developers to build their own solutions.
 
-
+<br>
 
 ## Creating wider positive impact
 
 Funded work can also benefit society more widely, which can make a tremendous difference.
 
-
+<br>
 
 **Example areas of impact**
 
@@ -104,7 +104,7 @@ Funded work can also benefit society more widely, which can make a tremendous di
 * **Education.** Educational resources that improve understanding of, and access to, knowledge in any area society values.
 * **Public research.** Scientific research and development that advances fields benefiting society as a whole.
 
-
+<br>
 
 **Sustainable Development Goals**
 

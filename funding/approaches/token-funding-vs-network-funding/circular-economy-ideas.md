@@ -8,7 +8,7 @@ description: >-
 
 Many software projects could try to build a circular economy around their own token. Most could also be paid for by the network's treasury over the long term, which makes token funding unnecessary.
 
-
+<br>
 
 ## Software ideas
 
@@ -28,7 +28,7 @@ The ideas below could build a circular economy with their own token, charge fees
 * Indexers, explorers and data oracles
 * Wallets
 
-
+<br>
 
 ## Other ideas
 
@@ -45,7 +45,7 @@ Many ideas other than software can be paid for by the network's treasury, and th
 * Translation
 * Standards work
 
-
+<br>
 
 ## When a token may be useful
 

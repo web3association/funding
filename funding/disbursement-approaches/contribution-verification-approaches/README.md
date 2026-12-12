@@ -10,7 +10,7 @@ description: >-
 
 Contribution verification checks the work contributors say they have done. Contributors submit evidence of their work, and the community checks it. A verification process reduces the risk of bad actors misusing or stealing community funds, and helps future decisions by making it easier to judge whether the work of different people and teams justifies what they are paid. [Why contributions should be recorded and verified](../../contributions/contribution-verification/) explains this in more detail.
 
-
+<br>
 
 ## The three approaches
 
@@ -18,7 +18,7 @@ Contribution verification checks the work contributors say they have done. Contr
 * [**Project time contribution logs**](project-time-based-contribution-logs.md)**.** A team logs its combined work at the end of each set period.
 * [**Individual time contribution logs**](individual-time-based-contribution-logs.md)**.** Each contributor logs their own work at the end of each set period.
 
-
+<br>
 
 ## Scores
 
@@ -32,23 +32,23 @@ Each approach is scored out of 5 on eight factors. Six are treated as very impor
 | Project time contribution logs    | 2             | 2            | 3                   | 2                     | 3            | 3                | 2.4               | 2.4             | 19.8  |
 | Individual time contribution logs | 4             | 5            | 5                   | 5                     | 5            | 4                | 1.2               | 1.2             | 30.4  |
 
-
+<br>
 
 ## Main findings
 
-
+<br>
 
 **Automation will make submitting and checking logs quicker**
 
 New tools and processes should steadily cut the time it takes to submit contribution logs and to check them, as more of the data can be added and verified automatically. Those two factors should therefore matter less over time, leaving measurability, accuracy and game theory risk as the most important. Every approach benefits from automating how work is logged and checked. Code commits and published documents, for example, are easy to record and verify. Better tools will make it simpler for contributors to log their work automatically, and give the community more confidence about who did what.
 
-
+<br>
 
 **Individual time contribution logs work best**
 
 Of the three, individual time contribution logs make verification easiest and most scalable for community moderators. They give far more accurate and detailed information, which helps contributors build a reputation, helps voters decide, and makes performance easier to measure.
 
-
+<br>
 
 **Individual logs can produce the other two kinds**
 

@@ -8,7 +8,7 @@ description: >-
 
 The ideas below could be suggested during funding, each helping to solve a problem or take an opportunity for the network. The list is not exhaustive.
 
-
+<br>
 
 ## Technical
 
@@ -25,7 +25,7 @@ The ideas below could be suggested during funding, each helping to solve a probl
 * Data oracles, indexers and explorers
 * Scaling solutions
 
-
+<br>
 
 ## Community and education
 
@@ -41,7 +41,7 @@ The ideas below could be suggested during funding, each helping to solve a probl
 * Educational resources about the network
 * Translation
 
-
+<br>
 
 ## Products
 
@@ -64,7 +64,7 @@ The ideas below could be suggested during funding, each helping to solve a probl
 * Real-world assets
 * And many more
 
-
+<br>
 
 ## Research and development
 

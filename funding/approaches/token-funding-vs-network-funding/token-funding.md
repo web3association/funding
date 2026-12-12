@@ -12,7 +12,7 @@ A Web3 project can issue its own token and try to build its own circular economy
 
 <div align="left"><figure><img src="../../.gitbook/assets/idea-token-incentives.png" alt="" width="563"><figcaption></figcaption></figure></div>
 
-
+<br>
 
 ## Scores
 
@@ -27,7 +27,7 @@ A Web3 project can issue its own token and try to build its own circular economy
 | Community usage complexity | 2                | Users have to watch token governance and fees                |
 | **Total**                  | **13 out of 35** |                                                              |
 
-
+<br>
 
 ## Funding complexity: High
 
@@ -35,19 +35,19 @@ A Web3 project can issue its own token and try to build its own circular economy
 * **Upfront commitment.** Issuing a token to raise money is a moderately large upfront commitment to what the project does, how it works and how it will last and grow. Investors need to know what they are buying and usually want a meaningful return, so the token needs lasting uses. It is hard to be sure a token will really be needed over the long term, and hard to remove one once it has been sold to investors.
 * **Investment.** Without network funding, a project relies more on investors or donations. Investors look for the best returns, which makes it harder for high-impact projects such as open-source protocols and utility libraries, which generate little or no return, to win their attention.
 
-
+<br>
 
 ## Contribution flexibility: Low
 
 Issuing a token is a large commitment for the contributors responsible for it. They have to make the token succeed and answer to the investors who funded them. Investment tied to a specific plan limits their ability to move to other ideas that don't improve the project and its token, and the need to make a return can take priority over more impactful work that doesn't add to the project's value. Contributors can also become overcommitted to building a circular economy for a project that never suited one. Abandoning the project and its token for more impactful work could anger investors and the community, who may not support those contributors again, even if they acted in the network's best interests.
 
-
+<br>
 
 ## Collaboration complexity: High
 
 Projects with their own token economies are only partly motivated to fund open-source work that benefits the wider network. It is unclear who should support that work and how much each should give. Each project's token holders must decide which initiatives to support, adding governance overhead, and owners must weigh how each initiative benefits their own project against other uses of the money. Projects with little money and strong competition are less likely to spend time or money on public goods, since being frugal could be what stops them failing. Project tokens encourage competition over collaboration: supporting others risks a lower return, uses up the project's assets and can give an advantage to competitors who don't give. Projects with their own tokens could reasonably focus only on their own work, as that is usually the most direct way to increase their token's value.
 
-
+<br>
 
 ## Varied outcomes complexity: High
 
@@ -57,7 +57,7 @@ Projects with their own token economies are only partly motivated to fund open-s
 * **The idea has small to moderate success.** A project with modest adoption keeps its contributors incentivised to grow it, even when its long-term potential is limited. They might create more impact elsewhere, but moving on could cause conflict with token holders.
 * **The project fails to gain adoption.** Contributors to a failing project that has issued a token are incentivised to keep trying to fix it. Giving up too early could anger investors, who might even see it as theft of their money. Closing down too late wastes time on a project the contributors already knew would fail.
 
-
+<br>
 
 ## Governance complexity: High
 
@@ -65,13 +65,13 @@ Projects with their own token economies are only partly motivated to fund open-s
 * **Leadership.** Early on, it is harder to change a project's leaders, because the founders are likely to hold most of the tokens that decide who runs it. Leadership could change more easily if the tokens become more widely held.
 * **Governance.** In the short term, the main difficulty comes when contributors want to stop working on the project or move to other work: even with a majority stake, they may struggle to bring in other contributors or persuade token holders. In the longer term, even with widely held tokens, deciding how income is spent becomes more complex. Token holders are incentivised to focus on the token's own uses and value, though many other initiatives could matter more to the wider network, and community members may have to handle this across many projects, each with its own token.
 
-
+<br>
 
 ## Token utility complexity: Very high
 
 It is hard to predict exactly how a project and its token will be used, and how the environment around it will change. A fast-moving environment makes it harder to find uses that stay relevant over the long term, and if a token becomes redundant, investors lose money. Token-based governance adds further complexity that may not suit many projects: it could give a small number of holders a large say over a protocol or application used by the wider community, including over its fees or access to its features.
 
-
+<br>
 
 ## Community usage complexity: High
 

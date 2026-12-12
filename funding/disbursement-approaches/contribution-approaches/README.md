@@ -17,7 +17,7 @@ Contributors can suggest knowledge, priorities, ideas and contributors, themselv
 3. **Ideas.** Contributors suggest how an initiative could be carried out, and the value it could create.
 4. **Contributors.** People who want to help carry out ideas, and start building a reputation, submit their personal and professional information and any contribution history.
 
-
+<br>
 
 ## The three approaches
 
@@ -25,7 +25,7 @@ Contributors can suggest knowledge, priorities, ideas and contributors, themselv
 * [**Idea and contributor combined submissions**](idea-and-contributor-combined-submissions.md)**.** Knowledge and priorities are submitted together, and ideas are submitted together with their contributors.
 * [**Independent submissions**](independent-submissions.md)**.** Knowledge, priorities, ideas and contributors each have their own submission process.
 
-
+<br>
 
 ## Scores
 
@@ -39,51 +39,51 @@ Each approach is scored out of 5 on three factors, all treated as very important
 | Idea and contributor combined submissions | 3                  | 3                       | 3                           | 9     |
 | Independent submissions                   | 5                  | 5                       | 5                           | 15    |
 
-
+<br>
 
 ## Main findings
 
-
+<br>
 
 **Independent submissions work best**
 
 Suggestions could be grouped in other ways too, but keeping each kind of submission independent is the most expressive, least complex and least time-consuming way for people to take part in funding.
 
-
+<br>
 
 ## More advantages of independent submissions
 
-
+<br>
 
 **A better data structure**
 
 Storing each kind of submission separately, but linked, makes funding data easier to use, scale, maintain and combine, as covered in [storing funding data](disbursement-process-data-handling.md).
 
-
+<br>
 
 **Freedom to experiment with decisions**
 
 Separate submissions can be combined into proposals for decisions in whatever way the community prefers. Submitting information doesn't need a community decision, and decisions can be put together at any point from information already submitted. The community can change its mind about which [decision approach](../decision-approaches/) to use, or try several for different purposes.
 
-
+<br>
 
 **More collaboration and feedback**
 
 Letting people submit suggestions in any area, separately from decisions, gives the community the most opportunity to engage with and respond to them. New ideas, or new contributors who want to get involved, can prompt feedback, show community sentiment and lead to teams forming. The faster a network can see and respond to new information, the sooner collaboration and feedback happen. More collaboration can lead to new ways of solving important problems, better curated knowledge and richer information for future funding decisions.
 
-
+<br>
 
 **Contributor specialisation**
 
 When contributors can submit suggestions however they want, they can specialise in the areas they know or care about most. With a separate process for priorities, one contributor could specialise in understanding the network's knowledge and turning it into priorities. A skilled software developer with no ideas of their own could submit their contributor information to show they want to join existing work, and the community could quickly invite them to collaborate on existing ideas. Independent submissions let contributors take part exactly as they want.
 
-
+<br>
 
 **Faster information flow**
 
 Contributors can submit each kind of information straight away, without first gathering information for other steps, which makes the network more responsive. New knowledge, such as a new insight or piece of data, could change the understanding of what matters. A new priority could flag a sudden critical issue that needs to reach the whole network and be fixed fast. A new idea can get feedback and attract a team as soon as it is conceived, rather than waiting for a decision or being fully developed first. Contributors can show straight away that they are willing and able to help, so that others can respond.
 
-
+<br>
 
 **A reputation from the start**
 

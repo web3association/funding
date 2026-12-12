@@ -10,7 +10,7 @@ description: >-
 
 With priority time incentives, a proposal sets out how a priority will be addressed and how much time is needed to make progress on it. This could work without planning the ideas and tasks involved, but the comparison assumes every proposal includes a plan. The proposal only guarantees that a certain amount of time from different people will go towards the priority. Contributors aren't required to spend exact amounts of time on particular ideas or tasks. Instead, they provide evidence of what they achieved over each period. Once the time is used up, they submit a new proposal to fund further work on the same priority.
 
-
+<br>
 
 ## Scores
 
@@ -24,7 +24,7 @@ With priority time incentives, a proposal sets out how a priority will be addres
 | Income stability          | 3                | Steady pay while funded, uncertain beyond that         |
 | **Total**                 | **17 out of 30** |                                                        |
 
-
+<br>
 
 ## Budgeting complexity: Moderate
 
@@ -33,7 +33,7 @@ Everything that makes [idea time incentives](idea-time-incentives.md) complex to
 * **Budget planning.** Proposals with several ideas for one priority make it harder to estimate how long the priority will take, especially as priorities don't always have a measurable end point. Planning a shorter period at a time, and reviewing how much more work is needed after each, could make this easier.
 * **Scope risk.** Paying for contributors' time shouldn't make payments unstable, but the scope of the work could still grow or shrink as more factors change around each idea. A priority might also become less important, or others far more important.
 
-
+<br>
 
 ## Voter decision complexity: Moderate
 
@@ -42,7 +42,7 @@ Everything that makes idea time incentives complex for voters applies here, and 
 * **Understanding.** Proposals with several ideas for a priority make it harder for voters to judge whether those ideas can be delivered in the time estimated. The larger the scope, the harder it is to judge whether the time and amount requested are fair and reasonable.
 * **Comparison.** Tying funding to priorities can widen proposals' scope, making them more different from one another and harder to compare, especially when their budgets are very different.
 
-
+<br>
 
 ## Governance complexity: Moderate
 
@@ -51,7 +51,7 @@ Everything that makes idea time incentives complex to govern applies here, and m
 * **Size of payment.** Proposals to address a priority could be larger if they cover several ideas. If they ask for more than the contributors named need, the risk of misuse rises, and the larger the amount, the more the funds need to be used transparently and verifiably.
 * **Moderation.** When several ideas address one priority, it is harder for the community to approve some of the work and reject the rest if it is all decided together.
 
-
+<br>
 
 ## Game theory risk: High
 
@@ -60,7 +60,7 @@ The risks of idea time incentives apply here, and more:
 * **Proposal details.** Addressing a priority can take more work, so proposals may ask for more money, and the larger the scope, the greater the risk of exaggerated or deliberately wrong time estimates. Individual contribution logs should catch most of this, but the risk of abuse is still higher when the sums are large.
 * **Malicious voters.** The larger the funds available, the more reason malicious voters have to try to influence decisions.
 
-
+<br>
 
 ## Contribution flexibility: Moderate
 
@@ -70,7 +70,7 @@ The risks of idea time incentives apply here, and more:
 * **Payment complications.** Moving to another priority means working out how much pay is needed and agreeing it with the contributors already funded, and budgeting accurately is hard when so much can change. Changing an idea under the priority they are already funded for brings no payment complications.
 * **Moderation.** No approval is needed to change how an idea is carried out, or to move to another idea under the same priority. Helping with another funded priority is a matter for agreement with its contributors, so no community approval is needed.
 
-
+<br>
 
 ## Income stability: Moderate
 

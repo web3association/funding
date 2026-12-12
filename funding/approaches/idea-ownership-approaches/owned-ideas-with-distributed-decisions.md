@@ -10,7 +10,7 @@ description: >-
 
 With owned ideas with distributed decisions, the idea's creators still own it, but some or many decisions about how it is run and carried out are handed to community members.
 
-
+<br>
 
 ## Scores
 
@@ -23,31 +23,31 @@ With owned ideas with distributed decisions, the idea's creators still own it, b
 | Openness risk                         | 2                | Competing owners may still keep work private             |
 | **Total**                             | **15 out of 25** |                                                          |
 
-
+<br>
 
 ## Vision complexity: Low
 
 The owners could still have full control, but some governance could be handed to the community, for example by making prioritisation or contributor selection on-chain votes. Involving more community members in setting direction makes it harder to agree on it.
 
-
+<br>
 
 ## Governance complexity: Low
 
 Decisions could be made by the owners or by the community. Handing some or many decisions to the community makes governance more complex, but also more inclusive and representative. The owners may still hold admin keys and the power to withdraw processes that aren't working well, since they still own the idea.
 
-
+<br>
 
 ## Leadership change flexibility: Low
 
 The community and other contributors still can't change the leaders, as leadership is still fixed. If some decisions have been handed to the community, though, the network may have some influence over the idea's priorities and who works on it.
 
-
+<br>
 
 ## Contributor participation flexibility: Moderate
 
 If decisions about choosing contributors and priorities are handed to the community, more contributors can take part, and a wider range of the community can take part in governance. That flexibility is limited to the decisions handed over, and depends on the owners not taking them back.
 
-
+<br>
 
 ## Openness risk: High
 

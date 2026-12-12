@@ -12,7 +12,7 @@ The idea process identifies the work that could address the network's priorities
 
 Ideas can be inspired by many things. One important source is the knowledge process: community members reflect on what is happening inside and outside the network and consider which ideas could create impact. A contributor might spot features or approaches that have worked well on another network, for example, and could be built into applications on their own. Another important source is the priorities the community has suggested and chosen. The idea process records the ideas shared across the network and supports the collaboration needed to decide which are most promising. It benefits from being flexible, so that ideas can change as preferences, information and circumstances change.
 
-
+<br>
 
 ## Steps
 
@@ -22,7 +22,7 @@ Ideas can be inspired by many things. One important source is the knowledge proc
 * **Maintaining ideas.** As ideas are carried out, new information and lessons shape how they develop, as do outside factors and changing circumstances and preferences. A network benefits from seeing how and why ideas change over time.
 * **Measuring outcomes.** Understanding the impact of an idea is inherently complicated, because ideas can be carried out in so many ways, and many factors affect whether a solution creates impact. A network benefits from getting better at measuring the impact of ideas, so that the lessons feed back into the funding process and improve future decisions and work.
 
-
+<br>
 
 ## Good outcomes
 
@@ -38,7 +38,7 @@ Ideas can be inspired by many things. One important source is the knowledge proc
 * **Impactful ideas get carried out.** The idea process should encourage contributors to identify and carry out the most promising ideas.
 * **Measurable outcomes.** Ideas that can show the impact they created help keep voters informed when deciding where to direct treasury funds in future.
 
-
+<br>
 
 ## Concerns
 

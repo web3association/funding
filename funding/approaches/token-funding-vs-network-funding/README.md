@@ -12,14 +12,14 @@ Contributors need a sustainable way to be paid for carrying out impactful ideas.
 
 Token funding has been a popular way for Web3 projects to raise money. Many networks have treasuries, but they rarely pay contributors directly. Comparing the ways a treasury could run its funding process found that paying open-source contributors directly is the most promising way to reward the people who carry out work for a Web3 network, so the comparison assumes network funding works that way.
 
-
+<br>
 
 ## The two approaches
 
 * [**Token funding**](token-funding.md)**.** A project raises money by minting its own token and selling it to investors.
 * [**Network funding**](network-funding.md)**.** The network's treasury pays contributors directly, and they can work on one idea or several at a time.
 
-
+<br>
 
 ## Circular economies
 
@@ -27,7 +27,7 @@ Both approaches can create a circular economy. A network's treasury can raise in
 
 To see why token funding often doesn't suit, it helps to look at which ideas really need their own circular economy, in [when a project needs its own token](circular-economy-ideas.md). Widely used Web2 protocols and libraries, covered in [lessons from Web2 open-source software](web2-protocols-and-software-library-examples.md), show how much value open-source work can create without a financial return.
 
-
+<br>
 
 ## Scores
 
@@ -46,29 +46,29 @@ Each approach is scored out of 5 on seven factors, all treated as very important
 | Community usage complexity | 2             | 5               |
 | **Total**                  | **13**        | **32**          |
 
-
+<br>
 
 ## Main findings
 
-
+<br>
 
 **Network funding is far less complex**
 
 Token funding brings many complications for contributors who commit to a token for their project. Network funding lets contributors work on one idea or several, and avoids committing to a token's long-term uses, which can make things more complicated for users.
 
-
+<br>
 
 **Many ideas don't need a token**
 
 Many software and other ideas don't need a token or a circular economy of their own. A token without good reason adds governance and economic complexity, and burdens contributors with maintaining it even when the project is no longer worth working on. It can also tie them to one idea when other work would benefit the network more.
 
-
+<br>
 
 **Network funding aligns incentives**
 
 Funding from the network's own treasury fully aligns incentives with supporting work that creates impact for the network, because the community can back whatever best supports and grows it. Project tokens leave incentives only partly aligned, because holders are motivated to defend their own interests at the expense of the wider network.
 
-
+<br>
 
 **Network funding matters most for the network itself**
 
