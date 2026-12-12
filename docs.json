@@ -8,6 +8,9 @@
     "light": "#24659A",
     "dark": "#24659A"
   },
+  "appearance": {
+    "default": "dark"
+  },
   "navigation": {
     "groups": [
       {
