@@ -1,5 +1,4 @@
 # Exclude GitBook source directory and repo tooling from Mintlify publishing.
 funding/
-.gitbook.yaml
 gitbook-docs.yaml
 .github/
