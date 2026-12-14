@@ -91,7 +91,7 @@
 * [Contribution incentive approaches](incentives/contribution-incentive-approaches.md)
 * [Creating impactful outcomes](incentives/creating-impactful-outcomes.md)
 
-## 🔗 Related resources <a href="#links" id="links"></a>
+## 🔗 Related topics <a href="#links" id="links"></a>
 
 * [Treasuries](https://docs.web3treasuries.org/)
 * [Income](https://income.web3treasuries.org/)

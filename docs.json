@@ -172,13 +172,27 @@
         ]
       },
       {
-        "group": "🔗 Related resources",
+        "group": "🔗 Related topics",
         "pages": [
-          "related-resources/treasuries",
-          "related-resources/income",
-          "related-resources/governance"
+          "related-topics/treasuries",
+          "related-topics/income",
+          "related-topics/governance"
         ]
       }
     ]
-  }
+  },
+  "redirects": [
+    {
+      "source": "/related-resources/governance",
+      "destination": "/related-topics/governance"
+    },
+    {
+      "source": "/related-resources/income",
+      "destination": "/related-topics/income"
+    },
+    {
+      "source": "/related-resources/treasuries",
+      "destination": "/related-topics/treasuries"
+    }
+  ]
 }
