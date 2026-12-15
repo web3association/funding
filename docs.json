@@ -13,7 +13,7 @@
   },
   "navigation": {
     "pages": [
-      "readme",
+      "overview",
       {
         "group": "The funding process",
         "pages": [
