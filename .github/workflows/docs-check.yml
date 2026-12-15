@@ -16,4 +16,4 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - uses: web3association/docs-tooling@4b72e0caf7682211762fd18efac61e43e717332b
+      - uses: web3association/docs-tooling@7e656bdaec1f4c18d5778b3edba7a4d805c776cc

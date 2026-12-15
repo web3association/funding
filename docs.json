@@ -12,13 +12,8 @@
     "default": "dark"
   },
   "navigation": {
-    "groups": [
-      {
-        "group": "Funding",
-        "pages": [
-          "readme"
-        ]
-      },
+    "pages": [
+      "readme",
       {
         "group": "The funding process",
         "pages": [
